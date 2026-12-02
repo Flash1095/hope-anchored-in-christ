@@ -243,7 +243,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "370";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "371";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -3727,7 +3727,7 @@ function genBindInteractive(node) {
       }
       /* Swatch hexes per colour; unknown colours fall back to a neutral in
          storeGalleryHtml, so a new product's colours never break the gallery. */
-      var GALLERY_SWATCH = { "White": "#ffffff", "Sand": "#e6d3b3", "Light Pink": "#f6d3d8", "Light Blue": "#cfe3f5", "Sport Grey": "#b9bec4", "Carolina Blue": "#7aa7d9", "Coral Silk": "#f08a76", "Orange": "#e67e22", "Mint Green": "#a3e6b5", "Violet": "#8a7fd6", "Black": "#000000", "Red": "#cc141b", "Maroon": "#99232a", "Golden Yellow": "#ff7a00", "Green": "#1a7f43", "Yellow": "#ffe819", "Light Green": "#7cfc00", "Blue": "#313da6", "Cambridge Blue": "#1ba8d2", "Dark Blue": "#00008b", "Pink": "#daa2a6" };
+      var GALLERY_SWATCH = { "White": "#ffffff", "Sand": "#e6d3b3", "Light Pink": "#f6d3d8", "Light Blue": "#cfe3f5", "Sport Grey": "#b9bec4", "Carolina Blue": "#7aa7d9", "Coral Silk": "#f08a76", "Orange": "#e67e22", "Mint Green": "#a3e6b5", "Violet": "#8a7fd6", "Black": "#000000", "Red": "#a50926", "Maroon": "#99232a", "Golden Yellow": "#ff7a00", "Green": "#1a7f43", "Yellow": "#ffe819", "Light Green": "#7cfc00", "Blue": "#478aa7", "Cambridge Blue": "#1ba8d2", "Dark Blue": "#00008b", "Pink": "#daa2a6" };
       var galleryState = {}; // product name -> { color, view }
       /* Live colours per product, from /config (checkout.js). The gallery
          swatches come from these once loaded, so the colours on the page
@@ -4043,12 +4043,20 @@ function genBindInteractive(node) {
         var st = galleryState[p.name];
         var color = st ? st.color : ((liveColors[p.name] || productColors(p))[0] || "White");
         var cols = mug3dColours(p, color);
-        var cfg = p.model3d;
+        var cfg = Object.assign({}, p.model3d, { accentHex: cols.accent });
         var sizeEl = document.getElementById("detailSize");
         if (sizeEl && sizeEl.value) cfg = Object.assign({}, cfg, { size: sizeEl.value });
         var viewer = HacMug3D.init(container, cfg, cols.body, ASSET_V);
         if (!viewer) { showPhotoView(); return; }
         viewer.onFail = function () { showPhotoView(); };
+        viewer.onAngleChange = function (deg) {
+          var gal = container.closest("[data-gallery]");
+          if (!gal) return;
+          gal.querySelectorAll(".store-angle-btn").forEach(function (b) {
+            b.classList.toggle("active", deg !== null &&
+              Number(b.getAttribute("data-spin-angle")) === deg);
+          });
+        };
         window.__hacDetailMug3D = viewer;
       }
       function renderDetail(p) {

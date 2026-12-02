@@ -17,6 +17,9 @@
                    interior + handle); false otherwise
          size    - "11oz" or "15oz" (drives the proportions)
          accent  - the two-tone accent colour name (e.g. "Pink")
+         accentHex - the two-tone accent colour hex (set by app.js
+                   from the swatch, so the interior/handle/rim match
+                   the colour on first load, not just after a change)
        colourHex - the mug body colour, e.g. "#000000"
        assetV    - cache-buster for the vendored three.js
      Returns a viewer { setColour, setAngle, setSize, pause, resume,
@@ -62,7 +65,7 @@
       paused: false, raf: 0, three: null, renderer: null, scene: null,
       camera: null, group: null, bodyMat: null, accentMat: null,
       texture: null, textureCanvas: null, artImage: null, artLoaded: false,
-      size: config.size || "11oz"
+      size: config.size || "11oz", lastReportedAngle: null
     };
 
     /* ---- mug proportions (11oz diameter = 2 units) ---- */
@@ -106,8 +109,8 @@
       var scene = new THREE.Scene();
       viewer.scene = scene;
       var camera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
-      camera.position.set(0, H * 0.95, 5.2);
-      camera.lookAt(0, H * 0.42, 0);
+      camera.position.set(0, H * 1.05, 5.2);
+      camera.lookAt(0, H * 0.20, 0);
       viewer.camera = camera;
       scene.add(new THREE.AmbientLight(0xffffff, 0.55));
       var key = new THREE.DirectionalLight(0xffffff, 1.15);
@@ -169,7 +172,7 @@
       /* Handle: a half-torus tube in the YZ plane, bulging to +Z
          (opposite the artwork), attached top and bottom. */
       var pts = [];
-      var cy = H * 0.55, ha = H * 0.32, hb = 0.45;
+      var cy = H * 0.53, ha = H * 0.225, hb = 0.45;
       for (var i = 0; i <= 16; i++) {
         var t = (i / 16) * Math.PI;
         pts.push(new THREE.Vector3(0, cy + ha * Math.cos(t),
@@ -226,6 +229,25 @@
         }
       }
       if (viewer.group) viewer.group.rotation.y = viewer.rotation;
+      /* Keep the Front/Right/Back/Left preset buttons in sync after a
+         drag: once the mug has settled near a preset angle, report it
+         (only after the shopper has taken over, so the gentle
+         auto-spin before first touch does not move the highlight). */
+      if (viewer.onAngleChange && viewer.userInteracted && !viewer.dragging &&
+          viewer.targetRotation === null && Math.abs(viewer.velocity) < 0.001) {
+        var deg = ((Math.PI - viewer.rotation) * 180 / Math.PI) % 360;
+        if (deg < 0) deg += 360;
+        var best = null, bestDist = 5;
+        [0, 90, 180, 270].forEach(function (preset) {
+          var dd = Math.abs(deg - preset);
+          if (dd > 180) dd = 360 - dd;
+          if (dd <= bestDist) { bestDist = dd; best = preset; }
+        });
+        if (best !== viewer.lastReportedAngle) {
+          viewer.lastReportedAngle = best;
+          viewer.onAngleChange(best);
+        }
+      }
       viewer.renderer.render(viewer.scene, viewer.camera);
     }
 
@@ -285,8 +307,8 @@
         var child = group.children.pop();
         if (child.geometry) child.geometry.dispose();
       }
-      viewer.camera.position.set(0, H * 0.95, 5.2);
-      viewer.camera.lookAt(0, H * 0.42, 0);
+      viewer.camera.position.set(0, H * 1.05, 5.2);
+      viewer.camera.lookAt(0, H * 0.20, 0);
       var outer = new viewer.three.Mesh(
         new viewer.three.CylinderGeometry(R, R, H, 64, 1, true),
         viewer.bodyMat);
@@ -309,7 +331,7 @@
       rim.position.y = H;
       group.add(rim);
       var pts = [];
-      var cy = H * 0.55, ha = H * 0.32, hb = 0.45;
+      var cy = H * 0.53, ha = H * 0.225, hb = 0.45;
       for (var i = 0; i <= 16; i++) {
         var t = (i / 16) * Math.PI;
         pts.push(new viewer.three.Vector3(0, cy + ha * Math.cos(t),
