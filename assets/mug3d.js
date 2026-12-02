@@ -106,7 +106,7 @@
       var scene = new THREE.Scene();
       viewer.scene = scene;
       var camera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
-      camera.position.set(0, H * 0.95, 4.6);
+      camera.position.set(0, H * 0.95, 5.2);
       camera.lookAt(0, H * 0.42, 0);
       viewer.camera = camera;
       scene.add(new THREE.AmbientLight(0xffffff, 0.55));
@@ -245,8 +245,8 @@
       var dx = e.clientX - viewer.lastX;
       viewer.lastX = e.clientX;
       /* Drag right shows the mug's right side (front -> right -> back). */
-      viewer.rotation -= dx * 0.016;
-      viewer.velocity = -dx * 0.016;
+      viewer.rotation -= dx * 0.011;
+      viewer.velocity = -dx * 0.011;
       viewer.lastInteraction = performance.now();
     }
     function endDrag(e) {
@@ -285,7 +285,7 @@
         var child = group.children.pop();
         if (child.geometry) child.geometry.dispose();
       }
-      viewer.camera.position.set(0, H * 0.95, 4.6);
+      viewer.camera.position.set(0, H * 0.95, 5.2);
       viewer.camera.lookAt(0, H * 0.42, 0);
       var outer = new viewer.three.Mesh(
         new viewer.three.CylinderGeometry(R, R, H, 64, 1, true),
