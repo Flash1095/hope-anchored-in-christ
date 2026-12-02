@@ -243,7 +243,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "366";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "367";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -4249,7 +4249,7 @@ function genBindInteractive(node) {
       }
       /* Drag-to-spin: on a gallery with the spin class, a sideways
          drag on the main picture turns the product through its side
-         views. 60px of drag = one view; a vertical drag still
+         views. 120px of drag = one view; a vertical drag still
          scrolls the page (the CSS gives the picture
          touch-action: pan-y). Works with mouse and touch. */
       var spinDrag = null;
@@ -4277,7 +4277,7 @@ function genBindInteractive(node) {
       document.getElementById("storeGrid").addEventListener("pointermove", function (e) {
         if (!spinDrag || e.pointerId !== spinDrag.pointerId) return;
         var dx = e.clientX - spinDrag.startX;
-        var steps = dx >= 0 ? Math.floor(dx / 60) : Math.ceil(dx / 60);
+        var steps = dx >= 0 ? Math.floor(dx / 120) : Math.ceil(dx / 120);
         if (steps === spinDrag.lastSteps) return;
         spinDrag.lastSteps = steps;
         var n = spinDrag.views.length;
