@@ -794,6 +794,9 @@ html[data-theme="dark"] .audio-bar { background: #132A4C; box-shadow: 0 8px 24px
 /* Store product gallery: colour swatches + view thumbnails. */
 .store-gallery { margin: 0 0 8px; }
 .store-main-img { display: block; width: 100%; max-width: 420px; margin: 0 auto; border-radius: 8px; }
+.store-gallery.spin .store-main-img { touch-action: pan-y; cursor: grab; }
+.store-gallery.spin .store-main-img.dragging { cursor: grabbing; }
+.store-spin-hint { text-align: center; font-size: 13px; margin: 2px 0 6px; opacity: .75; }
 .store-gallery-caption { text-align: center; font-size: 14px; margin: 6px 0; }
 .store-swatches { display: flex; gap: 8px; justify-content: center; margin: 6px 0; }
 .store-swatch { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #ccc; cursor: pointer; padding: 0; }

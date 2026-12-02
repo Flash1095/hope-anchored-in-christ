@@ -243,7 +243,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "365";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "366";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -3710,11 +3710,21 @@ function genBindInteractive(node) {
       var state = { q: "", kind: "", category: "", sort: "newest", page: 1 };
       var GALLERY_VIEWS = [
         { key: "front", label: "Front" },
+        { key: "right", label: "Right side" },
         { key: "back", label: "Back" },
+        { key: "left", label: "Left side" },
         { key: "folded", label: "Folded" },
         { key: "styled", label: "Styled" },
         { key: "sizeChart", label: "Size chart" }
       ];
+      /* Spin order for drag-to-rotate: the product turns front ->
+         right side -> back -> left side -> front again. A product
+         spins when its current colour really has at least three
+         of these views (the mugs do; nothing else does yet). */
+      var SPIN_VIEWS = ["front", "right", "back", "left"];
+      function spinViewsFor(p, color) {
+        return SPIN_VIEWS.filter(function (k) { return galleryHasView(p, color, k); });
+      }
       /* Swatch hexes per colour; unknown colours fall back to a neutral in
          storeGalleryHtml, so a new product's colours never break the gallery. */
       var GALLERY_SWATCH = { "White": "#ffffff", "Sand": "#e6d3b3", "Light Pink": "#f6d3d8", "Light Blue": "#cfe3f5", "Sport Grey": "#b9bec4", "Carolina Blue": "#7aa7d9", "Coral Silk": "#f08a76", "Orange": "#e67e22", "Mint Green": "#a3e6b5", "Violet": "#8a7fd6", "Black": "#000000", "Red": "#cc141b", "Maroon": "#99232a", "Golden Yellow": "#ff7a00", "Green": "#1a7f43", "Yellow": "#ffe819", "Light Green": "#7cfc00", "Blue": "#313da6", "Cambridge Blue": "#1ba8d2", "Dark Blue": "#00008b", "Pink": "#daa2a6" };
@@ -3811,14 +3821,20 @@ function genBindInteractive(node) {
            colour does have. */
         if (!galleryHasView(p, st.color, st.view)) {
           var fb = null;
-          ["lifestyle", "photo0", "photo1", "photo2", "photo3", "sizeChart", "front", "back", "folded", "styled"].forEach(function (k) {
+          ["lifestyle", "photo0", "photo1", "photo2", "photo3", "sizeChart", "front", "right", "back", "left", "folded", "styled"].forEach(function (k) {
             if (!fb && galleryHasView(p, st.color, k)) fb = k;
           });
           if (fb) st.view = fb;
         }
-        var html = "<div class='store-gallery' data-gallery='" + esc(p.name) + "'>" +
-          "<img class='store-main-img' src='" + esc(gallerySrc(p, st.color, st.view)) + "' alt='" + esc(p.name) + "'>" +
+        /* Drag-to-spin: a product whose current colour has at least
+           three of the four side views gets the spin class and a
+           hint; the drag handler on #storeGrid does the rest. */
+        var spinViews = spinViewsFor(p, st.color);
+        var canSpin = spinViews.length >= 3;
+        var html = "<div class='store-gallery" + (canSpin ? " spin" : "") + "' data-gallery='" + esc(p.name) + "'>" +
+          "<img class='store-main-img' draggable='false' src='" + esc(gallerySrc(p, st.color, st.view)) + "' alt='" + esc(p.name) + "'>" +
           "<p class='store-gallery-caption'>" + esc(st.color) + " — " + esc(galleryViewLabel(st.view, p)) + "</p>" +
+          (canSpin ? "<p class='store-spin-hint'>Drag the picture to spin it around</p>" : "") +
           "<div class='store-swatches'>" + colors.map(function (c) {
             return "<button type='button' class='store-swatch" + (c === st.color ? " active" : "") + "' data-gallery-color='" + esc(c) + "' style='background:" + (GALLERY_SWATCH[c] || "#ddd6c8") + "' title='" + esc(c) + "' aria-label='Show " + esc(c) + "'></button>";
           }).join("") + "</div>" +
@@ -4200,7 +4216,7 @@ function genBindInteractive(node) {
            for it — lifestyle, photos, size chart — never a Front thumb
            pointing at the card photo. If the view in progress is one of
            the missing ones, fall back to the first view that exists. */
-        var viewOrder = ["lifestyle", "photo0", "photo1", "photo2", "photo3", "sizeChart", "front", "back", "folded", "styled"];
+        var viewOrder = ["lifestyle", "photo0", "photo1", "photo2", "photo3", "sizeChart", "front", "right", "back", "left", "folded", "styled"];
         if (!galleryHasView(p, st.color, st.view)) {
           var fallbackView = null;
           viewOrder.forEach(function (k) {
@@ -4208,6 +4224,14 @@ function genBindInteractive(node) {
           });
           if (fallbackView) st.view = fallbackView;
         }
+        updateGalleryDisplay(gal, p, st);
+        /* Sizes and the price depend on the colour — refresh them. */
+        if (colorBtn) refreshDetailOptions(p);
+      });
+      /* Refresh a gallery's picture, caption, swatches and
+         thumbnails after its colour or view changed — shared by
+         the click handler and the drag-to-spin handler. */
+      function updateGalleryDisplay(gal, p, st) {
         var img = gal.querySelector(".store-main-img");
         if (img) img.src = gallerySrc(p, st.color, st.view);
         var cap = gal.querySelector(".store-gallery-caption");
@@ -4222,9 +4246,53 @@ function genBindInteractive(node) {
           var ti = b.querySelector("img");
           if (ti) ti.src = gallerySrc(p, st.color, k);
         });
-        /* Sizes and the price depend on the colour — refresh them. */
-        if (colorBtn) refreshDetailOptions(p);
+      }
+      /* Drag-to-spin: on a gallery with the spin class, a sideways
+         drag on the main picture turns the product through its side
+         views. 60px of drag = one view; a vertical drag still
+         scrolls the page (the CSS gives the picture
+         touch-action: pan-y). Works with mouse and touch. */
+      var spinDrag = null;
+      document.getElementById("storeGrid").addEventListener("pointerdown", function (e) {
+        var img = e.target && e.target.closest ? e.target.closest(".store-main-img") : null;
+        if (!img) return;
+        var gal = img.closest("[data-gallery]");
+        if (!gal || !gal.classList.contains("spin")) return;
+        var name = gal.getAttribute("data-gallery");
+        var p = null;
+        products.forEach(function (it) { if (it.name === name) p = it; });
+        if (!p || !p.images) return;
+        var st = galleryState[name];
+        if (!st) return;
+        var views = spinViewsFor(p, st.color);
+        if (views.length < 3) return;
+        var startIdx = views.indexOf(st.view);
+        if (startIdx === -1) { st.view = "front"; updateGalleryDisplay(gal, p, st); startIdx = 0; }
+        spinDrag = { gal: gal, p: p, st: st, views: views,
+          startX: e.clientX, startIdx: startIdx,
+          lastSteps: 0, pointerId: e.pointerId };
+        try { img.setPointerCapture(e.pointerId); } catch (err) {}
+        img.classList.add("dragging");
       });
+      document.getElementById("storeGrid").addEventListener("pointermove", function (e) {
+        if (!spinDrag || e.pointerId !== spinDrag.pointerId) return;
+        var dx = e.clientX - spinDrag.startX;
+        var steps = dx >= 0 ? Math.floor(dx / 60) : Math.ceil(dx / 60);
+        if (steps === spinDrag.lastSteps) return;
+        spinDrag.lastSteps = steps;
+        var n = spinDrag.views.length;
+        var idx = ((spinDrag.startIdx + steps) % n + n) % n;
+        spinDrag.st.view = spinDrag.views[idx];
+        updateGalleryDisplay(spinDrag.gal, spinDrag.p, spinDrag.st);
+      });
+      function endSpinDrag(e) {
+        if (!spinDrag || (e && e.pointerId !== spinDrag.pointerId)) return;
+        var img = spinDrag.gal.querySelector(".store-main-img");
+        if (img) img.classList.remove("dragging");
+        spinDrag = null;
+      }
+      document.getElementById("storeGrid").addEventListener("pointerup", endSpinDrag);
+      document.getElementById("storeGrid").addEventListener("pointercancel", endSpinDrag);
       window.scrollTo(0, 0);
     });
   }
