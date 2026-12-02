@@ -72,6 +72,16 @@ const SELLABLE_PRODUCT_IDS = [
   "6b04812a294e2ede830bcb6a", // "Chameleon and Bee Kiss-Cut Sticker"
   "6b0736aa31aa8d3ed10b2752", // "Hummingbird and Hibiscus Kiss-Cut Sticker"
   "6b074d09ee8120dbb70bcb10", // "Hummingbird and Coneflower Kiss-Cut Sticker"
+  "6b0c73eb3537f93c80065db0", // "Watercolor Flowers Mug"
+  "6b0c5f86a1a9e69c94093385", // "Wildflower Meadow Mug"
+  "6b0bc7a4e2ceabdf5f095879", // "Chameleon and Pink Blossom Mug"
+  "6b0bc5f3e2ceabdf5f0956e1", // "Birch Trees and Birds Mug"
+  "6b0bc50c863e1669a50aecd1", // "Birch Trees and Birds Black Mug"
+  "6b0ba86a03aa4f85b606ff4a", // "Praying Mantis in the Leaves Puzzle"
+  "6b0b222d68f01f44170f7fb9", // "Bluebird at Sunset Puzzle"
+  "6b0752477cf00fd59d01dabf", // "Lion and Monarch Butterfly Kiss-Cut Sticker"
+  "6b075094a9e4052d7301274b", // "Cardinal and Sunflower Kiss-Cut Sticker"
+  "6b07a43c219864733006dc76", // "Birds and Blooms Greeting Cards (5-Pack)"
 ];
 
 const MAX_QUANTITY = 10; // sanity cap per order
@@ -170,6 +180,17 @@ async function fetchPrintifyProduct(env, productId) {
    variant names its two option ids. They are resolved by option TYPE,
    not position, so a blueprint that orders them differently still
    works. price is Printify's retail price, in integer cents. */
+/* Default colour for products with no colour option at all
+   (size-only: puzzles, the black mug, greeting cards). Without this,
+   liveVariants skips every variant and the product can never be sold;
+   anything else colour-less falls back to White. */
+const DEFAULT_COLORS = {
+  "6b0bc50c863e1669a50aecd1": "Black", // "Birch Trees and Birds Black Mug"
+  "6b0ba86a03aa4f85b606ff4a": "White", // "Praying Mantis in the Leaves Puzzle"
+  "6b0b222d68f01f44170f7fb9": "White", // "Bluebird at Sunset Puzzle"
+  "6b07a43c219864733006dc76": "White", // "Birds and Blooms Greeting Cards (5-Pack)"
+};
+
 function liveVariants(product) {
   const byId = {};
   (product.options || []).forEach(function (opt) {
@@ -191,7 +212,10 @@ function liveVariants(product) {
       if (o.type === "color" || o.type === "surface") color = o.title;
       if (o.type === "size") size = o.title;
     });
-    if (!color || !size) return; // a variant we cannot describe is not sold
+    // No colour option on this product (puzzles, black mug, greeting
+    // cards): use its default colour so the variant is still sold.
+    if (!color) color = DEFAULT_COLORS[product.id] || "White";
+    if (!size) return; // a variant we cannot describe is not sold
     out.push({
       variantId: v.id,
       color: color,
