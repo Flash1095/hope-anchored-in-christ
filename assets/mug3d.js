@@ -109,8 +109,8 @@
       var scene = new THREE.Scene();
       viewer.scene = scene;
       var camera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
-      camera.position.set(0, H * 1.05, 5.2);
-      camera.lookAt(0, H * 0.20, 0);
+      camera.position.set(0, H * 1.15, 5.2);
+      camera.lookAt(0, H * 0.45, 0);
       viewer.camera = camera;
       scene.add(new THREE.AmbientLight(0xffffff, 0.55));
       var key = new THREE.DirectionalLight(0xffffff, 1.15);
@@ -307,8 +307,8 @@
         var child = group.children.pop();
         if (child.geometry) child.geometry.dispose();
       }
-      viewer.camera.position.set(0, H * 1.05, 5.2);
-      viewer.camera.lookAt(0, H * 0.20, 0);
+      viewer.camera.position.set(0, H * 1.15, 5.2);
+      viewer.camera.lookAt(0, H * 0.45, 0);
       var outer = new viewer.three.Mesh(
         new viewer.three.CylinderGeometry(R, R, H, 64, 1, true),
         viewer.bodyMat);
