@@ -243,7 +243,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "368";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "369";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -4245,6 +4245,12 @@ function genBindInteractive(node) {
       });
       document.getElementById("storeGrid").addEventListener("click", function (e) {
         var t = e.target;
+        var gal = t.closest ? t.closest("[data-gallery]") : null;
+        var p = null;
+        if (gal) {
+          var gname = gal.getAttribute("data-gallery");
+          products.forEach(function (it) { if (it.name === gname) p = it; });
+        }
         var pageBtn = t.closest ? t.closest("[data-store-page]") : null;
         if (pageBtn) {
           var np = parseInt(pageBtn.getAttribute("data-store-page"), 10);
@@ -4266,12 +4272,13 @@ function genBindInteractive(node) {
           return;
         }
         /* 3D / Photos toggle on mug pages. */
-        if (t.hasAttribute("data-view-mode")) {
+        var modeBtn = t.closest ? t.closest("[data-view-mode]") : null;
+        if (modeBtn) {
           if (!gal || !p || !p.model3d) return;
-          var mode = t.getAttribute("data-view-mode");
+          var mode = modeBtn.getAttribute("data-view-mode");
           var v3 = gal.querySelector(".store-3d-view");
           var vph = gal.querySelector(".store-photo-view");
-          gal.querySelectorAll(".store-view-btn").forEach(function (b) { b.classList.toggle("active", b === t); });
+          gal.querySelectorAll(".store-view-btn").forEach(function (b) { b.classList.toggle("active", b === modeBtn); });
           if (v3) v3.style.display = mode === "3d" ? "" : "none";
           if (vph) vph.style.display = mode === "photos" ? "" : "none";
           var vw = window.__hacDetailMug3D;
@@ -4279,22 +4286,20 @@ function genBindInteractive(node) {
           return;
         }
         /* 3D angle presets: turn the model to the named side. */
-        if (t.hasAttribute("data-spin-angle")) {
+        var angleBtn = t.closest ? t.closest("[data-spin-angle]") : null;
+        if (angleBtn) {
           var vw2 = window.__hacDetailMug3D;
           if (vw2) {
-            vw2.setAngle(Number(t.getAttribute("data-spin-angle")) || 0);
-            gal.querySelectorAll(".store-angle-btn").forEach(function (b) { b.classList.toggle("active", b === t); });
+            vw2.setAngle(Number(angleBtn.getAttribute("data-spin-angle")) || 0);
+            if (gal) gal.querySelectorAll(".store-angle-btn").forEach(function (b) { b.classList.toggle("active", b === angleBtn); });
           }
           return;
         }
         var colorBtn = t.closest ? t.closest("[data-gallery-color]") : null;
         var viewBtn = t.closest ? t.closest("[data-gallery-view]") : null;
         if (!colorBtn && !viewBtn) return;
-        var gal = (colorBtn || viewBtn).closest("[data-gallery]");
         if (!gal) return;
         var name = gal.getAttribute("data-gallery");
-        var p = null;
-        products.forEach(function (it) { if (it.name === name) p = it; });
         if (!p || !p.images) return;
         var st = galleryState[name] || (galleryState[name] = { color: (productColors(p)[0] || "White"), view: "front" });
         if (colorBtn) st.color = colorBtn.getAttribute("data-gallery-color");

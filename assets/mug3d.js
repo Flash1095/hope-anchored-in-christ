@@ -58,7 +58,7 @@
     var viewer = {
       container: container, config: config, colourHex: colourHex,
       rotation: Math.PI, targetRotation: null, velocity: 0,
-      dragging: false, lastX: 0, lastInteraction: 0, disposed: false,
+      dragging: false, lastX: 0, lastInteraction: 0, userInteracted: false, disposed: false,
       paused: false, raf: 0, three: null, renderer: null, scene: null,
       camera: null, group: null, bodyMat: null, accentMat: null,
       texture: null, textureCanvas: null, artImage: null, artLoaded: false,
@@ -67,8 +67,11 @@
 
     /* ---- mug proportions (11oz diameter = 2 units) ---- */
     function dims() {
-      if (viewer.size === "15oz") return { R: 1.094, H: 1.375 };
-      return { R: 1.0, H: 1.172 };
+      /* Real mug proportions: 11oz is 3.75" tall on a 3.2" diameter
+         (H/D 1.17), 15oz is 4.4" on 3.5" (H/D 1.26) — with the 11oz
+         diameter as 2 units. (v368 used half the height: a squat band.) */
+      if (viewer.size === "15oz") return { R: 1.094, H: 2.75 };
+      return { R: 1.0, H: 2.34 };
     }
 
     /* ---- the print texture: body colour + the artwork wrapped ---- */
@@ -103,8 +106,8 @@
       var scene = new THREE.Scene();
       viewer.scene = scene;
       var camera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
-      camera.position.set(0, H * 0.82, 4.6);
-      camera.lookAt(0, H * 0.46, 0);
+      camera.position.set(0, H * 0.95, 4.6);
+      camera.lookAt(0, H * 0.42, 0);
       viewer.camera = camera;
       scene.add(new THREE.AmbientLight(0xffffff, 0.55));
       var key = new THREE.DirectionalLight(0xffffff, 1.15);
@@ -113,6 +116,9 @@
       var fill = new THREE.DirectionalLight(0xffffff, 0.35);
       fill.position.set(-3, 1, 2);
       scene.add(fill);
+      var rimLight = new THREE.DirectionalLight(0xffffff, 0.5);
+      rimLight.position.set(-2, 2, -3);
+      scene.add(rimLight);
 
       var group = new THREE.Group();
       viewer.group = group;
@@ -163,15 +169,15 @@
       /* Handle: a half-torus tube in the YZ plane, bulging to +Z
          (opposite the artwork), attached top and bottom. */
       var pts = [];
-      var cy = H * 0.55, hr = 0.42;
+      var cy = H * 0.55, ha = H * 0.32, hb = 0.45;
       for (var i = 0; i <= 16; i++) {
         var t = (i / 16) * Math.PI;
-        pts.push(new THREE.Vector3(0, cy + hr * Math.cos(t),
-          R - 0.02 + hr * Math.sin(t)));
+        pts.push(new THREE.Vector3(0, cy + ha * Math.cos(t),
+          R - 0.02 + hb * Math.sin(t)));
       }
       var curve = new THREE.CatmullRomCurve3(pts);
       var handle = new THREE.Mesh(
-        new THREE.TubeGeometry(curve, 32, 0.075, 12, false),
+        new THREE.TubeGeometry(curve, 32, 0.10, 12, false),
         viewer.accentMat);
       group.add(handle);
       /* Base disc (seen from below). */
@@ -215,8 +221,8 @@
           viewer.rotation += viewer.velocity * dt;
           viewer.velocity *= Math.pow(0.94, dt);
           if (Math.abs(viewer.velocity) < 0.0005) viewer.velocity = 0;
-        } else if (!reducedMotion && (t - viewer.lastInteraction > 3000)) {
-          viewer.rotation += 0.0035 * dt; /* gentle auto-spin when idle */
+        } else if (!reducedMotion && !viewer.userInteracted) {
+          viewer.rotation += 0.0015 * dt; /* gentle auto-spin until the shopper takes over */
         }
       }
       if (viewer.group) viewer.group.rotation.y = viewer.rotation;
@@ -225,6 +231,7 @@
 
     function onPointerDown(e) {
       if (viewer.disposed) return;
+      viewer.userInteracted = true;
       viewer.dragging = true;
       viewer.lastX = e.clientX;
       viewer.velocity = 0;
@@ -238,8 +245,8 @@
       var dx = e.clientX - viewer.lastX;
       viewer.lastX = e.clientX;
       /* Drag right shows the mug's right side (front -> right -> back). */
-      viewer.rotation -= dx * 0.008;
-      viewer.velocity = -dx * 0.008;
+      viewer.rotation -= dx * 0.016;
+      viewer.velocity = -dx * 0.016;
       viewer.lastInteraction = performance.now();
     }
     function endDrag(e) {
@@ -262,6 +269,7 @@
     };
     viewer.setAngle = function (deg) {
       /* deg: 0 = front, 90 = right side, 180 = back, 270 = left side. */
+      viewer.userInteracted = true;
       var base = Math.PI;
       viewer.targetRotation = base - (deg * Math.PI / 180);
       viewer.lastInteraction = performance.now();
@@ -277,8 +285,8 @@
         var child = group.children.pop();
         if (child.geometry) child.geometry.dispose();
       }
-      viewer.camera.position.set(0, H * 0.82, 4.6);
-      viewer.camera.lookAt(0, H * 0.46, 0);
+      viewer.camera.position.set(0, H * 0.95, 4.6);
+      viewer.camera.lookAt(0, H * 0.42, 0);
       var outer = new viewer.three.Mesh(
         new viewer.three.CylinderGeometry(R, R, H, 64, 1, true),
         viewer.bodyMat);
@@ -301,15 +309,15 @@
       rim.position.y = H;
       group.add(rim);
       var pts = [];
-      var cy = H * 0.55, hr = 0.42;
+      var cy = H * 0.55, ha = H * 0.32, hb = 0.45;
       for (var i = 0; i <= 16; i++) {
         var t = (i / 16) * Math.PI;
-        pts.push(new viewer.three.Vector3(0, cy + hr * Math.cos(t),
-          R - 0.02 + hr * Math.sin(t)));
+        pts.push(new viewer.three.Vector3(0, cy + ha * Math.cos(t),
+          R - 0.02 + hb * Math.sin(t)));
       }
       var curve = new viewer.three.CatmullRomCurve3(pts);
       group.add(new viewer.three.Mesh(
-        new viewer.three.TubeGeometry(curve, 32, 0.075, 12, false),
+        new viewer.three.TubeGeometry(curve, 32, 0.10, 12, false),
         viewer.accentMat));
       var base = new viewer.three.Mesh(
         new viewer.three.CircleGeometry(R * 0.98, 48), viewer.accentMat);
