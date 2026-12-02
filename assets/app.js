@@ -243,7 +243,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "367";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "368";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -3831,17 +3831,39 @@ function genBindInteractive(node) {
            hint; the drag handler on #storeGrid does the rest. */
         var spinViews = spinViewsFor(p, st.color);
         var canSpin = spinViews.length >= 3;
-        var html = "<div class='store-gallery" + (canSpin ? " spin" : "") + "' data-gallery='" + esc(p.name) + "'>" +
-          "<img class='store-main-img' draggable='false' src='" + esc(gallerySrc(p, st.color, st.view)) + "' alt='" + esc(p.name) + "'>" +
+        /* The photo gallery, split out so a 3D mug can show it as the
+           Photos mode under the 3D viewer instead. Non-mug products
+           keep the original order: picture, caption, hint, swatches,
+           thumbnails. */
+        var mainHtml = "<img class='store-main-img' draggable='false' src='" + esc(gallerySrc(p, st.color, st.view)) + "' alt='" + esc(p.name) + "'>" +
           "<p class='store-gallery-caption'>" + esc(st.color) + " — " + esc(galleryViewLabel(st.view, p)) + "</p>" +
-          (canSpin ? "<p class='store-spin-hint'>Drag the picture to spin it around</p>" : "") +
-          "<div class='store-swatches'>" + colors.map(function (c) {
+          (canSpin ? "<p class='store-spin-hint'>Drag the picture to spin it around</p>" : "");
+        var swatchHtml = "<div class='store-swatches'>" + colors.map(function (c) {
             return "<button type='button' class='store-swatch" + (c === st.color ? " active" : "") + "' data-gallery-color='" + esc(c) + "' style='background:" + (GALLERY_SWATCH[c] || "#ddd6c8") + "' title='" + esc(c) + "' aria-label='Show " + esc(c) + "'></button>";
-          }).join("") + "</div>" +
-          "<div class='store-thumbs'>" + views.map(function (vw) {
+          }).join("") + "</div>";
+        var thumbHtml = "<div class='store-thumbs'>" + views.map(function (vw) {
             return "<button type='button' class='store-thumb" + (vw.key === st.view ? " active" : "") + "' data-gallery-view='" + vw.key + "'" + (galleryHasView(p, st.color, vw.key) ? "" : " style='display:none'") + "><img src='" + esc(gallerySrc(p, st.color, vw.key)) + "' alt='" + esc(vw.label) + "'><span>" + esc(vw.label) + "</span></button>";
-          }).join("") + "</div>" +
-          "</div>";
+          }).join("") + "</div>";
+        var html;
+        if (p.model3d) {
+          /* Real 3D mug: a 3D/Photos toggle, the 3D viewer (canvas +
+             angle presets), the photo gallery hidden as Photos mode,
+             and the swatches shared by both modes. */
+          html = "<div class='store-gallery" + (canSpin ? " spin" : "") + "' data-gallery='" + esc(p.name) + "'>" +
+            "<div class='store-view-toggle'><button type='button' class='store-view-btn active' data-view-mode='3d'>3D</button><button type='button' class='store-view-btn' data-view-mode='photos'>Photos</button></div>" +
+            "<div class='store-3d-view'><div class='store-3d-canvas'><canvas></canvas></div>" +
+            "<p class='store-3d-hint'>Drag to spin it around</p>" +
+            "<div class='store-3d-angles'>" +
+            "<button type='button' class='store-angle-btn active' data-spin-angle='0'>Front</button>" +
+            "<button type='button' class='store-angle-btn' data-spin-angle='90'>Right side</button>" +
+            "<button type='button' class='store-angle-btn' data-spin-angle='180'>Back</button>" +
+            "<button type='button' class='store-angle-btn' data-spin-angle='270'>Left side</button>" +
+            "</div></div>" +
+            "<div class='store-photo-view' style='display:none'>" + mainHtml + thumbHtml + "</div>" +
+            swatchHtml + "</div>";
+        } else {
+          html = "<div class='store-gallery" + (canSpin ? " spin" : "") + "' data-gallery='" + esc(p.name) + "'>" + mainHtml + swatchHtml + thumbHtml + "</div>";
+        }
         return html;
       }
       function storeTrustHtml() {
@@ -3991,7 +4013,46 @@ function genBindInteractive(node) {
         }
         if (priceEl) priceEl.textContent = detailPriceText(p);
       }
+      /* The 3D mug viewer for the product detail being viewed (one at
+         a time, kept on window so a re-render can dispose it). */
+      function mug3dColours(p, color) {
+        var hex = GALLERY_SWATCH[color] || "#ffffff";
+        if (p.model3d && p.model3d.twoTone) return { body: "#ffffff", accent: hex };
+        return { body: hex, accent: hex };
+      }
+      function disposeDetailMug3D() {
+        var vw = window.__hacDetailMug3D;
+        if (vw) { try { vw.dispose(); } catch (e) {} window.__hacDetailMug3D = null; }
+      }
+      function initDetailMug3D(p) {
+        disposeDetailMug3D();
+        if (!p || !p.model3d || typeof HacMug3D === "undefined") return;
+        var container = document.querySelector(".store-3d-canvas");
+        if (!container) return;
+        /* No 3D (WebGL / three.js unavailable) — show the photos. */
+        function showPhotoView() {
+          var gal = container.closest("[data-gallery]");
+          if (!gal) return;
+          var v3 = gal.querySelector(".store-3d-view");
+          var vph = gal.querySelector(".store-photo-view");
+          if (v3) v3.style.display = "none";
+          if (vph) vph.style.display = "";
+          var tg = gal.querySelector(".store-view-toggle");
+          if (tg) tg.style.display = "none";
+        }
+        var st = galleryState[p.name];
+        var color = st ? st.color : ((liveColors[p.name] || productColors(p))[0] || "White");
+        var cols = mug3dColours(p, color);
+        var cfg = p.model3d;
+        var sizeEl = document.getElementById("detailSize");
+        if (sizeEl && sizeEl.value) cfg = Object.assign({}, cfg, { size: sizeEl.value });
+        var viewer = HacMug3D.init(container, cfg, cols.body, ASSET_V);
+        if (!viewer) { showPhotoView(); return; }
+        viewer.onFail = function () { showPhotoView(); };
+        window.__hacDetailMug3D = viewer;
+      }
       function renderDetail(p) {
+        disposeDetailMug3D();
         var wrap = document.getElementById("storeGrid");
         if (!wrap) return;
         var html = "<p class='store-back'><a href='#/store'>&larr; Back to the store</a></p>";
@@ -4029,7 +4090,11 @@ function genBindInteractive(node) {
              without this the price stays at the first size's price even
              when a dearer size (e.g. sweatshirt 3XL, $42.99) is chosen. */
           var sizeEl0 = document.getElementById("detailSize");
-          if (sizeEl0) sizeEl0.addEventListener("change", function () { refreshDetailOptions(p); });
+          if (sizeEl0) sizeEl0.addEventListener("change", function () {
+            refreshDetailOptions(p);
+            var vw = window.__hacDetailMug3D;
+            if (vw && sizeEl0.value) vw.setSize(sizeEl0.value);
+          });
           /* Live colours, sizes and prices from /config. When they land,
              the gallery re-renders with the live swatches and the size
              + price refresh. Guarded against navigating away mid-load. */
@@ -4052,6 +4117,7 @@ function genBindInteractive(node) {
             });
           }
         }
+        initDetailMug3D(p);
       }
       /* Add the detail page's selected colour/size/qty to the cart. The
          variant must resolve live first — if /config has not loaded, it
@@ -4199,6 +4265,28 @@ function genBindInteractive(node) {
           if (addP) handleAddToCart(addP);
           return;
         }
+        /* 3D / Photos toggle on mug pages. */
+        if (t.hasAttribute("data-view-mode")) {
+          if (!gal || !p || !p.model3d) return;
+          var mode = t.getAttribute("data-view-mode");
+          var v3 = gal.querySelector(".store-3d-view");
+          var vph = gal.querySelector(".store-photo-view");
+          gal.querySelectorAll(".store-view-btn").forEach(function (b) { b.classList.toggle("active", b === t); });
+          if (v3) v3.style.display = mode === "3d" ? "" : "none";
+          if (vph) vph.style.display = mode === "photos" ? "" : "none";
+          var vw = window.__hacDetailMug3D;
+          if (vw) { if (mode === "3d") vw.resume(); else vw.pause(); }
+          return;
+        }
+        /* 3D angle presets: turn the model to the named side. */
+        if (t.hasAttribute("data-spin-angle")) {
+          var vw2 = window.__hacDetailMug3D;
+          if (vw2) {
+            vw2.setAngle(Number(t.getAttribute("data-spin-angle")) || 0);
+            gal.querySelectorAll(".store-angle-btn").forEach(function (b) { b.classList.toggle("active", b === t); });
+          }
+          return;
+        }
         var colorBtn = t.closest ? t.closest("[data-gallery-color]") : null;
         var viewBtn = t.closest ? t.closest("[data-gallery-view]") : null;
         if (!colorBtn && !viewBtn) return;
@@ -4227,6 +4315,11 @@ function genBindInteractive(node) {
         updateGalleryDisplay(gal, p, st);
         /* Sizes and the price depend on the colour — refresh them. */
         if (colorBtn) refreshDetailOptions(p);
+        /* The 3D mug follows the colour swatch. */
+        if (colorBtn && p.model3d) {
+          var vw3 = window.__hacDetailMug3D;
+          if (vw3) { var cols3 = mug3dColours(p, st.color); vw3.setColour(cols3.body, cols3.accent); }
+        }
       });
       /* Refresh a gallery's picture, caption, swatches and
          thumbnails after its colour or view changed — shared by
