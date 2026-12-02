@@ -62,6 +62,7 @@ var HAC_PRODUCT_IDS = {
   "Chameleon and Bee Kiss-Cut Sticker": "6b04812a294e2ede830bcb6a",
   "Hummingbird and Hibiscus Kiss-Cut Sticker": "6b0736aa31aa8d3ed10b2752",
   "Hummingbird and Coneflower Kiss-Cut Sticker": "6b074d09ee8120dbb70bcb10",
+  "Birds and Coneflowers Black Mug": "6b105d852f092f163c07d8e8",
   "Watercolor Flowers Mug": "6b0c73eb3537f93c80065db0",
   "Wildflower Meadow Mug": "6b0c5f86a1a9e69c94093385",
   "Chameleon and Pink Blossom Mug": "6b0bc7a4e2ceabdf5f095879",

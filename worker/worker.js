@@ -82,6 +82,7 @@ const SELLABLE_PRODUCT_IDS = [
   "6b0752477cf00fd59d01dabf", // "Lion and Monarch Butterfly Kiss-Cut Sticker"
   "6b075094a9e4052d7301274b", // "Cardinal and Sunflower Kiss-Cut Sticker"
   "6b07a43c219864733006dc76", // "Birds and Blooms Greeting Cards (5-Pack)"
+  "6b105d852f092f163c07d8e8", // "Birds and Coneflowers Black Mug"
 ];
 
 const MAX_QUANTITY = 10; // sanity cap per order
@@ -189,6 +190,7 @@ const DEFAULT_COLORS = {
   "6b0ba86a03aa4f85b606ff4a": "White", // "Praying Mantis in the Leaves Puzzle"
   "6b0b222d68f01f44170f7fb9": "White", // "Bluebird at Sunset Puzzle"
   "6b07a43c219864733006dc76": "White", // "Birds and Blooms Greeting Cards (5-Pack)"
+  "6b105d852f092f163c07d8e8": "Black", // "Birds and Coneflowers Black Mug"
 };
 
 function liveVariants(product) {
