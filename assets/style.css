@@ -754,6 +754,16 @@ html[data-theme="dark"] .retro-home .retro-step-title, html[data-theme="dark"] .
 
 /* ---------- read aloud (Listen, v229) ---------- */
 .listen-btn { margin: 0.6rem 0 1rem; }
+/* Recorded post audio (Listen player on blog posts, v373): the same voice
+   reads every post. New posts need assets/audio/<slug>.mp3 to match. */
+.post-audio { display: flex; align-items: center; gap: 0.7rem; margin: 0.6rem 0 1rem; flex-wrap: wrap; }
+.post-audio-label { font-weight: 700; color: #1B2A4E; white-space: nowrap; }
+.post-audio audio { width: 100%; max-width: 28rem; }
+.post-voice-btn { background: #fff; color: #1B2A4E; border: 1px solid #1B2A4E; border-radius: 999px; padding: 0.35rem 0.8rem; font-weight: 700; cursor: pointer; font-size: 0.9rem; white-space: nowrap; }
+.post-voice-btn.active { background: #e91e63; border-color: #e91e63; color: #fff; }
+html[data-theme="dark"] .post-audio-label { color: #edf0f7; }
+html[data-theme="dark"] .post-voice-btn { background: #132A4C; color: #edf0f7; border-color: #edf0f7; }
+html[data-theme="dark"] .post-voice-btn.active { background: #e91e63; border-color: #e91e63; color: #fff; }
 .audio-bar[hidden] { display: none; }
 .audio-bar {
   position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%);

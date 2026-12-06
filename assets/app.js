@@ -243,7 +243,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "372";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "373";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -3602,10 +3602,25 @@ function genBindInteractive(node) {
         app.innerHTML = '<a class="back-link" href="#/blog">&larr; All posts</a><article class="post-body"><h2>' +
           esc(post.title) + '</h2><p class="post-meta">' + esc(shortDate(post.date)) +
           (post.category ? " &middot; " + esc(post.category) : "") +
-          (post.scripture ? " &middot; " + linkifyScriptureRefs(post.scripture) : "") + "</p>" + seriesNav(post) +
+          (post.scripture ? " &middot; " + linkifyScriptureRefs(post.scripture) : "") + "</p>" +
+          "<div class='post-audio'><span class='post-audio-label'>Listen</span><button type='button' class='post-voice-btn active' data-voice='male'>Male</button><button type='button' class='post-voice-btn' data-voice='female'>Female</button><audio controls preload='none' src='assets/audio/" + esc(post.slug) + ".mp3?v=" + ASSET_V + "'></audio></div>" + seriesNav(post) +
           (POST_ART[post.slug] ? "<img class='post-art' src='" + esc(POST_ART[post.slug]) + "' alt=''>" : "") +
           renderMarkdown(body) + "</article>";
-        mountListenButton(function () { return post.title + ". " + body; });
+        (function () {
+          var audioEl = app.querySelector(".post-audio audio");
+          var vbtns = app.querySelectorAll(".post-voice-btn");
+          vbtns.forEach(function (b) {
+            b.addEventListener("click", function () {
+              vbtns.forEach(function (x) { x.classList.remove("active"); });
+              b.classList.add("active");
+              if (!audioEl) return;
+              var v = b.getAttribute("data-voice");
+              audioEl.src = "assets/audio/" + post.slug + (v === "female" ? "-female" : "") + ".mp3?v=" + ASSET_V;
+              audioEl.load();
+              audioEl.play();
+            });
+          });
+        })();
         loadShopLinkProducts().then(function (prods) {
           var box = postShopBoxHtml(post.slug, prods);
           if (!box) return;
