@@ -863,10 +863,34 @@ html[data-theme="dark"] .shop-box-item .shop-box-name, html[data-theme="dark"] .
 .store-pager .btn:disabled { opacity: 0.45; cursor: default; }
 .store-page-ellipsis { color: var(--muted); padding: 0 0.2rem; }
 html[data-theme="dark"] .store-sort select { background: #132A4C; color: #edf0f7; }
+/* Category tiles in dark mode (v375): dark navy card, light text,
+   active tile keeps the rose border on a dark rose tint. */
+html[data-theme="dark"] .store-cat-tile { background: #132A4C; border-color: #2a3f66; }
+html[data-theme="dark"] .store-cat-tile-name { color: #eef1f7; }
+html[data-theme="dark"] .store-cat-tile-count { color: #a9b2c6; }
+html[data-theme="dark"] .store-cat-tile.active { border-color: #e91e63; background: #3a1f2e; }
 /* Etsy-simple store cards: picture + title only, the whole card links to
    the product's detail view. */
 .store-simple-link { display: block; color: inherit; text-decoration: none; }
 .store-simple-link h3 { margin: 0.4rem 0 0; }
+/* Category tiles (v375): visual "Shop by category" cards on the main
+   store page, replacing the old category chips. 2 columns on phone,
+   3 on desktop; image cropped to a consistent height. */
+.store-cat-heading { margin: 1.2rem 0 0.6rem; font-size: 1.25rem; }
+.store-cat-tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; margin-bottom: 0.4rem; }
+@media (min-width: 700px) { .store-cat-tiles { grid-template-columns: repeat(3, 1fr); } }
+.store-cat-tile {
+  background: #fff; border: 1px solid #e5e7ef; border-radius: 16px; overflow: hidden;
+  padding: 0; cursor: pointer; text-align: left; display: block; font: inherit; color: inherit;
+}
+.store-cat-tile img { display: block; width: 100%; height: 140px; object-fit: cover; }
+@media (min-width: 700px) { .store-cat-tile img { height: 170px; } }
+.store-cat-tile-name {
+  display: block; font-family: "Playfair Display", Georgia, serif; font-weight: 700;
+  color: var(--navy); padding: 0.6rem 0.8rem 0; font-size: 1rem; line-height: 1.3;
+}
+.store-cat-tile-count { display: block; color: var(--muted); font-size: 0.9rem; padding: 0 0.8rem 0.7rem; }
+.store-cat-tile.active { border: 2px solid var(--gold); background: var(--pastel-pink); }
 .store-back { margin: 0 0 1rem; }
 /* Reference-shop store look (Lorraine 2026-11-18): warm cream page,
    bare two-column product cards with the real price and a "Find your

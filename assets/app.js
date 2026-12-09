@@ -243,7 +243,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "374";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "375";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -3759,6 +3759,17 @@ function genBindInteractive(node) {
          { name, loaded } — refreshDetailOptions reads it. */
       var detailLive = { name: null, loaded: false };
       function productCategory(p) { return p.category || "Uncategorized"; }
+      /* Newest product in a category (store.json is oldest-first, so the
+         last one) — the picture for that category's tile. */
+      function newestInCategory(cat) {
+        var found = null;
+        products.forEach(function (p) { if (productCategory(p) === cat) found = p; });
+        return found;
+      }
+      function repImage(p) {
+        if (!p) return "";
+        return p.image || gallerySrc(p, (productColors(p)[0] || "White"), "front");
+      }
       function productPrice(p) {
         var m = (p.price || "").match(/\$([\d,]+(?:\.\d+)?)/);
         return m ? parseFloat(m[1].replace(/,/g, "")) : null;
@@ -3914,13 +3925,24 @@ function genBindInteractive(node) {
           if (STORE_CATEGORIES.indexOf(c) === -1 && c !== "Uncategorized") cats.push(c);
         });
         if (counts["Uncategorized"]) cats.push("Uncategorized");
-        var chipsEl = document.getElementById("storeCategoryChips");
-        if (chipsEl) {
-          chipsEl.innerHTML = "<span class='chip-label'>Category:</span>" +
-            "<button class='chip" + (state.category === "" ? " active" : "") + "' data-category=''>All (" + base.length + ")</button>" +
+        /* Category tiles (v375): one tile per category with products, plus
+           All first. Counts come from the same base/counts logic the old
+           chips used; the picture is the newest product in the category
+           (store.json is oldest-first, so the last one). */
+        var tilesEl = document.getElementById("storeCategoryTiles");
+        if (tilesEl) {
+          var allRep = products.length ? products[products.length - 1] : null;
+          tilesEl.innerHTML = "<h3 class='store-cat-heading'>Shop by category</h3><div class='store-cat-tiles'>" +
+            "<button type='button' class='store-cat-tile" + (state.category === "" ? " active" : "") + "' data-category=''>" +
+            "<img src='" + esc(repImage(allRep)) + "' alt=''>" +
+            "<span class='store-cat-tile-name'>All products</span>" +
+            "<span class='store-cat-tile-count'>" + base.length + " product" + (base.length === 1 ? "" : "s") + "</span></button>" +
             cats.map(function (c) {
-              return "<button class='chip" + (state.category === c ? " active" : "") + "' data-category='" + esc(c) + "'>" + esc(c) + " (" + counts[c] + ")</button>";
-            }).join("");
+              return "<button type='button' class='store-cat-tile" + (state.category === c ? " active" : "") + "' data-category='" + esc(c) + "'>" +
+                "<img src='" + esc(repImage(newestInCategory(c))) + "' alt=''>" +
+                "<span class='store-cat-tile-name'>" + esc(c) + "</span>" +
+                "<span class='store-cat-tile-count'>" + counts[c] + " product" + (counts[c] === 1 ? "" : "s") + "</span></button>";
+            }).join("") + "</div>";
         }
         var filtered = base.filter(function (p) {
           return !state.category || productCategory(p) === state.category;
@@ -4225,14 +4247,14 @@ function genBindInteractive(node) {
       if (SHOW_PRINTIFY_LINKS && STORE_URL) html += "<p><a class='btn' href='" + esc(STORE_URL) + "'>Visit our shop</a></p>";
       html += "<p><a class='btn' href='#/art'>Browse the art</a></p>";
       if (DIGITAL_SHOP_URL) html += "<p><a class='btn' href='" + esc(DIGITAL_SHOP_URL) + "' target='_blank' rel='noopener'>Browse digital downloads</a></p>";
-      if (!detailProduct && products.length > 1) html += '<div class="controls"><input type="search" id="storeSearch" placeholder="Search the store…">' +
+      if (!detailProduct && products.length > 1) html += '<div id="storeCategoryTiles"></div>' +
+        '<div class="controls"><input type="search" id="storeSearch" placeholder="Search the store…">' +
         '<label class="store-sort">Sort: <select id="storeSort">' +
         '<option value="newest">Newest</option>' +
         '<option value="price-asc">Price: low to high</option>' +
         '<option value="price-desc">Price: high to low</option>' +
         '<option value="name">Name A–Z</option>' +
         '</select></label>' +
-        '<div class="chips" id="storeCategoryChips"></div>' +
         '<div class="chips"><span class="chip-label">Type:</span>' +
         '<button class="chip active" data-kind="">All</button>' +
         '<button class="chip" data-kind="Physical">Physical</button>' +
@@ -4254,13 +4276,17 @@ function genBindInteractive(node) {
         state.page = 1;
         renderGrid();
       });
-      var catEl = document.getElementById("storeCategoryChips");
-      if (catEl) catEl.addEventListener("click", function (e) {
+      var tilesEl = document.getElementById("storeCategoryTiles");
+      if (tilesEl) tilesEl.addEventListener("click", function (e) {
         var btn = e.target.closest ? e.target.closest("[data-category]") : null;
         if (!btn) return;
-        state.category = btn.getAttribute("data-category");
+        var cat = btn.getAttribute("data-category");
+        /* Tapping the already-active tile clears the filter back to All. */
+        state.category = (cat === state.category) ? "" : cat;
         state.page = 1;
         renderGrid();
+        var grid = document.getElementById("storeGrid");
+        if (grid && grid.scrollIntoView) grid.scrollIntoView();
       });
       app.querySelectorAll("[data-kind]").forEach(function (btn) {
         btn.addEventListener("click", function () {
