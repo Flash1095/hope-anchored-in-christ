@@ -72,7 +72,13 @@ var HAC_PRODUCT_IDS = {
   "Bluebird at Sunset Puzzle": "6b0b222d68f01f44170f7fb9",
   "Lion and Monarch Butterfly Kiss-Cut Sticker": "6b0752477cf00fd59d01dabf",
   "Cardinal and Sunflower Kiss-Cut Sticker": "6b075094a9e4052d7301274b",
-  "Birds and Blooms Greeting Cards (5-Pack)": "6b07a43c219864733006dc76"
+  "Birds and Blooms Greeting Cards (5-Pack)": "6b07a43c219864733006dc76",
+  "Funny German Shepherd Canvas Wall Art": "6b0e388b52de3f08940e1ac8",
+  "Egret Catching a Fish Canvas Wall Art": "6b10b2809a01d340b505d1d3",
+  "Cardinal on a Sunflower in the Rain Canvas Wall Art": "6b10b55a3b166503c90481a4",
+  "Cardinal on a Cactus Canvas Wall Art": "6b12eff6bbfd04d8ec05a474",
+  "Sunflower and Firefly Canvas Wall Art": "6b174be014e2ac1d7e09adea",
+  "Egret with Chicks in a Nest Canvas Wall Art": "6b1767e5305f30fc330ffe54"
 };
 
 // Countries the checkout offers. Printify ships to many more; extend this

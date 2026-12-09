@@ -243,7 +243,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "373";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "374";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -3551,7 +3551,13 @@ function genBindInteractive(node) {
     "Lion and Monarch Butterfly Kiss-Cut Sticker": ["do-animals-go-to-heaven"],
     "Cardinal and Sunflower Kiss-Cut Sticker": ["do-animals-go-to-heaven"],
     "Birds and Blooms Greeting Cards (5-Pack)": ["do-animals-go-to-heaven"],
-    "Birds and Coneflowers Black Mug": ["do-animals-go-to-heaven"]
+    "Birds and Coneflowers Black Mug": ["do-animals-go-to-heaven"],
+    "Funny German Shepherd Canvas Wall Art": ["do-animals-go-to-heaven"],
+    "Egret Catching a Fish Canvas Wall Art": ["do-animals-go-to-heaven"],
+    "Cardinal on a Sunflower in the Rain Canvas Wall Art": ["do-animals-go-to-heaven"],
+    "Cardinal on a Cactus Canvas Wall Art": ["do-animals-go-to-heaven"],
+    "Sunflower and Firefly Canvas Wall Art": ["do-animals-go-to-heaven"],
+    "Egret with Chicks in a Nest Canvas Wall Art": ["do-animals-go-to-heaven"]
   };
   function slugifyName(s) {
     return (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "product";
