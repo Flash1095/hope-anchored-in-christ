@@ -929,3 +929,64 @@ html[data-theme="dark"] .cart-qty button { background: #132A4C; color: #edf0f7; 
 html[data-theme="dark"] .cart-line { color: #eef1f7; }
 html[data-theme="dark"] .detail-options label { color: #eef1f7; }
 html[data-theme="dark"] .detail-options select, html[data-theme="dark"] .detail-options input[type="number"] { background: #132A4C; color: #edf0f7; border-color: #2a3f66; }
+
+/* Contextual Apologetics landing page (v381): interactive educational
+   front door in the site's navy/rose brand. */
+.ctx-hero {
+  background: var(--navy); color: #fff; border-radius: 20px;
+  padding: 2.4rem 1.6rem 2rem; text-align: center; margin: 0.6rem 0 0.4rem;
+  box-shadow: 0 10px 30px rgba(27, 42, 78, 0.25);
+}
+.ctx-eyebrow {
+  text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.78rem;
+  font-weight: 700; color: var(--blush); margin: 0 0 0.6rem;
+}
+.ctx-eyebrow-dark { color: var(--rose-dark); }
+.ctx-title { color: #fff; font-size: 2.4rem; margin: 0 0 0.3rem; line-height: 1.15; }
+.ctx-tagline {
+  font-family: "Playfair Display", Georgia, serif; font-style: italic;
+  font-size: 1.3rem; color: var(--blush); margin: 0 0 1rem;
+}
+.ctx-intro { max-width: 42rem; margin: 0 auto 1.4rem; font-size: 1.05rem; line-height: 1.55; }
+.ctx-actions { margin: 0 0 1.4rem; }
+.ctx-actions .btn { margin: 0.2rem 0.3rem; padding: 0.65rem 1.5rem; font-size: 1rem; }
+.ctx-btn-ghost { background: transparent; border: 2px solid #fff; color: #fff; }
+.ctx-btn-ghost:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.ctx-verse {
+  max-width: 38rem; margin: 0 auto; padding-top: 1.1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  font-style: italic; font-size: 0.98rem; line-height: 1.5; color: #e8ecf6;
+}
+.ctx-section { margin-top: 2.4rem; scroll-margin-top: 5rem; }
+.ctx-heading {
+  font-size: 1.55rem; margin: 0 0 0.4rem; padding-bottom: 0.45rem;
+  border-bottom: 3px solid var(--rose);
+}
+.ctx-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.ctx-card, .ctx-analogy, .ctx-rec { display: flex; flex-direction: column; }
+.ctx-explore { margin-top: auto; padding-top: 0.7rem; font-weight: 700; color: var(--rose-dark); }
+.ctx-guide {
+  background: var(--cream); border: 1px solid var(--line);
+  border-radius: 20px; padding: 1.6rem 1.4rem 1.2rem;
+}
+.ctx-guide .ctx-heading { border-bottom: none; padding-bottom: 0; }
+.ctx-fields {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem; margin: 1.1rem 0 1.2rem;
+}
+.ctx-field { display: block; }
+.ctx-field span { display: block; font-weight: 700; color: var(--navy); margin-bottom: 0.35rem; }
+.ctx-field select {
+  width: 100%; padding: 0.55rem 0.8rem; border: 1px solid var(--line);
+  border-radius: 999px; font-size: 1rem; background: #fff; color: var(--navy);
+}
+html[data-theme="dark"] .ctx-field span { color: #eef1f7; }
+html[data-theme="dark"] .ctx-field select { background: #132A4C; color: #edf0f7; }
+html[data-theme="dark"] .ctx-explore { color: var(--gold-dark); }
+.ctx-results-heading { font-size: 1.2rem; margin: 1.4rem 0 0.2rem; }
+@media (max-width: 640px) {
+  .ctx-hero { padding: 1.8rem 1.1rem 1.5rem; }
+  .ctx-title { font-size: 1.9rem; }
+  .ctx-tagline { font-size: 1.12rem; }
+  .ctx-actions .btn { display: block; margin: 0.45rem auto; max-width: 20rem; }
+}

@@ -266,7 +266,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "380";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "381";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2230,6 +2230,7 @@
   function viewLibrary(key) {
     var g = libraryGateway(key);
     if (!g) return viewLibraryHome();
+    if (key === "contextual-apologetics") return viewContextualApologetics();
     /* "genealogy" and "atlas" are pseudo-ids for tool cards, not
        collections — same markup as on the Explore page. */
     var cards = g.ids.map(function (id) {
@@ -2257,6 +2258,182 @@
       e.preventDefault();
       var q = document.getElementById("librarySearchInput").value.trim();
       if (q) location.hash = "#/search?q=" + encodeURIComponent(q);
+    });
+    window.scrollTo(0, 0);
+  }
+  /* ---------- Contextual Apologetics landing page (v381) ----------
+     An interactive educational front door for the category: hero,
+     perspective cards, the "Where Do I Begin?" conversation guide
+     (recommendations drawn from the existing collections), and
+     featured analogies from Truths Through Stories. In the site's
+     navy/rose brand; no stock imagery. */
+  function ctxEntryLink(collId, primaryValue) {
+    var c = coll(collId), rows = data[collId] || [];
+    for (var i = 0; i < rows.length; i++) {
+      if (val(rows[i], c.primary) === primaryValue) {
+        return { href: "#/" + collId + "/" + i, row: rows[i] };
+      }
+    }
+    return null;
+  }
+  function viewContextualApologetics() {
+    var g = libraryGateway("contextual-apologetics");
+    var cardIds = g.ids.concat(["perspectives"]);
+    var cards = cardIds.map(function (id) {
+      var c = coll(id);
+      if (!c) return "";
+      var n = (data[c.id] || []).length;
+      var blurb = c.blurb;
+      (explorePage.blurbs || []).forEach(function (b) {
+        if (b.collection === c.id && b.blurb) blurb = b.blurb;
+      });
+      var art = TILE_ART[c.id]
+        ? "<img class='card-art' src='" + esc(TILE_ART[c.id]) + "' alt=''>" : "";
+      return '<a class="card ctx-card" href="#/' + c.id + '">' + art +
+        "<h3>" + esc(c.label) + "</h3>" +
+        '<p class="meta">' + n + " entries</p>" +
+        "<p class='snippet'>" + esc(blurb) + "</p>" +
+        "<p class='ctx-explore'>Explore &rarr;</p></a>";
+    }).join("");
+
+    var guideFields = [
+      { id: "contextual-worldviews", label: "The person's worldview" },
+      { id: "contextual-disciplines", label: "Their profession or area of interest" },
+      { id: "contextual-thinking", label: "Their way of thinking" },
+      { id: "contextual-objections", label: "Their primary objection" },
+      { id: "contextual-experiences", label: "What they may be carrying" },
+      { id: "contextual-values", label: "What they value most" }
+    ];
+    var selects = guideFields.map(function (f) {
+      var c = coll(f.id), rows = data[f.id] || [];
+      var opts = rows.map(function (row) {
+        var v = val(row, c.primary);
+        return '<option value="' + esc(v) + '">' + esc(v) + "</option>";
+      }).join("");
+      return "<label class='ctx-field'><span>" + esc(f.label) + "</span>" +
+        "<select data-guide='" + f.id + "'>" +
+        '<option value="">Not sure</option>' + opts + "</select></label>";
+    }).join("");
+
+    var analogies = [
+      ["The Refiner's Fire", "Understanding trials and spiritual refinement."],
+      ["The Tightrope Walker", "The difference between belief and trust."],
+      ["The Lifering", "Understanding salvation as rescue."],
+      ["The Scoreboard", "Why moral comparisons require a standard."],
+      ["The Righteous Judge", "The relationship between goodness and justice."]
+    ].map(function (a) {
+      var hit = ctxEntryLink("contextual-stories", a[0]);
+      if (!hit) return "";
+      return '<a class="card ctx-analogy" href="' + hit.href + '">' +
+        "<h3>" + esc(a[0]) + "</h3>" +
+        "<p class='snippet'>" + esc(a[1]) + "</p>" +
+        "<p class='ctx-explore'>Read the story &rarr;</p></a>";
+    }).join("");
+
+    var html =
+      '<a class="back-link" href="#/library">&larr; Library</a>' +
+      "<section class='ctx-hero'>" +
+      "<p class='ctx-eyebrow'>Hope Anchored in Christ &middot; Apologetics</p>" +
+      "<h2 class='ctx-title'>Contextual Apologetics</h2>" +
+      "<p class='ctx-tagline'>Unchanging Truth. Different Perspectives.</p>" +
+      "<p class='ctx-intro'>Discover how to communicate the truth of " +
+      "Christianity through different disciplines, worldviews, experiences, " +
+      "and ways of understanding reality.</p>" +
+      "<p class='ctx-actions'>" +
+      "<button type='button' class='btn ctx-btn-primary' data-scroll-to='ctxCards'>Explore Perspectives</button> " +
+      "<button type='button' class='btn ctx-btn-ghost' data-scroll-to='ctxGuide'>Conversation Guide</button></p>" +
+      "<p class='ctx-verse'>&ldquo;Always being prepared to make a defense " +
+      "to anyone who asks you for a reason for the hope that is in you.&rdquo; " +
+      "&mdash; 1 Peter 3:15</p>" +
+      "</section>" +
+
+      "<section id='ctxCards' class='ctx-section'>" +
+      "<h3 class='ctx-heading'>Explore apologetics from different perspectives</h3>" +
+      "<p class='page-intro'>The truth does not change depending on the " +
+      "audience, but the way we communicate that truth can. Start where " +
+      "the person in front of you already is.</p>" +
+      "<div class='card-grid ctx-grid'>" + cards + "</div>" +
+      "</section>" +
+
+      "<section id='ctxGuide' class='ctx-section ctx-guide'>" +
+      "<p class='ctx-eyebrow ctx-eyebrow-dark'>Interactive Apologetics Resource</p>" +
+      "<h3 class='ctx-heading'>Where Do I Begin?</h3>" +
+      "<p class='page-intro'>Find a meaningful starting point for your next " +
+      "conversation about Christianity. Choose what you know about the " +
+      "person — even one answer is enough.</p>" +
+      "<div class='ctx-fields'>" + selects + "</div>" +
+      "<p><button type='button' class='btn ctx-btn-primary' id='ctxFind'>Find Relevant Resources</button></p>" +
+      "<div id='ctxResults' aria-live='polite'></div>" +
+      "</section>" +
+
+      "<section class='ctx-section'>" +
+      "<h3 class='ctx-heading'>Featured analogies and illustrations</h3>" +
+      "<p class='page-intro'>Profound truths through familiar pictures — " +
+      "from Truths Through Stories, where every story is marked for what " +
+      "it is: biblical parable, biblical picture, or illustrative story.</p>" +
+      "<div class='card-grid ctx-grid'>" + analogies + "</div>" +
+      "<p class='retro-browse-all'><a class='btn' href='#/contextual-stories'>Browse all analogies and stories</a></p>" +
+      "</section>" +
+
+      "<form class='library-search' id='librarySearch'>" +
+      "<label class='visually-hidden' for='librarySearchInput'>Search the site</label>" +
+      "<input type='search' id='librarySearchInput' placeholder='Search the whole library…' aria-label='Search the whole library'>" +
+      "<button type='submit' class='btn'>Search</button></form>" +
+      "<p class='retro-browse-all'><a class='btn' href='#/library'>Browse everything in the Library</a></p>";
+
+    app.innerHTML = html;
+
+    app.querySelectorAll("[data-scroll-to]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var el = document.getElementById(btn.getAttribute("data-scroll-to"));
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+    var f = document.getElementById("librarySearch");
+    if (f) f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var q = document.getElementById("librarySearchInput").value.trim();
+      if (q) location.hash = "#/search?q=" + encodeURIComponent(q);
+    });
+
+    var why = {
+      "contextual-worldviews": "Start with their worldview",
+      "contextual-disciplines": "Start with their work",
+      "contextual-thinking": "Speak to how they think",
+      "contextual-objections": "Answer their kind of objection",
+      "contextual-experiences": "Understand what they carry",
+      "contextual-values": "Begin from what they value"
+    };
+    document.getElementById("ctxFind").addEventListener("click", function () {
+      var picks = [];
+      app.querySelectorAll("[data-guide]").forEach(function (sel) {
+        if (sel.value) picks.push({ id: sel.getAttribute("data-guide"), value: sel.value });
+      });
+      var recs = picks.map(function (p) {
+        var hit = ctxEntryLink(p.id, p.value);
+        if (!hit) return "";
+        return '<a class="card ctx-rec" href="' + hit.href + '">' +
+          '<p class="meta">' + esc(why[p.id] || "Start here") + "</p>" +
+          "<h3>" + esc(p.value) + "</h3>" +
+          "<p class='snippet'>" + esc(snippet(hit.row)) + "</p>" +
+          "<p class='ctx-explore'>Open &rarr;</p></a>";
+      }).join("");
+      var sheet = ctxEntryLink("contextual-framework", "The Conversation Worksheet");
+      var analogy = ctxEntryLink("contextual-stories", "The Refiner's Fire");
+      var always =
+        (sheet ? '<a class="card ctx-rec" href="' + sheet.href + '">' +
+          '<p class="meta">Prepare first</p><h3>The Conversation Worksheet</h3>' +
+          "<p class='snippet'>Twelve questions to understand the person before you answer them.</p>" +
+          "<p class='ctx-explore'>Open &rarr;</p></a>" : "") +
+        (analogy ? '<a class="card ctx-rec" href="' + analogy.href + '">' +
+          '<p class="meta">A story to share</p><h3>The Refiner\'s Fire</h3>' +
+          "<p class='snippet'>Understanding trials and spiritual refinement.</p>" +
+          "<p class='ctx-explore'>Read the story &rarr;</p></a>" : "");
+      document.getElementById("ctxResults").innerHTML =
+        (picks.length
+          ? "<h4 class='ctx-results-heading'>Your starting points</h4>"
+          : "<p class='page-intro'>Choose at least one answer above — or start with these two.</p>") +
+        "<div class='card-grid ctx-grid'>" + recs + always + "</div>";
     });
     window.scrollTo(0, 0);
   }
@@ -6307,7 +6484,7 @@ function genBindInteractive(node) {
       "<h3>Nothing invented, nothing auto-verified</h3>" +
       "<p>No discovery, date, biblical reference, manuscript identification, or citation is invented to fill a gap. Where adequate sources have not been found, the field stays blank and the entry stays Awaiting Review. Content drafted with AI assistance is never automatically marked verified — it earns Verified only after a source check, like any other entry.</p>" +
       "<h3>Coverage today</h3>" +
-      "<p>Of 24,188 database entries, 24 are Verified, 6 are Scholarly Debate, and 24,158 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
+      "<p>Of 24,192 database entries, 24 are Verified, 6 are Scholarly Debate, and 24,162 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
       "<p>Browse the lists: <a href='#/manuscripts'>Manuscripts</a> &middot; <a href='#/finds'>Ancient Discoveries</a></p>" +
       "<h3>Corrections</h3>" +
       "<p>Entries can be corrected and updated at any time. Corrections go through the site editor or through the site owner, and a corrected entry keeps its sources and review date visible so readers can see what changed and when it was last checked.</p>" +
@@ -7006,7 +7183,7 @@ function genBindInteractive(node) {
   /* ---------- The Havenbrook Chronicles (app-only fiction, v243) ----------
      Like Storybook: a custom section, NOT a COLLECTIONS entry — the
      fictional roster never enters the Bible reference totals (the
-     verification total stays 24,188) and gets no static pages or sitemap
+     verification total stays 24,192) and gets no static pages or sitemap
      entries. Data lives in content/havenbrook.json: series facts,
      families, teams, and the 88 characters (85 human + 3 animal).
      Connection strings resolve to roster characters by stripping
