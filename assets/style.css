@@ -990,3 +990,35 @@ html[data-theme="dark"] .ctx-explore { color: var(--gold-dark); }
   .ctx-tagline { font-size: 1.12rem; }
   .ctx-actions .btn { display: block; margin: 0.45rem auto; max-width: 20rem; }
 }
+
+/* Library departments + landing page (v382). */
+.lib-crumb { margin: 0.4rem 0 0.2rem; color: var(--muted); font-size: 0.95rem; }
+.lib-crumb a { font-weight: 700; }
+.lib-also-heading { margin-top: 2rem; }
+.lib-hero-search {
+  display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap;
+  max-width: 36rem; margin: 0 auto 1.2rem;
+}
+.lib-hero-search input {
+  flex: 1 1 16rem; padding: 0.65rem 1.1rem; border: none; border-radius: 999px;
+  font-size: 1rem; color: var(--navy);
+}
+.lib-hero-search .btn { padding: 0.65rem 1.5rem; font-size: 1rem; }
+.lib-browse { margin: 1.1rem 0 0.2rem; line-height: 2.2; }
+.lib-browse .chip { cursor: pointer; }
+.lib-dept-num {
+  font-family: "Playfair Display", Georgia, serif; font-size: 1.05rem;
+  color: var(--rose-dark); font-weight: 700; letter-spacing: 0.08em;
+}
+html[data-theme="dark"] .lib-dept-num { color: var(--gold-dark); }
+.lib-pathway .lib-steps { margin: 0.7rem 0 0; padding-left: 1.3rem; line-height: 1.65; }
+.lib-pathway .lib-steps a { font-weight: 700; }
+.lib-az {
+  columns: 2; column-gap: 2.5rem; list-style: none; padding: 0; margin: 0.8rem 0 0;
+  line-height: 1.9;
+}
+.lib-az .meta { color: var(--muted); font-size: 0.88rem; }
+@media (max-width: 640px) {
+  .lib-az { columns: 1; }
+  .lib-hero-search input { flex-basis: 100%; }
+}

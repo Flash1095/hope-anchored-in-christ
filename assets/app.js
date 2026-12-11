@@ -266,7 +266,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "381";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "382";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2202,38 +2202,68 @@
      The old six-subject table (study/apologetics/history/theology/
      science/art) is gone; an old #/library/<key> falls back to
      viewLibraryHome via the unknown-key check in viewLibrary. */
+  /* Twelve departments (v382, Lorraine's library reorganization):
+     every collection placed once; `also` cards cross-link secondary
+     homes without duplicating content. Collection URLs unchanged;
+     old category keys redirect in viewLibrary. */
   var LIBRARY_GATEWAYS = [
-    { key: "biblical-studies", title: "Biblical Studies", desc: "Scripture, its people, places, languages, and interpretation",
-      ids: ["books", "stories", "people", "genealogy", "places", "timeline", "wordstudies", "hermeneutics", "jewishculture", "topics", "journeys", "atlas"] },
-    { key: "theology-doctrine", title: "Theology & Christian Doctrine", desc: "The nature of God, Christian beliefs, and biblical teachings",
-      ids: ["god", "doctrines", "heresies", "promises", "identity", "laws"] },
-    { key: "apologetics-reasoning", title: "Christian Apologetics & Reasoning", desc: "Evidence, objections, logic, and defending the faith",
-      ids: ["apologetics", "objections", "fallacies", "questions", "difficultpassages", "sayings", "perspectives"] },
-    { key: "history-heritage", title: "History, Archaeology & Christian Heritage", desc: "The historical world of Scripture and Christianity",
-      ids: ["finds", "manuscripts", "civilizations", "peoples", "heritage"] },
-    { key: "prophecy-fulfillment", title: "Biblical Prophecy & Fulfillment", desc: "Prophetic promises, fulfillment, and Christ throughout Scripture",
-      ids: ["prophecies", "typology"] },
-    { key: "comparative-religion", title: "Comparative Religion & Worldviews", desc: "Religious claims, competing beliefs, and doctrinal disagreements",
-      ids: [] },
-    { key: "christian-living", title: "Christian Living, Ethics & Society", desc: "Biblical principles applied to life and contemporary issues",
-      ids: ["politics", "socialmedia"] },
-    { key: "christian-education", title: "Christian Education & Study Resources", desc: "Structured learning and interactive study",
+    { key: "biblical-studies", title: "Biblical Studies", desc: "Scripture itself — its books, stories, themes, languages, prophecy, and interpretation",
+      ids: ["books", "stories", "timeline", "topics", "hermeneutics", "wordstudies", "prophecies", "typology", "difficultpassages"] },
+    { key: "theology-doctrine", title: "Theology & Doctrine", desc: "The nature of God, Christian beliefs, and biblical teachings",
+      ids: ["god", "doctrines", "heresies", "laws"] },
+    { key: "christian-apologetics", title: "Christian Apologetics", desc: "Evidence, objections, logic, and defending the faith",
+      ids: ["apologetics", "objections", "fallacies", "perspectives", "sayings"],
+      also: [{ href: "#/library/contextual-apologetics", title: "Contextual Apologetics",
+               meta: "8 collections · interactive guide",
+               desc: "Understanding the person behind the questions — by discipline, worldview, experience, and objection." }] },
+    { key: "biblical-history", title: "Biblical History & Context", desc: "The historical world of Scripture — civilizations, cultures, and journeys",
+      ids: ["civilizations", "jewishculture", "journeys"] },
+    { key: "biblical-encyclopedia", title: "Biblical Encyclopedia", desc: "People, places, peoples, genealogies, and the map of the biblical world",
+      ids: ["people", "places", "peoples", "genealogy", "atlas"] },
+    { key: "archaeology-evidence", title: "Archaeology & Historical Evidence", desc: "Discoveries, manuscripts, and the physical evidence behind the text",
+      ids: ["finds", "manuscripts"],
+      also: [{ href: "#/verification", title: "Verification",
+               meta: "Source verification",
+               desc: "How every entry on this site is checked, and what its status means." }] },
+    { key: "worldviews-religions", title: "Worldviews & Comparative Religions", desc: "Competing explanations of reality, examined fairly and answered honestly",
+      ids: [],
+      note: "Profiles of the world's religions and worldviews are being prepared. Until they land, start with these:",
+      also: [{ coll: "contextual-worldviews" }, { coll: "contextual-epistemology" }] },
+    { key: "science-creation", title: "Science, Creation & Reality", desc: "The created order, investigated — and what it reveals about its Maker",
+      ids: ["nature"],
+      also: [{ coll: "contextual-disciplines" }, { coll: "perspectives" }] },
+    { key: "church-history", title: "Church History & Christian Heritage", desc: "Two thousand years of the church — its people, witness, and song",
+      ids: ["heritage", "hymns"] },
+    { key: "christian-living", title: "Christian Living & Spiritual Growth", desc: "Biblical principles applied to life, identity, and contemporary issues",
+      ids: ["identity", "promises", "politics", "socialmedia"] },
+    { key: "learning-teaching", title: "Learning & Teaching Resources", desc: "Structured learning, study guides, quizzes, and stories that teach",
       ids: ["courses", "studyguides", "quizzes", "contextual-stories"] },
-    { key: "worship-creation", title: "Worship, Nature & God's Creation", desc: "Worship, hymns, and the beauty of creation",
-      ids: ["hymns", "nature"] },
-    { key: "contextual-apologetics", title: "Contextual Apologetics", desc: "Understanding the Person Behind the Questions: how to communicate biblical truth to the person in front of you",
-      ids: ["contextual-framework", "contextual-epistemology", "contextual-disciplines", "contextual-thinking", "contextual-worldviews", "contextual-experiences", "contextual-values", "contextual-objections"] }
+    { key: "reference-center", title: "Reference & Research Center", desc: "Questions answered, sources checked, and tools for deeper study",
+      ids: ["questions"],
+      also: [{ href: "#/verification", title: "Verification",
+               meta: "Source verification",
+               desc: "How every entry on this site is checked, and what its status means." },
+             { coll: "wordstudies" }] }
   ];
+  var LIBRARY_KEY_REDIRECTS = {
+    "apologetics-reasoning": "christian-apologetics",
+    "history-heritage": "biblical-history",
+    "prophecy-fulfillment": "biblical-studies",
+    "comparative-religion": "worldviews-religions",
+    "christian-education": "learning-teaching",
+    "worship-creation": "science-creation"
+  };
   function libraryGateway(key) {
     return LIBRARY_GATEWAYS.filter(function (g) { return g.key === key; })[0];
   }
   function viewLibrary(key) {
+    if (key === "contextual-apologetics") return viewContextualApologetics();
+    if (LIBRARY_KEY_REDIRECTS[key]) key = LIBRARY_KEY_REDIRECTS[key];
     var g = libraryGateway(key);
     if (!g) return viewLibraryHome();
-    if (key === "contextual-apologetics") return viewContextualApologetics();
     /* "genealogy" and "atlas" are pseudo-ids for tool cards, not
        collections — same markup as on the Explore page. */
-    var cards = g.ids.map(function (id) {
+    function toolCard(id) {
       if (id === "genealogy") return "<div class='card genealogy-card'><h3>Biblical Genealogies</h3>" +
         "<p class='snippet'>Every parent, child, and spouse named in the Bible's genealogy passages — linked to their profiles and to the passages.</p><p>" +
         "<a class='btn' href='#/genealogy'>Explore Biblical Genealogies</a></p></div>";
@@ -2241,17 +2271,28 @@
         "<p class='snippet'>Real places on a real map — every marker links to its place page.</p><p>" +
         "<a class='btn' href='#/atlas'>Open the Atlas</a></p></div>";
       var c = coll(id); return c ? collectionCard(c) : "";
-    }).join("");
-    var html = '<a class="back-link" href="#/">&larr; Home</a><h2>' + esc(g.title) + "</h2>" +
-      "<p class='page-intro'>" + esc(g.desc) + "</p>";
-    if (g.ids.length === 0) {
-      html += "<p class='page-intro'>New collections are coming soon to this category.</p>";
     }
+    var cards = g.ids.map(toolCard).join("");
+    var alsoCards = (g.also || []).map(function (a) {
+      if (a.coll) return toolCard(a.coll);
+      return '<a class="card ctx-card" href="' + a.href + '"><h3>' + esc(a.title) + "</h3>" +
+        '<p class="meta">' + esc(a.meta || "") + "</p>" +
+        "<p class='snippet'>" + esc(a.desc || "") + "</p>" +
+        "<p class='ctx-explore'>Explore &rarr;</p></a>";
+    }).join("");
+    var html = '<p class="lib-crumb"><a href="#/library">Library</a> &rsaquo; ' +
+      esc(g.title) + "</p><h2>" + esc(g.title) + "</h2>" +
+      "<p class='page-intro'>" + esc(g.desc) + "</p>";
+    if (g.note) html += "<p class='page-intro'>" + esc(g.note) + "</p>";
     html += "<form class='library-search' id='librarySearch'><label class='visually-hidden' for='librarySearchInput'>Search the site</label>" +
       "<input type='search' id='librarySearchInput' placeholder='Search the whole library…' aria-label='Search the whole library'>" +
-      "<button type='submit' class='btn'>Search</button></form>" +
-      "<div class='card-grid'>" + cards + "</div>" +
-      "<p class='retro-browse-all'><a class='btn' href='#/library'>Browse everything in the Library</a></p>";
+      "<button type='submit' class='btn'>Search</button></form>";
+    if (cards) html += "<div class='card-grid'>" + cards + "</div>";
+    if (alsoCards) {
+      html += "<h3 class='ctx-heading lib-also-heading'>Also explore</h3>" +
+        "<div class='card-grid'>" + alsoCards + "</div>";
+    }
+    html += "<p class='retro-browse-all'><a class='btn' href='#/library'>Browse everything in the Library</a></p>";
     app.innerHTML = html;
     var f = document.getElementById("librarySearch");
     if (f) f.addEventListener("submit", function (e) {
@@ -3630,10 +3671,48 @@ function genBindInteractive(node) {
      rule — v296). The Timeline collection card also stays in Biblical
      Studies; the Timeline interactive card is the same collection
      reached as a tool, per the plan. */
-  /* Single library page (v305 combined, v309 renamed): one home. The Bible
-     reader sits on top, the nine Explore categories below it, then the
-     Interactive section. Only #/library renders this page; the old bare
-     #/bible and #/explore addresses redirect here. */
+  /* Library landing page (v382): a Christian research library —
+     hero + universal search, browse-by shortcuts, twelve department
+     cards, guided study pathways, the Bible reader, interactive
+     tools, and an A-Z collection index. Old bare #/bible and
+     #/explore addresses redirect here. */
+  var LIBRARY_PATHWAYS = [
+    { title: "From Reality to Revelation",
+      desc: "Begin with observable reality, investigate God's existence and attributes, evaluate competing worldviews, and investigate the claims of Christianity.",
+      steps: [["#/nature", "Nature & Creation", "Start with the world we can observe"],
+              ["#/god", "God", "Who God is, and what He is like"],
+              ["#/contextual-worldviews", "Apologetics by Worldview", "Weigh the competing explanations"],
+              ["#/apologetics", "Defend Your Faith", "The case for Christianity"],
+              ["#/books", "Books of the Bible", "Meet the revelation itself"]] },
+    { title: "Can We Trust the Bible?",
+      desc: "Investigate manuscripts, archaeology, prophecy, historical testimony, and biblical reliability.",
+      steps: [["#/manuscripts", "Dead Sea Scrolls Manuscripts", "The text, preserved across centuries"],
+              ["#/finds", "Ancient Discoveries", "Archaeology and the biblical world"],
+              ["#/prophecies", "Biblical Prophecies", "Promise and fulfillment"],
+              ["#/difficultpassages", "Difficult Passages", "The hard texts, faced honestly"],
+              ["#/hermeneutics", "Biblical Hermeneutics", "Reading Scripture well"]] },
+    { title: "Investigating Jesus Christ",
+      desc: "Explore messianic prophecy, Jesus' identity, teachings, crucifixion, and resurrection.",
+      steps: [["#/prophecies", "Biblical Prophecies", "What was promised beforehand"],
+              ["#/typology", "Foreshadows of Christ", "Christ throughout Scripture"],
+              ["#/stories", "Biblical Stories & Events", "His life and ministry"],
+              ["#/objections", "Objections & Answers", "The challenges, answered"],
+              ["#/people", "Biblical People", "The witnesses around Him"]] },
+    { title: "The Bible from Genesis to Revelation",
+      desc: "Follow the unfolding story of creation, the fall, redemption, and restoration.",
+      steps: [["#/books", "Books of the Bible", "The whole shelf, book by book"],
+              ["#/timeline", "Biblical Timeline", "The story in order"],
+              ["#/stories", "Biblical Stories & Events", "The turning points"],
+              ["#/typology", "Foreshadows of Christ", "The thread that ties it together"],
+              ["#/promises", "Promises of God", "Where the story is going"]] },
+    { title: "Learning to Defend Your Faith",
+      desc: "Learn logic, critical thinking, contextual apologetics, evidence evaluation, and how to respond to objections.",
+      steps: [["#/fallacies", "Logical Fallacies", "Reason clearly first"],
+              ["#/apologetics", "Defend Your Faith", "The foundations"],
+              ["#/library/contextual-apologetics", "Contextual Apologetics", "Understand the person"],
+              ["#/objections", "Objections & Answers", "Answer what they actually ask"],
+              ["#/perspectives", "Professional Perspectives", "Evidence through expert eyes"]] }
+  ];
   function viewLibraryHome() {
     function grid(list) {
       return "<div class='card-grid'>" + list.map(function (b) {
@@ -3642,47 +3721,136 @@ function genBindInteractive(node) {
     }
     var ot = BIBLE_BOOKS.filter(function (b) { return b.testament === "Old"; });
     var nt = BIBLE_BOOKS.filter(function (b) { return b.testament === "New"; });
-    var html = "<h2>Bible</h2><div class='post-body'>" +
-      "<p>Read the King James Version — public domain, free for everyone — with names linked to the site's articles. Tap a person, place, or event in the text to open its article.</p>" +
-      "<p>Looking for another translation? The NIV and ESV are copyrighted, so this reader shows the KJV on-site; every chapter page also links to the same passage on BibleGateway in NIV and ESV.</p>" +
-      '<div class="controls"><input type="search" id="bibleRef" placeholder="Go to a passage, e.g. John 3:16">' +
-      '<button class="btn" id="bibleGo">Go</button></div>' +
-      '<p><a class="btn" href="#/bible/topics">Bible Verses by Topic</a> Find passages by need — healing, strength, anxiety, fear, hope, and every other topic.</p>' +
-      '<details class="study-section"><summary>Old Testament (' + ot.length + ' books)</summary><div class="study-body">' + grid(ot) + "</div></details>" +
-      '<details class="study-section"><summary>New Testament (' + nt.length + ' books)</summary><div class="study-body">' + grid(nt) + "</div></details>" + "</div>";
-    html += "<h2>" + esc(explorePage.heading || "Explore") + "</h2><p class='page-intro'>" +
-      esc(explorePage.intro || "Browse the library by category — tap a category to see its collections.") + "</p>";
-    html += "<div class='controls'><label class='visually-hidden' for='exploreFilter'>Find a category or collection</label>" +
-      "<input type='search' id='exploreFilter' placeholder='Find a category or collection…' aria-label='Find a category or collection'></div>";
-    html += '<div class="controls"><span class="chip-label">Jump to a category:</span>' +
-      '<select id="exploreJump"><option value="">Choose a category…</option>' +
-      LIBRARY_GATEWAYS.filter(function (g) { return g.ids.length > 0; }).map(function (g) {
+    var total = COLLECTIONS.reduce(function (sum, c) { return sum + (data[c.id] || []).length; }, 0);
+
+    var html = "<section class='ctx-hero'>" +
+      "<p class='ctx-eyebrow'>Hope Anchored in Christ</p>" +
+      "<h2 class='ctx-title'>The Christian Research Library</h2>" +
+      "<p class='ctx-intro'>Explore Scripture, investigate truth, discover " +
+      "history, and deepen your understanding of the Christian faith — " +
+      total.toLocaleString() + " entries across twelve departments.</p>" +
+      "<form class='lib-hero-search' id='libraryHeroSearch'>" +
+      "<label class='visually-hidden' for='libraryHeroSearchInput'>Search the library</label>" +
+      "<input type='search' id='libraryHeroSearchInput' placeholder='Search Scripture, people, places, topics…' aria-label='Search the library'>" +
+      "<button type='submit' class='btn'>Search</button></form>" +
+      "<p class='ctx-actions'>" +
+      "<button type='button' class='btn' data-scroll-to='libReader'>Read the Bible</button> " +
+      "<button type='button' class='btn ctx-btn-ghost' data-scroll-to='libDepartments'>Explore Departments</button></p>" +
+      "</section>";
+
+    html += "<div class='lib-browse' aria-label='Browse the library'>" +
+      "<span class='chip-label'>Browse by:</span> " +
+      "<button type='button' class='chip' data-scroll-to='libDepartments'>Subject</button> " +
+      "<button type='button' class='chip' data-scroll-to='libReader'>Scripture</button> " +
+      "<a class='chip' href='#/timeline'>Timeline</a> " +
+      "<a class='chip' href='#/people'>Person</a> " +
+      "<a class='chip' href='#/places'>Location</a> " +
+      "<a class='chip' href='#/questions'>Question</a> " +
+      "<button type='button' class='chip' data-scroll-to='libPathways'>Study Path</button> " +
+      "<button type='button' class='chip' data-scroll-to='libIndex'>A–Z Index</button>" +
+      "</div>";
+
+    html += "<section id='libDepartments' class='ctx-section'>" +
+      "<h3 class='ctx-heading'>Explore the Library</h3>" +
+      "<p class='page-intro'>Browse by department, or begin a guided study below.</p>" +
+      "<div class='controls'><label class='visually-hidden' for='exploreFilter'>Find a department or collection</label>" +
+      "<input type='search' id='exploreFilter' placeholder='Find a department or collection…' aria-label='Find a department or collection'></div>" +
+      '<div class="controls"><span class="chip-label">Jump to a department:</span>' +
+      '<select id="exploreJump"><option value="">Choose a department…</option>' +
+      LIBRARY_GATEWAYS.map(function (g) {
         return '<option value="#/library/' + g.key + '">' + esc(g.title) + "</option>";
       }).join("") + "</select></div>";
-    html += "<div class='card-grid' id='exploreCatGrid'>" + LIBRARY_GATEWAYS.filter(function (g) { return g.ids.length > 0; }).map(function (g) {
+    html += "<div class='card-grid' id='exploreCatGrid'>" + LIBRARY_GATEWAYS.map(function (g, gi) {
       var real = g.ids.filter(function (id) { return id !== "genealogy" && id !== "atlas"; });
       var names = g.ids.map(function (id) {
         if (id === "genealogy") return "Biblical Genealogies";
         if (id === "atlas") return "Biblical Atlas";
         var c = coll(id); return c ? c.label : id;
       });
+      (g.also || []).forEach(function (a) {
+        if (a.coll) { var c = coll(a.coll); if (c) names.push(c.label); }
+        else if (a.title) names.push(a.title);
+      });
       var searchText = (g.title + " " + g.desc + " " + names.join(" ")).toLowerCase();
-      return '<a class="card explore-cat-card" href="#/library/' + g.key + '" data-search="' + esc(searchText) + '">' +
+      var meta = real.length
+        ? real.length + (real.length === 1 ? " collection" : " collections")
+        : "Growing";
+      return '<a class="card explore-cat-card ctx-card" href="#/library/' + g.key + '" data-search="' + esc(searchText) + '">' +
+        '<p class="meta lib-dept-num">' + (gi + 1 < 10 ? "0" : "") + (gi + 1) + "</p>" +
         "<h3>" + esc(g.title) + "</h3>" +
-        '<p class="meta">' + real.length + (real.length === 1 ? " collection" : " collections") + "</p>" +
+        '<p class="meta">' + meta + "</p>" +
         "<p class='snippet'>" + esc(g.desc) + "</p>" +
-        "<p class='meta'>" + esc(names.join(" · ")) + "</p></a>";
-    }).join("") + "</div>";
-    html += "<h3 id='exploreInteractiveHeading'>Interactive Learning &amp; Exploration</h3>" +
-      "<div class='card-grid' id='exploreInteractiveGrid'>" +
-      "<div class='card storybook-card' data-search='storybook reader bible stories pet stories children stories read stories like a book one page at a time'><h3>Storybook Reader</h3>" +
+        (names.length ? "<p class='meta'>" + esc(names.join(" · ")) + "</p>" : "") +
+        "<p class='ctx-explore'>Explore collection &rarr;</p></a>";
+    }).join("") + "</div>" +
+      "<p class='empty' id='exploreNoMatch' style='display:none'>No departments match.</p></section>";
+
+    html += "<section id='libPathways' class='ctx-section'>" +
+      "<h3 class='ctx-heading'>Guided study pathways</h3>" +
+      "<p class='page-intro'>Organized journeys that bring together resources from across the departments.</p>" +
+      "<div class='card-grid'>" + LIBRARY_PATHWAYS.map(function (p) {
+        return "<div class='card lib-pathway'><h3>" + esc(p.title) + "</h3>" +
+          "<p class='snippet'>" + esc(p.desc) + "</p><ol class='lib-steps'>" +
+          p.steps.map(function (s) {
+            return "<li><a href='" + s[0] + "'>" + esc(s[1]) + "</a> — " + esc(s[2]) + "</li>";
+          }).join("") + "</ol></div>";
+      }).join("") + "</div></section>";
+
+    html += "<section id='libReader' class='ctx-section'>" +
+      "<h3 class='ctx-heading'>Read the Bible</h3><div class='post-body'>" +
+      "<p>Read the King James Version — public domain, free for everyone — with names linked to the site's articles. Tap a person, place, or event in the text to open its article.</p>" +
+      "<p>Looking for another translation? The NIV and ESV are copyrighted, so this reader shows the KJV on-site; every chapter page also links to the same passage on BibleGateway in NIV and ESV.</p>" +
+      '<div class="controls"><input type="search" id="bibleRef" placeholder="Go to a passage, e.g. John 3:16">' +
+      '<button class="btn" id="bibleGo">Go</button></div>' +
+      '<p><a class="btn" href="#/bible/topics">Bible Verses by Topic</a> Find passages by need — healing, strength, anxiety, fear, hope, and every other topic.</p>' +
+      '<details class="study-section"><summary>Old Testament (' + ot.length + ' books)</summary><div class="study-body">' + grid(ot) + "</div></details>" +
+      '<details class="study-section"><summary>New Testament (' + nt.length + ' books)</summary><div class="study-body">' + grid(nt) + "</div></details>" +
+      "</div></section>";
+
+    html += "<section class='ctx-section'>" +
+      "<h3 class='ctx-heading'>Interactive Learning &amp; Exploration</h3>" +
+      "<div class='card-grid'>" +
+      "<div class='card storybook-card'><h3>Storybook Reader</h3>" +
       "<p class='snippet'>Read stories like a book — one page at a time.</p><p>" +
       STORYBOOK_SHELVES.map(function (s) {
         return '<a class="btn" href="#/storybook/' + s.key + '">' + esc(s.label) + '</a>';
       }).join(" ") + "</p></div>" +
-      "</div>";
-    html += "<p class='empty' id='exploreNoMatch' style='display:none'>No categories match.</p>";
+      "<div class='card atlas-card'><h3>Biblical Atlas</h3>" +
+      "<p class='snippet'>Real places on a real map — every marker links to its place page.</p><p>" +
+      "<a class='btn' href='#/atlas'>Open the Atlas</a></p></div>" +
+      "<div class='card genealogy-card'><h3>Biblical Genealogies</h3>" +
+      "<p class='snippet'>Every parent, child, and spouse named in the Bible's genealogy passages.</p><p>" +
+      "<a class='btn' href='#/genealogy'>Explore Biblical Genealogies</a></p></div>" +
+      "</div></section>";
+
+    var az = COLLECTIONS.slice().sort(function (a, b) {
+      return a.label < b.label ? -1 : (a.label > b.label ? 1 : 0);
+    }).map(function (c) {
+      var n = c.id === "quizzes" ? quizGroups().length : (data[c.id] || []).length;
+      return "<li><a href='#/" + c.id + "'>" + esc(c.label) + "</a> <span class='meta'>(" + n + ")</span></li>";
+    }).join("");
+    html += "<section id='libIndex' class='ctx-section'>" +
+      "<h3 class='ctx-heading'>A–Z collection index</h3>" +
+      "<ul class='lib-az'>" + az +
+      "<li><a href='#/atlas'>Biblical Atlas</a></li>" +
+      "<li><a href='#/genealogy'>Biblical Genealogies</a></li>" +
+      "<li><a href='#/library/contextual-apologetics'>Contextual Apologetics</a></li>" +
+      "<li><a href='#/verification'>Verification</a></li>" +
+      "</ul></section>";
+
     app.innerHTML = html;
+    app.querySelectorAll("[data-scroll-to]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var el = document.getElementById(btn.getAttribute("data-scroll-to"));
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+    var heroSearch = document.getElementById("libraryHeroSearch");
+    if (heroSearch) heroSearch.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var q = document.getElementById("libraryHeroSearchInput").value.trim();
+      if (q) location.hash = "#/search?q=" + encodeURIComponent(q);
+    });
     function go() {
       var q = document.getElementById("bibleRef").value.trim();
       var ref = parseBibleRef(q);
@@ -3697,17 +3865,11 @@ function genBindInteractive(node) {
     if (input) input.addEventListener("input", function () {
       var q = input.value.trim().toLowerCase();
       var any = false;
-      document.querySelectorAll("#exploreCatGrid .explore-cat-card, #exploreInteractiveGrid .card").forEach(function (card) {
+      document.querySelectorAll("#exploreCatGrid .explore-cat-card").forEach(function (card) {
         var hit = !q || (card.getAttribute("data-search") || "").indexOf(q) !== -1;
         card.style.display = hit ? "" : "none";
         if (hit) any = true;
       });
-      var interactiveVisible = false;
-      document.querySelectorAll("#exploreInteractiveGrid .card").forEach(function (card) {
-        if (card.style.display !== "none") interactiveVisible = true;
-      });
-      var heading = document.getElementById("exploreInteractiveHeading");
-      if (heading) heading.style.display = interactiveVisible ? "" : "none";
       var noMatch = document.getElementById("exploreNoMatch");
       if (noMatch) noMatch.style.display = any ? "none" : "";
     });
