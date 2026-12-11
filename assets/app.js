@@ -126,11 +126,22 @@
       blurb: "What lies behind the things people say about evidence, and how to explore it together." },
     { id: "contextual-disciplines", label: "Apologetics by Discipline and Profession", file: "content/contextual-disciplines.json", primary: "Discipline",
       blurb: "Where to begin a conversation about God with an engineer, a doctor, a farmer, an artist — starting from what they already know." },
+    { id: "contextual-thinking", label: "Apologetics by Thinking Style", file: "content/contextual-thinking.json", primary: "Style",
+      blurb: "Analytical, visual, narrative, practical — how a person's mind works, and where to begin so the truth lands." },
+    { id: "contextual-worldviews", label: "Apologetics by Worldview", file: "content/contextual-worldviews.json", primary: "Worldview",
+      blurb: "What each view assumes, what it explains well, and where it struggles to explain the world we actually live in." },
+    { id: "contextual-experiences", label: "Apologetics by Personal Experience", file: "content/contextual-experiences.json", primary: "Experience",
+      blurb: "Loss, betrayal, unanswered prayer — how life's hard seasons shape what a person can hear, and how to respond with care." },
+    { id: "contextual-values", label: "Apologetics by Values and Interests", file: "content/contextual-values.json", primary: "Value",
+      blurb: "Truth, justice, nature, family — beginning from what a person already loves, and following it to its source." },
+    { id: "contextual-objections", label: "Apologetics by Type of Objection", file: "content/contextual-objections.json", primary: "Type",
+      blurb: "Intellectual, moral, historical, emotional — the kinds of objections people raise, and how to answer each kind well." },
     { id: "contextual-stories", label: "Truths Through Stories", file: "content/contextual-stories.json", primary: "Title",
       blurb: "Biblical parables, pictures from Scripture, and the stories Christians tell to make a truth click — each one marked for what it is.",
       filters: [{ label: "Kind", field: "Kind" }], meta: ["Kind"] },
 ];
   var REL_FIELDS = ["RelatedBooks", "RelatedPeople", "RelatedEvents", "RelatedTopics",
+    "ExampleObjections", "RelatedPerspective",
     "RelatedDoctrines", "RelatedQuestions", "RelatedFinds", "RelatedBook",
     "KeyPersons", "KeyPeople", "BibleBooks", "Places", "Events",
     "KeyScriptures", "KeyPassages", "KeyVerses", "ScriptureReference",
@@ -189,7 +200,9 @@
     "StudyTakeaways": "Key Takeaways & Book Summary"
   };
   var SNIPPET_FIELDS = ["Summary", "Description", "Story", "Definition", "ShortAnswer",
-    "ProphecySummary", "Explanation", "BiblicalUsage", "Beliefs", "Meaning", "Promise"];
+    "ProphecySummary", "Explanation", "BiblicalUsage", "Beliefs", "Meaning", "Promise",
+    "Content", "ApologeticConnections", "HowTheyThink", "CoreAssumptions",
+    "WhatItCanMean", "WhyItMatters", "WhatItSoundsLike"];
   var SKIP_FIELDS = ["Slug", "Maps", "Image", "ImageCredit", "ImageSource", "PanelImage", "PanelImageCredit"];
   var VERIF_FIELDS = ["VerificationStatus", "Sources", "LastReviewed"];
   /* Blog-style detail pages (v304): prose fields read as article sections
@@ -213,6 +226,7 @@
     "ArchaeologicalFinds", "ScriptureIlluminated", "Question", "Lessons", "Steps",
     "Questions", "PostSummary", "WhatItMeans", "WhatTheBibleSays"];
   var META_FIELDS = ["RelatedBooks", "RelatedBook", "RelatedPeople", "RelatedTopics",
+    "ExampleObjections", "RelatedPerspective",
     "RelatedEvents", "RelatedFinds", "RelatedDoctrines", "RelatedQuestions",
     "RelatedStories", "RelatedPlaces", "KeyVerses", "KeyPassages", "KeyScriptures",
     "ScriptureReference", "Scripture", "Reference", "Places", "KeyPeople", "KeyPersons",
@@ -252,7 +266,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "379";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "380";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -264,7 +278,8 @@
     RelatedDoctrines: "doctrines", RelatedQuestions: "questions", RelatedFinds: "finds",
     Places: "places", Place: "places", Course: "courses", RelatedStories: "stories",
     Travelers: "people", FromPlace: "places", ToPlace: "places", Stages: "places",
-    KeyMembers: "people" };
+    KeyMembers: "people", ExampleObjections: "objections",
+    RelatedPerspective: "perspectives" };
   var app = document.getElementById("app");
 
   function esc(s) {
@@ -332,6 +347,8 @@
     if (field === "Places") return "Related Places";
     if (field === "Place") return "Related Place";
     if (field === "GodsCharacter") return "God's Character";
+    if (field === "ViewOfReality") return "View of Reality";
+    if (field === "HowToRespond") return "How to Respond";
     if (STUDY_LABELS[field]) return STUDY_LABELS[field];
     return field.replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2")
       .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
@@ -2205,7 +2222,7 @@
     { key: "worship-creation", title: "Worship, Nature & God's Creation", desc: "Worship, hymns, and the beauty of creation",
       ids: ["hymns", "nature"] },
     { key: "contextual-apologetics", title: "Contextual Apologetics", desc: "Understanding the Person Behind the Questions: how to communicate biblical truth to the person in front of you",
-      ids: ["contextual-framework", "contextual-epistemology", "contextual-disciplines"] }
+      ids: ["contextual-framework", "contextual-epistemology", "contextual-disciplines", "contextual-thinking", "contextual-worldviews", "contextual-experiences", "contextual-values", "contextual-objections"] }
   ];
   function libraryGateway(key) {
     return LIBRARY_GATEWAYS.filter(function (g) { return g.key === key; })[0];
@@ -6290,7 +6307,7 @@ function genBindInteractive(node) {
       "<h3>Nothing invented, nothing auto-verified</h3>" +
       "<p>No discovery, date, biblical reference, manuscript identification, or citation is invented to fill a gap. Where adequate sources have not been found, the field stays blank and the entry stays Awaiting Review. Content drafted with AI assistance is never automatically marked verified — it earns Verified only after a source check, like any other entry.</p>" +
       "<h3>Coverage today</h3>" +
-      "<p>Of 24,104 database entries, 24 are Verified, 6 are Scholarly Debate, and 24,074 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
+      "<p>Of 24,188 database entries, 24 are Verified, 6 are Scholarly Debate, and 24,158 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
       "<p>Browse the lists: <a href='#/manuscripts'>Manuscripts</a> &middot; <a href='#/finds'>Ancient Discoveries</a></p>" +
       "<h3>Corrections</h3>" +
       "<p>Entries can be corrected and updated at any time. Corrections go through the site editor or through the site owner, and a corrected entry keeps its sources and review date visible so readers can see what changed and when it was last checked.</p>" +
@@ -6989,7 +7006,7 @@ function genBindInteractive(node) {
   /* ---------- The Havenbrook Chronicles (app-only fiction, v243) ----------
      Like Storybook: a custom section, NOT a COLLECTIONS entry — the
      fictional roster never enters the Bible reference totals (the
-     verification total stays 24,104) and gets no static pages or sitemap
+     verification total stays 24,188) and gets no static pages or sitemap
      entries. Data lives in content/havenbrook.json: series facts,
      families, teams, and the 88 characters (85 human + 3 animal).
      Connection strings resolve to roster characters by stripping

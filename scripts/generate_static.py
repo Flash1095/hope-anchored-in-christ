@@ -284,6 +284,7 @@ def post_page(slug, fm, body_html, desc, series_nav=""):
 
 
 REL_FIELDS = ["RelatedBooks", "RelatedPeople", "RelatedEvents", "RelatedTopics",
+    "ExampleObjections", "RelatedPerspective",
     "RelatedDoctrines", "RelatedQuestions", "RelatedFinds", "RelatedBook",
     "KeyPersons", "KeyPeople", "BibleBooks", "Places", "Events",
     "KeyScriptures", "KeyPassages", "KeyVerses", "ScriptureReference",
@@ -295,7 +296,8 @@ FIELD_HOME = {"RelatedBooks": "books", "RelatedBook": "books", "BibleBooks": "bo
     "RelatedDoctrines": "doctrines", "RelatedQuestions": "questions", "RelatedFinds": "finds",
     "Places": "places", "Place": "places", "Course": "courses", "RelatedStories": "stories",
     "Travelers": "people", "FromPlace": "places", "ToPlace": "places", "Stages": "places",
-    "KeyMembers": "people"}
+    "KeyMembers": "people", "ExampleObjections": "objections",
+    "RelatedPerspective": "perspectives"}
 SKIP_FIELDS = ["Slug", "Maps", "Image", "ImageCredit", "ImageSource", "PanelImage", "PanelImageCredit"]
 VERIF_FIELDS = ["VerificationStatus", "Sources", "LastReviewed"]
 # Blog-style detail pages (v304): same classification as app.js — prose
@@ -320,6 +322,7 @@ PROSE_FIELDS = ["Summary", "KeyStory", "LifeLesson", "Purpose", "Function",
     "ArchaeologicalFinds", "ScriptureIlluminated", "Question", "Lessons", "Steps",
     "Questions", "PostSummary", "WhatItMeans", "WhatTheBibleSays"]
 META_FIELDS = ["RelatedBooks", "RelatedBook", "RelatedPeople", "RelatedTopics",
+    "ExampleObjections", "RelatedPerspective",
     "RelatedEvents", "RelatedFinds", "RelatedDoctrines", "RelatedQuestions",
     "RelatedStories", "RelatedPlaces", "KeyVerses", "KeyPassages", "KeyScriptures",
     "ScriptureReference", "Scripture", "Reference", "Places", "KeyPeople", "KeyPersons",
@@ -386,6 +389,10 @@ def label(field):
         return "Related Place"
     if field == "GodsCharacter":
         return "God's Character"
+    if field == "ViewOfReality":
+        return "View of Reality"
+    if field == "HowToRespond":
+        return "How to Respond"
     study_labels = {
         "StudyOverview": "Basic Book Information & Overview",
         "StudyAuthorship": "Authorship & Composition",
