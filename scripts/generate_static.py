@@ -384,6 +384,8 @@ def label(field):
         return "Related Places"
     if field == "Place":
         return "Related Place"
+    if field == "GodsCharacter":
+        return "God's Character"
     study_labels = {
         "StudyOverview": "Basic Book Information & Overview",
         "StudyAuthorship": "Authorship & Composition",
