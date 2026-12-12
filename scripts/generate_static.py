@@ -323,7 +323,8 @@ PROSE_FIELDS = ["Summary", "KeyStory", "LifeLesson", "Purpose", "Function",
     "Questions", "PostSummary", "WhatItMeans", "WhatTheBibleSays",
     "WhyItMatters", "WhyPeopleThinkIt", "WhatScriptureShows", "Overview",
     "HowChristianityDroveIt", "Evidence", "HonestNote", "TurningPoint",
-    "Limitations", "Truth", "Misunderstanding", "GodsCharacter"]
+    "Limitations", "Truth", "Misunderstanding", "GodsCharacter",
+    "TheQuestion", "Theology", "HowToUse"]
 META_FIELDS = ["RelatedBooks", "RelatedBook", "RelatedPeople", "RelatedTopics",
     "ExampleObjections", "RelatedPerspective",
     "RelatedEvents", "RelatedFinds", "RelatedDoctrines", "RelatedQuestions",
@@ -346,7 +347,7 @@ META_FIELDS = ["RelatedBooks", "RelatedBook", "RelatedPeople", "RelatedTopics",
     "placeSlug", "placeName", "placeIndex", "lat", "lon", "modernName",
     "modernLocation", "category", "periods", "journeys", "DateApprox", "ManuscriptID",
     "manuscriptId", "manuscriptName", "dateMin", "dateMax", "ClosestVerse",
-    "Source", "Domain", "Person", "Misconception", "RelatedFigure", "Kind"]
+    "Source", "Domain", "Person", "Misconception", "RelatedFigure", "Kind", "Symbol"]
 
 
 def is_prose_field(field, v):
