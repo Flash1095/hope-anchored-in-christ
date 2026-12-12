@@ -99,7 +99,7 @@
   { id: "manuscripts", label: "Dead Sea Scrolls Manuscripts", file: "content/manuscripts.json", primary: "Manuscript",
     blurb: "Qumran manuscripts of the Bible — the best-preserved copy of each book, with its cave, date, language, material, and the passages that actually survive. Search by book, cave, period, language, or completeness.",
     filters: [{ label: "Book", field: "Work" }, { label: "Cave", field: "Cave" }, { label: "Period", field: "Period" }, { label: "Language", field: "Language" }, { label: "Category", field: "Category" }, { label: "Completeness", field: "Completeness" }, { label: "Script", field: "Script" }], meta: ["ManuscriptID", "Cave", "DateApprox"] },
-    { id: "god", label: "God", file: "content/god.json", primary: "Name",
+    { id: "god", label: "Who Is God?", file: "content/god.json", primary: "Name",
       blurb: "The names, titles, attributes, roles, and actions of God — who he is, what he is called, and what he does.",
       filters: [{ label: "Category", field: "Category" }, { label: "Subject", field: "Subject" }], meta: ["Category", "Subject"] },
     { id: "promises", label: "Promises of God", file: "content/promises.json", primary: "Title",
@@ -266,7 +266,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "385";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "386";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -3681,7 +3681,7 @@ function genBindInteractive(node) {
     { title: "From Reality to Revelation",
       desc: "Begin with observable reality, investigate God's existence and attributes, evaluate competing worldviews, and investigate the claims of Christianity.",
       steps: [["#/nature", "Nature & Creation", "Start with the world we can observe"],
-              ["#/god", "God", "Who God is, and what He is like"],
+              ["#/god", "Who Is God?", "His names, titles, and attributes"],
               ["#/contextual-worldviews", "Apologetics by Worldview", "Weigh the competing explanations"],
               ["#/apologetics", "Defend Your Faith", "The case for Christianity"],
               ["#/books", "Books of the Bible", "Meet the revelation itself"]] },
