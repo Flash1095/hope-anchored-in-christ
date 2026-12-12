@@ -266,7 +266,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "382";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "383";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2235,9 +2235,9 @@
     { key: "church-history", title: "Church History & Christian Heritage", desc: "Two thousand years of the church — its people, witness, and song",
       ids: ["heritage", "hymns"] },
     { key: "christian-living", title: "Christian Living & Spiritual Growth", desc: "Biblical principles applied to life, identity, and contemporary issues",
-      ids: ["identity", "promises", "politics", "socialmedia"] },
+      ids: ["identity", "promises", "politics", "socialmedia", "contextual-stories"] },
     { key: "learning-teaching", title: "Learning & Teaching Resources", desc: "Structured learning, study guides, quizzes, and stories that teach",
-      ids: ["courses", "studyguides", "quizzes", "contextual-stories"] },
+      ids: ["courses", "studyguides", "quizzes"] },
     { key: "reference-center", title: "Reference & Research Center", desc: "Questions answered, sources checked, and tools for deeper study",
       ids: ["questions"],
       also: [{ href: "#/verification", title: "Verification",
@@ -3823,20 +3823,19 @@ function genBindInteractive(node) {
       "<a class='btn' href='#/genealogy'>Explore Biblical Genealogies</a></p></div>" +
       "</div></section>";
 
-    var az = COLLECTIONS.slice().sort(function (a, b) {
-      return a.label < b.label ? -1 : (a.label > b.label ? 1 : 0);
-    }).map(function (c) {
+    var azItems = COLLECTIONS.map(function (c) {
       var n = c.id === "quizzes" ? quizGroups().length : (data[c.id] || []).length;
-      return "<li><a href='#/" + c.id + "'>" + esc(c.label) + "</a> <span class='meta'>(" + n + ")</span></li>";
-    }).join("");
+      return { label: c.label, html: "<li><a href='#/" + c.id + "'>" + esc(c.label) + "</a> <span class='meta'>(" + n + ")</span></li>" };
+    }).concat([
+      { label: "Biblical Atlas", html: "<li><a href='#/atlas'>Biblical Atlas</a></li>" },
+      { label: "Biblical Genealogies", html: "<li><a href='#/genealogy'>Biblical Genealogies</a></li>" },
+      { label: "Contextual Apologetics", html: "<li><a href='#/library/contextual-apologetics'>Contextual Apologetics</a></li>" },
+      { label: "Verification", html: "<li><a href='#/verification'>Verification</a></li>" }
+    ]).sort(function (a, b) { return a.label < b.label ? -1 : (a.label > b.label ? 1 : 0); });
+    var az = azItems.map(function (i) { return i.html; }).join("");
     html += "<section id='libIndex' class='ctx-section'>" +
       "<h3 class='ctx-heading'>A–Z collection index</h3>" +
-      "<ul class='lib-az'>" + az +
-      "<li><a href='#/atlas'>Biblical Atlas</a></li>" +
-      "<li><a href='#/genealogy'>Biblical Genealogies</a></li>" +
-      "<li><a href='#/library/contextual-apologetics'>Contextual Apologetics</a></li>" +
-      "<li><a href='#/verification'>Verification</a></li>" +
-      "</ul></section>";
+      "<ul class='lib-az'>" + az + "</ul></section>";
 
     app.innerHTML = html;
     app.querySelectorAll("[data-scroll-to]").forEach(function (btn) {
