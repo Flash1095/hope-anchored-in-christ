@@ -266,7 +266,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "384";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "385";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2208,7 +2208,7 @@
      old category keys redirect in viewLibrary. */
   var LIBRARY_GATEWAYS = [
     { key: "biblical-studies", title: "Biblical Studies", desc: "Scripture itself — its books, stories, themes, languages, prophecy, and interpretation",
-      ids: ["stories", "topics", "hermeneutics", "wordstudies", "prophecies", "typology", "difficultpassages"] },
+      ids: ["stories", "topics", "hermeneutics", "wordstudies", "prophecies", "typology", "difficultpassages", "questions"] },
     { key: "theology-doctrine", title: "Theology & Doctrine", desc: "The nature of God, Christian beliefs, and biblical teachings",
       ids: ["god", "doctrines", "heresies", "laws"] },
     { key: "christian-apologetics", title: "Christian Apologetics", desc: "Evidence, objections, logic, and defending the faith",
@@ -2238,8 +2238,9 @@
       ids: ["identity", "promises", "politics", "socialmedia", "contextual-stories"] },
     { key: "learning-teaching", title: "Learning & Teaching Resources", desc: "Structured learning, study guides, quizzes, and stories that teach",
       ids: ["courses", "studyguides", "quizzes"] },
-    { key: "reference-center", title: "Reference & Research Center", desc: "Questions answered, sources checked, and tools for deeper study",
-      ids: ["questions"],
+    { key: "reference-center", title: "Reference & Research Center", desc: "Sources checked and tools for deeper study",
+      ids: [],
+      note: "Reference collections are being prepared. Meanwhile, these research tools are ready:", 
       also: [{ href: "#/verification", title: "Verification",
                meta: "Source verification",
                desc: "How every entry on this site is checked, and what its status means." },
