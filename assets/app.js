@@ -266,7 +266,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "386";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "387";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2208,9 +2208,9 @@
      old category keys redirect in viewLibrary. */
   var LIBRARY_GATEWAYS = [
     { key: "biblical-studies", title: "Biblical Studies", desc: "Scripture itself — its books, stories, themes, languages, prophecy, and interpretation",
-      ids: ["stories", "topics", "hermeneutics", "wordstudies", "prophecies", "typology", "difficultpassages", "questions"] },
+      ids: ["stories", "topics", "god", "laws", "hermeneutics", "wordstudies", "prophecies", "typology", "difficultpassages", "questions"] },
     { key: "theology-doctrine", title: "Theology & Doctrine", desc: "The nature of God, Christian beliefs, and biblical teachings",
-      ids: ["god", "doctrines", "heresies", "laws"] },
+      ids: ["doctrines", "heresies"] },
     { key: "christian-apologetics", title: "Christian Apologetics", desc: "Evidence, objections, logic, and defending the faith",
       ids: ["apologetics", "objections", "fallacies", "perspectives", "sayings"],
       also: [{ href: "#/library/contextual-apologetics", title: "Contextual Apologetics",
