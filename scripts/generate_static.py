@@ -320,7 +320,10 @@ PROSE_FIELDS = ["Summary", "KeyStory", "LifeLesson", "Purpose", "Function",
     "Habitat", "Beliefs", "Practices", "Culture", "Worldview", "Issue", "Doctrine",
     "Guide", "Method", "Principle", "Pitfalls", "Story", "Outline", "BiblicalConnection",
     "ArchaeologicalFinds", "ScriptureIlluminated", "Question", "Lessons", "Steps",
-    "Questions", "PostSummary", "WhatItMeans", "WhatTheBibleSays"]
+    "Questions", "PostSummary", "WhatItMeans", "WhatTheBibleSays",
+    "WhyItMatters", "WhyPeopleThinkIt", "WhatScriptureShows", "Overview",
+    "HowChristianityDroveIt", "Evidence", "HonestNote", "TurningPoint",
+    "Limitations", "Truth", "Misunderstanding", "GodsCharacter"]
 META_FIELDS = ["RelatedBooks", "RelatedBook", "RelatedPeople", "RelatedTopics",
     "ExampleObjections", "RelatedPerspective",
     "RelatedEvents", "RelatedFinds", "RelatedDoctrines", "RelatedQuestions",
@@ -342,7 +345,8 @@ META_FIELDS = ["RelatedBooks", "RelatedBook", "RelatedPeople", "RelatedTopics",
     "Location", "Work", "source", "sourceId", "sourceUrl", "pleiadesId", "pleiadesUrl",
     "placeSlug", "placeName", "placeIndex", "lat", "lon", "modernName",
     "modernLocation", "category", "periods", "journeys", "DateApprox", "ManuscriptID",
-    "manuscriptId", "manuscriptName", "dateMin", "dateMax", "ClosestVerse"]
+    "manuscriptId", "manuscriptName", "dateMin", "dateMax", "ClosestVerse",
+    "Source", "Domain", "Person", "Misconception", "RelatedFigure", "Kind"]
 
 
 def is_prose_field(field, v):

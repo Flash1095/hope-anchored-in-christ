@@ -66,7 +66,7 @@
     filters: [{ label: "Category", field: "Category" }, { label: "Event", field: "RelatedEvents" }], meta: ["Category"] },
   { id: "objections", label: "Objections & Answers", file: "content/objections.json", primary: "Objection",
     blurb: "Honest objections from atheists, Muslims, Jews, and others — stated fairly and answered with grace and truth.",
-    filters: [{ label: "Worldview", field: "Worldview" }], meta: ["Worldview"] },
+    filters: [{ label: "Category", field: "Category" }, { label: "Worldview", field: "Worldview" }], meta: ["Category", "Worldview"] },
   { id: "perspectives", label: "Professional Perspectives on Biblical Evidence", file: "content/perspectives.json", primary: "Profession",
     blurb: "How journalists, detectives, doctors, and other professionals shed light on the truth of the Bible.",
     meta: ["Exemplar"] },
@@ -138,7 +138,16 @@
       blurb: "Intellectual, moral, historical, emotional — the kinds of objections people raise, and how to answer each kind well." },
     { id: "contextual-stories", label: "Truths Through Stories", file: "content/contextual-stories.json", primary: "Title",
       blurb: "Biblical parables, pictures from Scripture, and the stories Christians tell to make a truth click — each one marked for what it is.",
-      filters: [{ label: "Kind", field: "Kind" }], meta: ["Kind"] },
+      filters: [{ label: "Kind", field: "Kind" }, { label: "Source", field: "Source" }], meta: ["Kind", "Source"] },
+    { id: "truth-logic", label: "Truth, Logic & Critical Thinking", file: "content/truth-logic.json", primary: "Topic",
+      blurb: "How to think, not merely what to think — truth, logic, evidence, and the reasoning errors everyone makes." },
+    { id: "misconceptions", label: "Misconceptions About God", file: "content/misconceptions.json", primary: "Misconception",
+      blurb: "Inaccurate portrayals of God, examined against Scripture — who he actually is, not who we imagine." },
+    { id: "influence", label: "How Christianity Changed the World", file: "content/influence.json", primary: "Domain",
+      blurb: "Hospitals, universities, abolition, charity — Christianity's influence on civilization, with the honest notes kept in." },
+    { id: "testimonies", label: "Testimonies", file: "content/testimonies.json", primary: "Person",
+      blurb: "Journeys to faith across twenty centuries — seekers, skeptics, and saints, and the turning points that changed them.",
+      filters: [{ label: "Era", field: "Era" }], meta: ["Era"] },
 ];
   var REL_FIELDS = ["RelatedBooks", "RelatedPeople", "RelatedEvents", "RelatedTopics",
     "ExampleObjections", "RelatedPerspective",
@@ -202,7 +211,8 @@
   var SNIPPET_FIELDS = ["Summary", "Description", "Story", "Definition", "ShortAnswer",
     "ProphecySummary", "Explanation", "BiblicalUsage", "Beliefs", "Meaning", "Promise",
     "Content", "ApologeticConnections", "HowTheyThink", "CoreAssumptions",
-    "WhatItCanMean", "WhyItMatters", "WhatItSoundsLike"];
+    "WhatItCanMean", "WhyItMatters", "WhatItSoundsLike", "Overview",
+    "WhyPeopleThinkIt", "ObjectionSummary"];
   var SKIP_FIELDS = ["Slug", "Maps", "Image", "ImageCredit", "ImageSource", "PanelImage", "PanelImageCredit"];
   var VERIF_FIELDS = ["VerificationStatus", "Sources", "LastReviewed"];
   /* Blog-style detail pages (v304): prose fields read as article sections
@@ -224,7 +234,10 @@
     "Habitat", "Beliefs", "Practices", "Culture", "Worldview", "Issue", "Doctrine",
     "Guide", "Method", "Principle", "Pitfalls", "Story", "Outline", "BiblicalConnection",
     "ArchaeologicalFinds", "ScriptureIlluminated", "Question", "Lessons", "Steps",
-    "Questions", "PostSummary", "WhatItMeans", "WhatTheBibleSays"];
+    "Questions", "PostSummary", "WhatItMeans", "WhatTheBibleSays",
+    "WhyItMatters", "WhyPeopleThinkIt", "WhatScriptureShows", "Overview",
+    "HowChristianityDroveIt", "Evidence", "HonestNote", "TurningPoint",
+    "Limitations", "Truth", "Misunderstanding", "GodsCharacter"];
   var META_FIELDS = ["RelatedBooks", "RelatedBook", "RelatedPeople", "RelatedTopics",
     "ExampleObjections", "RelatedPerspective",
     "RelatedEvents", "RelatedFinds", "RelatedDoctrines", "RelatedQuestions",
@@ -246,7 +259,8 @@
     "Location", "Work", "source", "sourceId", "sourceUrl", "pleiadesId", "pleiadesUrl",
     "placeSlug", "placeName", "placeIndex", "lat", "lon", "modernName",
     "modernLocation", "category", "periods", "journeys", "DateApprox", "ManuscriptID",
-    "manuscriptId", "manuscriptName", "dateMin", "dateMax", "ClosestVerse"];
+    "manuscriptId", "manuscriptName", "dateMin", "dateMax", "ClosestVerse",
+    "Source", "Domain", "Person", "Misconception", "RelatedFigure", "Kind"];
   function isProseField(field, v) {
     if (META_FIELDS.indexOf(field) !== -1) return false;
     if (PROSE_FIELDS.indexOf(field) !== -1) return true;
@@ -266,7 +280,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "390";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "391";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2210,9 +2224,9 @@
     { key: "biblical-studies", title: "Biblical Studies", desc: "Scripture itself — its books, stories, themes, languages, prophecy, and interpretation",
       ids: ["stories", "topics", "god", "laws", "hermeneutics", "wordstudies", "prophecies", "typology", "difficultpassages", "questions", "genealogy", "atlas"] },
     { key: "theology-doctrine", title: "Theology & Doctrine", desc: "The nature of God, Christian beliefs, and biblical teachings",
-      ids: ["doctrines", "heresies"] },
+      ids: ["doctrines", "misconceptions", "heresies"] },
     { key: "christian-apologetics", title: "Christian Apologetics", desc: "Evidence, objections, logic, and defending the faith",
-      ids: ["apologetics", "objections", "fallacies", "perspectives", "sayings"],
+      ids: ["apologetics", "objections", "truth-logic", "fallacies", "perspectives", "sayings"],
       also: [{ href: "#/library/contextual-apologetics", title: "Contextual Apologetics",
                meta: "8 collections · interactive guide",
                desc: "Understanding the person behind the questions — by discipline, worldview, experience, and objection." }] },
@@ -2233,7 +2247,7 @@
       ids: ["nature"],
       also: [{ coll: "contextual-disciplines" }, { coll: "perspectives" }] },
     { key: "church-history", title: "Church History & Christian Heritage", desc: "Two thousand years of the church — its people, witness, and song",
-      ids: ["heritage", "hymns"] },
+      ids: ["heritage", "influence", "testimonies", "hymns"] },
     { key: "christian-living", title: "Christian Living & Spiritual Growth", desc: "Biblical principles applied to life, identity, and contemporary issues",
       ids: ["identity", "promises", "politics", "socialmedia", "contextual-stories"] },
     { key: "learning-teaching", title: "Learning & Teaching Resources", desc: "Structured learning, study guides, quizzes, and stories that teach",
@@ -6643,7 +6657,7 @@ function genBindInteractive(node) {
       "<h3>Nothing invented, nothing auto-verified</h3>" +
       "<p>No discovery, date, biblical reference, manuscript identification, or citation is invented to fill a gap. Where adequate sources have not been found, the field stays blank and the entry stays Awaiting Review. Content drafted with AI assistance is never automatically marked verified — it earns Verified only after a source check, like any other entry.</p>" +
       "<h3>Coverage today</h3>" +
-      "<p>Of 24,192 database entries, 24 are Verified, 6 are Scholarly Debate, and 24,162 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
+      "<p>Of 24,379 database entries, 24 are Verified, 6 are Scholarly Debate, and 24,349 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
       "<p>Browse the lists: <a href='#/manuscripts'>Manuscripts</a> &middot; <a href='#/finds'>Ancient Discoveries</a></p>" +
       "<h3>Corrections</h3>" +
       "<p>Entries can be corrected and updated at any time. Corrections go through the site editor or through the site owner, and a corrected entry keeps its sources and review date visible so readers can see what changed and when it was last checked.</p>" +
@@ -7342,7 +7356,7 @@ function genBindInteractive(node) {
   /* ---------- The Havenbrook Chronicles (app-only fiction, v243) ----------
      Like Storybook: a custom section, NOT a COLLECTIONS entry — the
      fictional roster never enters the Bible reference totals (the
-     verification total stays 24,192) and gets no static pages or sitemap
+     verification total stays 24,379) and gets no static pages or sitemap
      entries. Data lives in content/havenbrook.json: series facts,
      families, teams, and the 88 characters (85 human + 3 animal).
      Connection strings resolve to roster characters by stripping
