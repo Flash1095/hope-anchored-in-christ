@@ -291,7 +291,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "393";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "394";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -769,7 +769,8 @@
       }
     }
 
-    var html = "<h2>" + esc(c.label) + "</h2><p class='page-intro'>" + esc(c.blurb) +
+    var html = libBreadcrumb(id, null) +
+      "<h2>" + esc(c.label) + "</h2><p class='page-intro'>" + esc(c.blurb) +
       " &middot; " + rows.length + " entries</p>";
     if (id === "manuscripts") html += '<p><a class="btn" href="#/lookup">Find a manuscript by passage</a> Type a passage to see the earliest manuscripts that preserve it.</p>';
     if (id === "objections") html += '<p><a class="btn" href="#/objections/examine">Examine the Evidence &rarr;</a> Pick an objection and work through it step by step — the passages, the evidence and context, the competing arguments, and the conclusion.</p>';
@@ -803,9 +804,26 @@
         '<p><button class="btn" id="filterClearBtn" type="button">Clear all filters</button></p>' +
         "</div></div>";
     }
+    html += '<button type="button" class="btn" id="viewToggleBtn">List view</button>';
     html += '</div><div id="gridWrap"></div>';
-    app.innerHTML = html;
+    var dept = deptOf(id);
+    app.innerHTML = libLayout(dept ? dept.key : null, id, html);
+    bindLibrarySidebar();
+    var viewMode = "grid";
+    try { viewMode = localStorage.getItem("hac_lib_view") || "grid"; } catch (e) {}
+    var toggleBtn = document.getElementById("viewToggleBtn");
+    function applyViewMode() {
+      var wrap = document.getElementById("gridWrap");
+      if (wrap) wrap.classList.toggle("lib-list-view", viewMode === "list");
+      if (toggleBtn) toggleBtn.textContent = viewMode === "list" ? "Grid view" : "List view";
+    }
+    if (toggleBtn) toggleBtn.addEventListener("click", function () {
+      viewMode = viewMode === "list" ? "grid" : "list";
+      try { localStorage.setItem("hac_lib_view", viewMode); } catch (e) {}
+      applyViewMode();
+    });
     renderGrid();
+    applyViewMode();
     /* Keeps the menu's count + button label in step with the grid after
        every search keystroke, select change, or clear. The panel itself
        lives outside #gridWrap, so open/closed state and select values
@@ -1829,7 +1847,8 @@
     var rows = data[c.id] || [];
     var row = rows[idx];
     if (!row) return viewCollection(c.id, null, new URLSearchParams());
-    var html = '<a class="back-link" href="#/' + c.id + '">&larr; All ' + esc(c.label) + "</a>";
+    var html = libBreadcrumb(c.id, val(row, c.primary)) +
+      '<a class="back-link" href="#/' + c.id + '">&larr; All ' + esc(c.label) + "</a>";
     if (c.id === "wordstudies") {
       html += "<h2>" + esc(val(row, "Transliteration")) + ' <span class="word-script">' + esc(val(row, "Word")) + "</span></h2>";
     } else {
@@ -1863,7 +1882,7 @@
       }
       html += '</figure>';
     }
-    html += '<div class="detail detail-article">';
+    html += '<div class="detail detail-article"><div id="detailToc"></div>';
     var proseFields = [], metaFields = [];
     Object.keys(row).forEach(function (field) {
       if (field === c.primary) return;  // title already shown above
@@ -1882,7 +1901,7 @@
       if (i === 0) {
         html += block ? rv : '<p class="detail-lede">' + rv + '</p>';
       } else {
-        html += '<h3>' + esc(label(field)) + '</h3>' + (block ? rv : '<p>' + rv + '</p>');
+        html += '<h3 id="sec-' + i + '">' + esc(label(field)) + '</h3>' + (block ? rv : '<p>' + rv + '</p>');
       }
     });
     if (metaFields.length) {
@@ -1922,8 +1941,32 @@
       }
     }
     if (c.id === "people") html += personSectionsHTML(idx);
-    html += "</div>";
-    app.innerHTML = html;
+    var prevRow = rows[idx - 1], nextRow = rows[idx + 1];
+    html += "<nav class='lib-prevnext' aria-label='Previous and next entry'>";
+    html += prevRow
+      ? "<a class='btn' href='#/" + c.id + "/" + (idx - 1) + "'>&larr; " + esc(val(prevRow, c.primary)) + "</a>"
+      : "<span></span>";
+    html += nextRow
+      ? "<a class='btn' href='#/" + c.id + "/" + (idx + 1) + "'>" + esc(val(nextRow, c.primary)) + " &rarr;</a>"
+      : "<span></span>";
+    html += "</nav></div>";
+    var dept = deptOf(c.id);
+    app.innerHTML = libLayout(dept ? dept.key : null, c.id, html);
+    bindLibrarySidebar();
+    var toc = document.getElementById("detailToc");
+    if (toc && proseFields.length > 2) {
+      toc.innerHTML = "<div class='lib-toc'><p class='lib-toc-title'>On this page</p><ul>" +
+        proseFields.slice(1).map(function (field, i) {
+          return "<li><button type='button' class='lib-toc-link' data-scroll-to='sec-" + (i + 1) + "'>" +
+            esc(label(field)) + "</button></li>";
+        }).join("") + "</ul></div>";
+      toc.querySelectorAll("[data-scroll-to]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-scroll-to"));
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+    }
     var study = app.querySelector(".study");
     if (study) {
       var expand = study.querySelector(".study-expand");
@@ -2275,6 +2318,98 @@
   function libraryGateway(key) {
     return LIBRARY_GATEWAYS.filter(function (g) { return g.key === key; })[0];
   }
+/* ---------- Library encyclopedia layout (v394) ----------
+     Collapsible sidebar tree (departments -> collections), breadcrumbs,
+     featured + recently added sections, grid/list toggle. All existing
+     collections, routes, and content preserved; this is presentation. */
+  var CONTEXTUAL_IDS = ["contextual-framework", "contextual-epistemology",
+    "contextual-disciplines", "contextual-thinking", "contextual-worldviews",
+    "contextual-experiences", "contextual-values", "contextual-objections"];
+  function deptOf(collId) {
+    for (var i = 0; i < LIBRARY_GATEWAYS.length; i++) {
+      if (LIBRARY_GATEWAYS[i].ids.indexOf(collId) !== -1) return LIBRARY_GATEWAYS[i];
+    }
+    if (CONTEXTUAL_IDS.indexOf(collId) !== -1) return libraryGateway("christian-apologetics");
+    if (collId === "contextual-stories") return libraryGateway("christian-living");
+    return null;
+  }
+  function treeLink(id, activeColl) {
+    if (id === "atlas") return "<li><a href='#/atlas'" + (activeColl === "atlas" ? " class='lib-tree-active'" : "") + ">Biblical Atlas</a></li>";
+    if (id === "genealogy") return "<li><a href='#/genealogy'" + (activeColl === "genealogy" ? " class='lib-tree-active'" : "") + ">Biblical Genealogies</a></li>";
+    var c = coll(id);
+    if (!c) return "";
+    var n = id === "quizzes" ? quizGroups().length : (data[id] || []).length;
+    return "<li><a href='#/" + id + "'" + (activeColl === id ? " class='lib-tree-active'" : "") + ">" +
+      esc(c.label) + " <span class='lib-tree-count'>" + n.toLocaleString() + "</span></a></li>";
+  }
+  function librarySidebar(activeDeptKey, activeColl) {
+    var html = "<nav class='lib-sidebar' id='libSidebar' aria-label='Library navigation'>" +
+      "<div class='lib-sidebar-head'><a class='lib-sidebar-home' href='#/library'>The Christian Research Library</a>" +
+      "<button type='button' class='lib-sidebar-close' id='libSidebarClose' aria-label='Close library menu'>&times;</button></div>";
+    LIBRARY_GATEWAYS.forEach(function (g) {
+      var open = g.key === activeDeptKey || !activeDeptKey;
+      html += "<details class='lib-dept'" + (open ? " open" : "") + ">" +
+        "<summary><a href='#/library/" + g.key + "'" +
+        (g.key === activeDeptKey && !activeColl ? " class='lib-tree-active'" : "") + ">" +
+        esc(g.title) + "</a></summary><ul class='lib-tree'>";
+      g.ids.forEach(function (id) { html += treeLink(id, activeColl); });
+      if (g.key === "christian-apologetics") {
+        html += "<li><details class='lib-subdept'" +
+          (CONTEXTUAL_IDS.indexOf(activeColl) !== -1 ? " open" : "") + ">" +
+          "<summary><a href='#/library/contextual-apologetics'>Contextual Apologetics</a></summary>" +
+          "<ul class='lib-tree'>";
+        CONTEXTUAL_IDS.forEach(function (id) { html += treeLink(id, activeColl); });
+        html += "</ul></details></li>";
+      }
+      (g.also || []).forEach(function (a) {
+        if (a.coll && g.ids.indexOf(a.coll) === -1) html += treeLink(a.coll, activeColl);
+        else if (a.href && a.title && a.title !== "Contextual Apologetics") {
+          html += "<li><a href='" + a.href + "'>" + esc(a.title) + "</a></li>";
+        }
+      });
+      html += "</ul></details>";
+    });
+    html += "</nav>";
+    return html;
+  }
+  function libLayout(activeDeptKey, activeColl, mainHtml) {
+    return "<div class='lib-layout'>" +
+      "<button type='button' class='btn lib-drawer-btn' id='libDrawerBtn' aria-expanded='false' aria-controls='libSidebar'>&#9776; Library menu</button>" +
+      librarySidebar(activeDeptKey, activeColl) +
+      "<div class='lib-main'>" + mainHtml + "</div></div>";
+  }
+  function bindLibrarySidebar() {
+    var btn = document.getElementById("libDrawerBtn");
+    var side = document.getElementById("libSidebar");
+    if (!btn || !side) return;
+    btn.addEventListener("click", function () {
+      var open = side.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    var close = document.getElementById("libSidebarClose");
+    if (close) close.addEventListener("click", function () {
+      side.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    });
+    side.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () { side.classList.remove("open"); });
+    });
+  }
+  function libBreadcrumb(collId, entryTitle) {
+    var g = deptOf(collId);
+    var c = coll(collId);
+    var html = "<p class='lib-crumb'><a href='#/library'>Library</a>";
+    if (g) html += " &rsaquo; <a href='#/library/" + g.key + "'>" + esc(g.title) + "</a>";
+    if (CONTEXTUAL_IDS.indexOf(collId) !== -1) {
+      html += " &rsaquo; <a href='#/library/contextual-apologetics'>Contextual Apologetics</a>";
+    }
+    if (c) {
+      html += entryTitle
+        ? " &rsaquo; <a href='#/" + collId + "'>" + esc(c.label) + "</a> &rsaquo; " + esc(entryTitle)
+        : " &rsaquo; " + esc(c.label);
+    }
+    return html + "</p>";
+  }
   function viewLibrary(key) {
     if (key === "contextual-apologetics") return viewContextualApologetics();
     if (LIBRARY_KEY_REDIRECTS[key]) key = LIBRARY_KEY_REDIRECTS[key];
@@ -2312,7 +2447,8 @@
         "<div class='card-grid'>" + alsoCards + "</div>";
     }
     html += "<p class='retro-browse-all'><a class='btn' href='#/library'>Browse everything in the Library</a></p>";
-    app.innerHTML = html;
+    app.innerHTML = libLayout(g.key, null, html);
+    bindLibrarySidebar();
     var f = document.getElementById("librarySearch");
     if (f) f.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -3769,6 +3905,8 @@ function genBindInteractive(node) {
       "<a class='chip' href='#/people'>Person</a> " +
       "<a class='chip' href='#/places'>Location</a> " +
       "<a class='chip' href='#/questions'>Question</a> " +
+      "<a class='chip' href='#/timeline'>Historical Period</a> " +
+      "<button type='button' class='chip' data-scroll-to='libIndex'>Resource Type</button> " +
       "<button type='button' class='chip' data-scroll-to='libPathways'>Study Path</button> " +
       "<button type='button' class='chip' data-scroll-to='libIndex'>A–Z Index</button>" +
       "</div>";
@@ -3808,6 +3946,18 @@ function genBindInteractive(node) {
     }).join("") + "</div>" +
       "<p class='empty' id='exploreNoMatch' style='display:none'>No departments match.</p></section>";
 
+    var featuredIds = ["people", "places", "stories", "manuscripts", "nature", "wordstudies"];
+    html += "<section class='ctx-section'><h3 class='ctx-heading'>Featured collections</h3>" +
+      "<div class='card-grid lib-featured'>" + featuredIds.map(function (id) {
+        var c = coll(id);
+        if (!c) return "";
+        var n = (data[id] || []).length;
+        var art = TILE_ART[id] ? "<img class='lib-featured-art' src='" + esc(TILE_ART[id]) + "' alt='' loading='lazy'>" : "";
+        return "<a class='card lib-featured-card' href='#/" + id + "'>" + art +
+          "<h3>" + esc(c.label) + "</h3><p class='meta'>" + n.toLocaleString() + " entries</p>" +
+          "<p class='snippet'>" + esc(c.blurb) + "</p></a>";
+      }).join("") + "</div></section>";
+
     html += "<section id='libPathways' class='ctx-section'>" +
       "<h3 class='ctx-heading'>Guided study pathways</h3>" +
       "<p class='page-intro'>Organized journeys that bring together resources from across the departments.</p>" +
@@ -3818,6 +3968,20 @@ function genBindInteractive(node) {
             return "<li><a href='" + s[0] + "'>" + esc(s[1]) + "</a> — " + esc(s[2]) + "</li>";
           }).join("") + "</ol></div>";
       }).join("") + "</div></section>";
+
+    var recentIds = ["truth-logic", "misconceptions", "suffering", "ethics",
+      "symbolism", "parenting", "influence", "testimonies"];
+    html += "<section class='ctx-section'><h3 class='ctx-heading'>Recently added</h3>" +
+      "<p class='page-intro'>New collections and expansions, added December 2026.</p>" +
+      "<ul class='lib-recent'>" + recentIds.map(function (id) {
+        var c = coll(id);
+        if (!c) return "";
+        return "<li><a href='#/" + id + "'>" + esc(c.label) + "</a> <span class='meta'>(" +
+          (data[id] || []).length + " entries)</span> — " + esc(c.blurb) + "</li>";
+      }).join("") +
+      "<li><a href='#/objections'>Objections &amp; Answers</a> <span class='meta'>(43 entries)</span> — expanded with twelve new objections and a category filter.</li>" +
+      "<li><a href='#/jewishculture'>Jewish Cultural Backgrounds</a> <span class='meta'>(102 entries)</span> — expanded with the Essenes, Zealots, Septuagint, Targums, and more.</li>" +
+      "</ul></section>";
 
     html += "<section id='libReader' class='ctx-section'>" +
       "<h3 class='ctx-heading'>Read the Bible</h3><div class='post-body'>" +
@@ -3854,7 +4018,8 @@ function genBindInteractive(node) {
       "<h3 class='ctx-heading'>A–Z collection index</h3>" +
       "<ul class='lib-az'>" + az + "</ul></section>";
 
-    app.innerHTML = html;
+    app.innerHTML = libLayout(null, null, html);
+    bindLibrarySidebar();
     app.querySelectorAll("[data-scroll-to]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var el = document.getElementById(btn.getAttribute("data-scroll-to"));

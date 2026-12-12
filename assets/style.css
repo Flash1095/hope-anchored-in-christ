@@ -1022,3 +1022,61 @@ html[data-theme="dark"] .lib-dept-num { color: var(--gold-dark); }
   .lib-az { columns: 1; }
   .lib-hero-search input { flex-basis: 100%; }
 }
+
+/* ---------- Library encyclopedia layout (v394) ---------- */
+.content:has(.lib-layout) { max-width: 1280px; }
+.lib-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 1.6rem; align-items: start; }
+.lib-main { min-width: 0; }
+.lib-drawer-btn { display: none; margin-bottom: 1rem; }
+.lib-sidebar {
+  position: sticky; top: 5.2rem; max-height: calc(100vh - 6rem); overflow-y: auto;
+  border: 1px solid var(--line); border-radius: 14px; padding: 0.9rem 1rem;
+  background: var(--ivory); font-size: 0.95rem;
+}
+.lib-sidebar-head { display: flex; justify-content: space-between; align-items: start; gap: 0.5rem; margin-bottom: 0.6rem; }
+.lib-sidebar-home { font-family: "Playfair Display", Georgia, serif; font-weight: 700; color: var(--navy); text-decoration: none; line-height: 1.3; }
+.lib-sidebar-close { display: none; background: none; border: none; font-size: 1.4rem; line-height: 1; cursor: pointer; color: var(--muted); }
+.lib-dept { border-top: 1px solid var(--line); padding: 0.35rem 0; }
+.lib-dept > summary { cursor: pointer; font-weight: 700; color: var(--navy); padding: 0.25rem 0; }
+.lib-dept > summary a { color: inherit; text-decoration: none; }
+.lib-dept > summary a:hover { color: var(--gold-dark); }
+.lib-subdept > summary { cursor: pointer; font-weight: 600; }
+.lib-subdept > summary a { text-decoration: none; }
+.lib-tree { list-style: none; margin: 0.2rem 0 0.4rem; padding-left: 1rem; }
+.lib-tree li { margin: 0.18rem 0; }
+.lib-tree a { text-decoration: none; color: var(--ink); }
+.lib-tree a:hover { color: var(--gold-dark); }
+.lib-tree a.lib-tree-active { color: var(--gold-dark); font-weight: 700; }
+.lib-tree-count { color: var(--muted); font-size: 0.82em; }
+.lib-featured-card { padding: 0; overflow: hidden; }
+.lib-featured-art { width: 100%; height: 150px; object-fit: cover; display: block; }
+.lib-featured-card h3, .lib-featured-card p { margin-left: 1rem; margin-right: 1rem; }
+.lib-featured-card h3 { margin-top: 0.8rem; }
+.lib-recent { line-height: 1.7; padding-left: 1.2rem; }
+.lib-list-view .card-grid { grid-template-columns: 1fr; }
+.lib-list-view .card { padding: 0.6rem 1rem; }
+.lib-list-view .card .snippet { display: none; }
+.lib-toc { border: 1px solid var(--line); border-radius: 12px; padding: 0.7rem 1rem; margin: 0 0 1.2rem; background: var(--cream); }
+.lib-toc-title { margin: 0 0 0.3rem; font-weight: 700; color: var(--navy); }
+.lib-toc ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; }
+.lib-toc-link { background: none; border: none; padding: 0; font: inherit; color: var(--navy-light); cursor: pointer; text-decoration: underline; }
+.lib-prevnext { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
+@media (max-width: 900px) {
+  .lib-layout { grid-template-columns: minmax(0, 1fr); }
+  .lib-drawer-btn { display: inline-block; }
+  .lib-sidebar {
+    position: fixed; top: 0; left: 0; bottom: 0; width: min(84vw, 320px); z-index: 60;
+    max-height: none; border-radius: 0; transform: translateX(-105%);
+    transition: transform 0.25s ease; box-shadow: 4px 0 24px rgba(27, 42, 78, 0.25);
+  }
+  .lib-sidebar.open { transform: translateX(0); }
+  .lib-sidebar-close { display: block; }
+  #exploreCatGrid { grid-template-columns: repeat(2, 1fr); }
+  .lib-featured { grid-template-columns: repeat(2, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lib-sidebar { transition: none; }
+}
+html[data-theme="dark"] .lib-sidebar-home,
+html[data-theme="dark"] .lib-dept > summary,
+html[data-theme="dark"] .lib-toc-title { color: #edf0f7; }
