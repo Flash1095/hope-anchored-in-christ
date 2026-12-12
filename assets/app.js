@@ -266,7 +266,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "388";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "389";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2237,14 +2237,7 @@
     { key: "christian-living", title: "Christian Living & Spiritual Growth", desc: "Biblical principles applied to life, identity, and contemporary issues",
       ids: ["identity", "promises", "politics", "socialmedia", "contextual-stories"] },
     { key: "learning-teaching", title: "Learning & Teaching Resources", desc: "Structured learning, study guides, quizzes, and stories that teach",
-      ids: ["courses", "studyguides", "quizzes"] },
-    { key: "reference-center", title: "Reference & Research Center", desc: "Sources checked and tools for deeper study",
-      ids: [],
-      note: "Reference collections are being prepared. Meanwhile, these research tools are ready:", 
-      also: [{ href: "#/verification", title: "Verification",
-               meta: "Source verification",
-               desc: "How every entry on this site is checked, and what its status means." },
-             { coll: "wordstudies" }] }
+      ids: ["courses", "studyguides", "quizzes"] }
   ];
   var LIBRARY_KEY_REDIRECTS = {
     "apologetics-reasoning": "christian-apologetics",
@@ -3733,7 +3726,7 @@ function genBindInteractive(node) {
       "<h2 class='ctx-title'>The Christian Research Library</h2>" +
       "<p class='ctx-intro'>Explore Scripture, investigate truth, discover " +
       "history, and deepen your understanding of the Christian faith — " +
-      total.toLocaleString() + " entries across twelve departments.</p>" +
+      total.toLocaleString() + " entries across eleven departments.</p>" +
       "<form class='lib-hero-search' id='libraryHeroSearch'>" +
       "<label class='visually-hidden' for='libraryHeroSearchInput'>Search the library</label>" +
       "<input type='search' id='libraryHeroSearchInput' placeholder='Search Scripture, people, places, topics…' aria-label='Search the library'>" +
