@@ -291,7 +291,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "395";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "396";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2274,6 +2274,192 @@
   };
   function libraryGateway(key) {
     return LIBRARY_GATEWAYS.filter(function (g) { return g.key === key; })[0];
+  }
+  /* ---------- College-level courses (v396 pilot) ----------
+     Full lessons for courses that have them (content/course-lessons.json,
+     keyed by course slug). Syllabus page, lesson pages, progress in
+     localStorage, flashcards, workbook download, final exam link, and a
+     printable certificate. Courses without lessons keep the generic
+     detail page. */
+  var courseLessons = {};
+  function courseProgress(slug) {
+    try { return JSON.parse(localStorage.getItem("hac_course_" + slug) || "[]"); }
+    catch (e) { return []; }
+  }
+  function setCourseProgress(slug, done) {
+    try { localStorage.setItem("hac_course_" + slug, JSON.stringify(done)); } catch (e) {}
+  }
+  function courseModules(slug) {
+    var lessons = courseLessons[slug] || [];
+    var modules = [], seen = {};
+    lessons.forEach(function (l, i) {
+      if (!seen[l.module]) { seen[l.module] = { title: l.module, lessons: [] }; modules.push(seen[l.module]); }
+      seen[l.module].lessons.push({ lesson: l, idx: i });
+    });
+    return modules;
+  }
+  function viewCourse(idx) {
+    var rows = data.courses || [];
+    var row = rows[idx];
+    if (!row) return viewCollection("courses", null, new URLSearchParams());
+    var slug = val(row, "Slug");
+    var lessons = courseLessons[slug] || [];
+    if (!lessons.length) return viewDetail(coll("courses"), idx);
+    var done = courseProgress(slug);
+    var modules = courseModules(slug);
+    var pct = Math.round(done.length / lessons.length * 100);
+    var html = '<a class="back-link" href="#/courses">&larr; All Courses</a>' +
+      "<h2>" + esc(val(row, "Course")) + "</h2>" +
+      "<p class='page-intro'>" + esc(val(row, "Description")) + "</p>" +
+      "<p class='meta'>" + esc(val(row, "Level")) + " &middot; " + esc(val(row, "Duration")) +
+      " &middot; " + modules.length + " modules &middot; " + lessons.length + " lessons</p>" +
+      "<div class='course-progress'><div class='course-progress-bar' style='width:" + pct + "%'></div></div>" +
+      "<p class='meta'>" + done.length + " of " + lessons.length + " lessons complete (" + pct + "%)</p>";
+    modules.forEach(function (m, mi) {
+      html += "<h3 class='ctx-heading'>Module " + (mi + 1) + ": " + esc(m.title) + "</h3><ol class='course-lessons'>";
+      m.lessons.forEach(function (item) {
+        var isDone = done.indexOf(item.idx) !== -1;
+        html += "<li><a href='#/courses/" + idx + "/lesson/" + item.idx + "'>" +
+          (isDone ? "&#10003; " : "") + esc(item.lesson.title) + "</a></li>";
+      });
+      html += "</ol>";
+    });
+    var terms = [];
+    lessons.forEach(function (l) { (l.terms || []).forEach(function (t) { terms.push(t); }); });
+    html += "<h3 class='ctx-heading'>Flashcards</h3>" +
+      "<p class='page-intro'>Tap a card to flip it. " + terms.length + " key terms from the course.</p>" +
+      "<div class='flash-grid'>" + terms.map(function (t) {
+        return "<button type='button' class='flash-card'><span class='flash-term'>" + esc(t.term) +
+          "</span><span class='flash-def' hidden>" + esc(t.def) + "</span></button>";
+      }).join("") + "</div>";
+    html += "<h3 class='ctx-heading'>Workbook, final examination, and certificate</h3>" +
+      "<p><button type='button' class='btn' id='workbookBtn'>Download the course workbook</button> " +
+      "All twelve lessons with objectives, discussion questions, and assignments in one printable file.</p>" +
+      "<p><a class='btn' href='#/quizzes/play/Apologetics%20Quiz'>Take the final examination</a> " +
+      "Complete all twelve lessons first, then test yourself.</p>";
+    if (done.length === lessons.length) {
+      html += "<div class='course-cert'><h3>Certificate of Completion</h3>" +
+        "<p>You have completed every lesson. Enter your name as you would like it to appear:</p>" +
+        "<p><input type='text' id='certName' placeholder='Your name'> " +
+        "<button type='button' class='btn' id='certBtn'>Print my certificate</button></p>" +
+        "<div id='certArea'></div></div>";
+    } else {
+      html += "<p class='page-intro'>Your certificate unlocks when all " + lessons.length +
+        " lessons are marked complete.</p>";
+    }
+    app.innerHTML = html;
+    app.querySelectorAll(".flash-card").forEach(function (card) {
+      card.addEventListener("click", function () {
+        var term = card.querySelector(".flash-term");
+        var def = card.querySelector(".flash-def");
+        var showingDef = !def.hidden;
+        def.hidden = showingDef;
+        term.hidden = !showingDef;
+      });
+    });
+    var wb = document.getElementById("workbookBtn");
+    if (wb) wb.addEventListener("click", function () {
+      var doc = "<!DOCTYPE html><html><head><meta charset='utf-8'><title>" +
+        esc(val(row, "Course")) + " Workbook</title><style>body{font-family:Georgia,serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1B2A4E}h1,h2,h3{font-family:Georgia,serif}.lines{border-bottom:1px solid #ccc;height:1.8rem}</style></head><body>" +
+        "<h1>" + esc(val(row, "Course")) + "</h1><p>Hope Anchored in Christ — course workbook</p>";
+      modules.forEach(function (m, mi) {
+        doc += "<h2>Module " + (mi + 1) + ": " + esc(m.title) + "</h2>";
+        m.lessons.forEach(function (item) {
+          var l = item.lesson;
+          doc += "<h3>" + esc(l.title) + "</h3><p><strong>Objectives</strong></p><ul>" +
+            l.objectives.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul>" +
+            l.body.split(/\n\n+/).map(function (para) { return "<p>" + esc(para) + "</p>"; }).join("") +
+            "<p><strong>Scripture readings</strong></p><ul>" +
+            l.scripture.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ul>" +
+            "<p><strong>Discussion questions</strong></p><ol>" +
+            l.discussion.map(function (q) { return "<li>" + esc(q) + "<div class='lines'></div><div class='lines'></div></li>"; }).join("") + "</ol>" +
+            "<p><strong>Research assignment:</strong> " + esc(l.research) + "</p>";
+        });
+      });
+      doc += "</body></html>";
+      var blob = new Blob([doc], { type: "text/html" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = slug + "-workbook.html";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    });
+    var certBtn = document.getElementById("certBtn");
+    if (certBtn) certBtn.addEventListener("click", function () {
+      var name = (document.getElementById("certName").value || "").trim() || "Student";
+      var today = new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+      document.getElementById("certArea").innerHTML =
+        "<div class='certificate'><p class='cert-eyebrow'>Hope Anchored in Christ</p>" +
+        "<h3>Certificate of Completion</h3><p>This certifies that</p>" +
+        "<p class='cert-name'>" + esc(name) + "</p>" +
+        "<p>has completed the college-level course</p>" +
+        "<p class='cert-course'>" + esc(val(row, "Course")) + "</p>" +
+        "<p class='meta'>" + today + " &middot; \"Always be ready to give a defense… with gentleness and respect.\" — 1 Peter 3:15</p></div>";
+      window.print();
+    });
+    window.scrollTo(0, 0);
+  }
+  function viewLesson(courseIdx, lessonIdx) {
+    var rows = data.courses || [];
+    var row = rows[courseIdx];
+    if (!row) return viewCollection("courses", null, new URLSearchParams());
+    var slug = val(row, "Slug");
+    var lessons = courseLessons[slug] || [];
+    var l = lessons[lessonIdx];
+    if (!l) return viewCourse(courseIdx);
+    var done = courseProgress(slug);
+    var isDone = done.indexOf(lessonIdx) !== -1;
+    var html = '<a class="back-link" href="#/courses/' + courseIdx + '">&larr; ' +
+      esc(val(row, "Course")) + " syllabus</a>" +
+      "<p class='meta'>" + esc(l.module) + " &middot; Lesson " + (lessonIdx + 1) + " of " + lessons.length + "</p>" +
+      "<h2>" + esc(l.title) + "</h2>" +
+      "<div class='lib-toc'><p class='lib-toc-title'>Learning objectives</p><ul>" +
+      l.objectives.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul></div>" +
+      "<div class='detail detail-article'>" +
+      l.body.split(/\n\n+/).map(function (para, i) {
+        return i === 0 ? "<p class='detail-lede'>" + esc(para) + "</p>" : "<p>" + esc(para) + "</p>";
+      }).join("") +
+      "<h3>Scripture readings</h3><ul>" +
+      l.scripture.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ul>" +
+      "<h3>Objection practice: " + esc(l.objection.title) + "</h3><p>" + esc(l.objection.prompt) + "</p>" +
+      "<p><a class='btn' href='#/objections'>Study the objections &rarr;</a></p>" +
+      "<h3>Discussion questions</h3><ol>" +
+      l.discussion.map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("") + "</ol>" +
+      "<h3>Research assignment</h3><p>" + esc(l.research) + "</p>" +
+      "<h3>Key terms</h3><div class='flash-grid'>" +
+      (l.terms || []).map(function (t) {
+        return "<button type='button' class='flash-card'><span class='flash-term'>" + esc(t.term) +
+          "</span><span class='flash-def' hidden>" + esc(t.def) + "</span></button>";
+      }).join("") + "</div></div>" +
+      "<p><button type='button' class='btn' id='lessonDoneBtn'>" +
+      (isDone ? "&#10003; Lesson complete — tap to undo" : "Mark this lesson complete") + "</button></p>" +
+      "<nav class='lib-prevnext'>";
+    html += lessonIdx > 0
+      ? "<a class='btn' href='#/courses/" + courseIdx + "/lesson/" + (lessonIdx - 1) + "'>&larr; Previous lesson</a>"
+      : "<span></span>";
+    html += lessonIdx < lessons.length - 1
+      ? "<a class='btn' href='#/courses/" + courseIdx + "/lesson/" + (lessonIdx + 1) + "'>Next lesson &rarr;</a>"
+      : "<a class='btn' href='#/courses/" + courseIdx + "'>Back to syllabus &rarr;</a>";
+    html += "</nav>";
+    app.innerHTML = html;
+    app.querySelectorAll(".flash-card").forEach(function (card) {
+      card.addEventListener("click", function () {
+        var term = card.querySelector(".flash-term");
+        var def = card.querySelector(".flash-def");
+        var showingDef = !def.hidden;
+        def.hidden = showingDef;
+        term.hidden = !showingDef;
+      });
+    });
+    document.getElementById("lessonDoneBtn").addEventListener("click", function () {
+      var d = courseProgress(slug);
+      var i = d.indexOf(lessonIdx);
+      if (i === -1) d.push(lessonIdx); else d.splice(i, 1);
+      setCourseProgress(slug, d);
+      viewLesson(courseIdx, lessonIdx);
+    });
+    window.scrollTo(0, 0);
   }
   function viewLibrary(key) {
     if (key === "contextual-apologetics") return viewContextualApologetics();
@@ -7858,6 +8044,10 @@ function genBindInteractive(node) {
       if (path[1] === "webtoons") return path[2] ? viewHavenbrookWebtoon(parseInt(decodeURIComponent(path[2]), 10)) : viewHavenbrookWebtoons(params);
       return viewHavenbrook();
     }
+    if (path[0] === "courses" && path[1] && path[2] === "lesson") {
+      return viewLesson(parseInt(decodeURIComponent(path[1]), 10), parseInt(decodeURIComponent(path[3] || "0"), 10));
+    }
+    if (path[0] === "courses" && path[1]) return viewCourse(parseInt(decodeURIComponent(path[1]), 10));
     var c = coll(path[0]);
     if (c) return viewCollection(c.id, path[1] ? decodeURIComponent(path[1]) : null, params);
     return viewHome();
@@ -7952,6 +8142,7 @@ function genBindInteractive(node) {
   jobs.push(loadPostsFromGithub().catch(function () {
     return fetch("content/posts.json?v=" + ASSET_V).then(function (r) { return r.json(); });
   }).then(function (p) { posts = p; }));
+  jobs.push(fetch("content/course-lessons.json?v=" + ASSET_V).then(function (r) { return r.ok ? r.json() : {}; }).then(function (m) { courseLessons = m; }).catch(function () { courseLessons = {}; }));
   jobs.push(fetch("content/maps.json?v=" + ASSET_V).then(function (r) { return r.ok ? r.json() : {}; }).then(function (m) { maps = m; }).catch(function () { maps = {}; }));
   jobs.push(fetch("content/pages/explore.json?v=" + ASSET_V).then(function (r) { return r.ok ? r.json() : {}; }).then(function (p) { explorePage = p; }).catch(function () { explorePage = {}; }));
   jobs.push(fetch("content/petstories.json?v=" + ASSET_V).then(function (r) { return r.ok ? r.json() : []; }).then(function (p) { petStories = p; }).catch(function () { petStories = []; }));

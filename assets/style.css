@@ -1022,3 +1022,26 @@ html[data-theme="dark"] .lib-dept-num { color: var(--gold-dark); }
   .lib-az { columns: 1; }
   .lib-hero-search input { flex-basis: 100%; }
 }
+
+/* College-level courses (v396) */
+.course-progress { height: 12px; background: var(--lavender); border-radius: 6px; overflow: hidden; margin: 0.8rem 0 0.3rem; max-width: 560px; }
+.course-progress-bar { height: 100%; background: var(--rose); border-radius: 6px; }
+.course-lessons { line-height: 2; font-size: 1.05rem; }
+.flash-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.8rem; margin: 1rem 0; }
+.flash-card { border: 1px solid var(--line); border-radius: 12px; background: var(--cream); padding: 1.1rem 0.9rem; font: inherit; cursor: pointer; min-height: 96px; color: var(--ink); }
+.flash-card:hover { border-color: var(--rose); }
+.flash-term { font-weight: 700; color: var(--navy); font-family: "Playfair Display", Georgia, serif; font-size: 1.05rem; }
+html[data-theme="dark"] .flash-term { color: #edf0f7; }
+.lib-toc { border: 1px solid var(--line); border-radius: 12px; padding: 0.7rem 1rem; margin: 0 0 1.2rem; background: var(--cream); }
+.lib-toc-title { margin: 0 0 0.3rem; font-weight: 700; color: var(--navy); }
+html[data-theme="dark"] .lib-toc-title { color: #edf0f7; }
+.lib-prevnext { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
+.certificate { border: 3px double var(--navy); border-radius: 8px; padding: 2.2rem 1.5rem; text-align: center; margin: 1.5rem 0; background: #fff; color: #1B2A4E; }
+.cert-eyebrow { letter-spacing: 0.18em; text-transform: uppercase; color: var(--rose-dark); font-weight: 700; }
+.cert-name { font-family: "Playfair Display", Georgia, serif; font-size: 1.9rem; font-weight: 700; margin: 0.4rem 0; }
+.cert-course { font-family: "Playfair Display", Georgia, serif; font-size: 1.3rem; font-weight: 700; }
+@media print {
+  body * { visibility: hidden; }
+  .certificate, .certificate * { visibility: visible; }
+  .certificate { position: absolute; top: 2rem; left: 5%; right: 5%; }
+}
