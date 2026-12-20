@@ -309,7 +309,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "419";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "420";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2831,6 +2831,34 @@
       "<p class='ctx-verse'>&ldquo;Always being prepared to make a defense " +
       "to anyone who asks you for a reason for the hope that is in you.&rdquo; " +
       "&mdash; 1 Peter 3:15</p>" +
+      "</section>" +
+
+      "<section class='ctx-section'>" +
+      "<p class='ctx-eyebrow ctx-eyebrow-dark'>Why This Page Exists</p>" +
+      "<h3 class='ctx-heading'>Ready to Give a Defense &mdash; and All Things to All Men</h3>" +
+      "<p class='page-intro'>This page is what two commands look like in " +
+      "practice. The first is readiness: <em>&ldquo;But sanctify the Lord " +
+      "God in your hearts: and be ready always to give an answer to every " +
+      "man that asketh you a reason of the hope that is in you with " +
+      "meekness and fear&rdquo;</em> (1 Peter 3:15). The word translated " +
+      "&ldquo;answer&rdquo; is <em>apologia</em> &mdash; a reasoned defense. " +
+      "Being ready does not mean having a script for every person. It means " +
+      "knowing the hope well enough to give a reason for it, to whoever " +
+      "asks, in the moment they ask.</p>" +
+      "<p class='page-intro'>The second is Paul&rsquo;s: <em>&ldquo;I am " +
+      "made all things to all men, that I might by all means save " +
+      "some&rdquo;</em> (1 Corinthians 9:22). Paul did not change the " +
+      "message to fit his audience &mdash; read the whole passage and he " +
+      "says plainly he was never without law to God, but under the law to " +
+      "Christ. What he changed was his approach: to the Jews he became as " +
+      "a Jew, to the weak he became as weak. The truth did not move. The " +
+      "starting point did.</p>" +
+      "<p class='page-intro'>That is all contextual apologetics is. The " +
+      "same unchanging truth, carried to different people by different " +
+      "roads &mdash; through their worldview, their work, their wounds, " +
+      "their questions &mdash; with meekness, and with respect for the " +
+      "person in front of you. Everything below exists to help you do " +
+      "exactly that.</p>" +
       "</section>" +
 
       "<section id='ctxGuide' class='ctx-section ctx-guide'>" +

@@ -2,7 +2,7 @@
    Network-first for pages, code and content so updates arrive
    immediately; cache fallback makes read pages work offline.
    Cache-first for images, audio and fonts. */
-var CACHE = "hac-v419";
+var CACHE = "hac-v420";
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
     return c.addAll(["./", "index.html", "manifest.json",
