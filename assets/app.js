@@ -148,6 +148,12 @@
       blurb: "Spouse, adult child, coworker, neighbor, stranger online — the long game of witness with the people closest to you." },
     { id: "contextual-influences", label: "Apologetics by Influence", file: "content/contextual-influences.json", primary: "Influence",
       blurb: "Social media, podcasts, church hurt, upbringing — what shaped their beliefs, and how to begin there." },
+    { id: "contextual-generation", label: "Apologetics by Generation", file: "content/contextual-generation.json", primary: "Generation",
+      blurb: "Gen Z to the Silent Generation — what shaped each generation, and where to begin with each." },
+    { id: "contextual-culture", label: "Apologetics by Culture and Community", file: "content/contextual-culture.json", primary: "Culture",
+      blurb: "Rural, urban, immigrant, military, campus — how a person's community shapes what they can hear." },
+    { id: "contextual-personality", label: "Apologetics by Personality", file: "content/contextual-personality.json", primary: "Personality",
+      blurb: "Introvert, analytical, creative, stoic, peacemaker — personality shapes how truth is heard, not whether it is true." },
     { id: "contextual-stories", label: "Truths Through Stories", file: "content/contextual-stories.json", primary: "Title",
       blurb: "Biblical parables, pictures from Scripture, and the stories Christians tell to make a truth click — each one marked for what it is.",
       filters: [{ label: "Kind", field: "Kind" }, { label: "Source", field: "Source" }], meta: ["Kind", "Source"] },
@@ -303,7 +309,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "417";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "418";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2748,6 +2754,7 @@
       "contextual-values", "contextual-objections",
       "contextual-politics", "contextual-religions", "contextual-lifestage",
       "contextual-openness", "contextual-relationship", "contextual-influences",
+      "contextual-generation", "contextual-culture", "contextual-personality",
       "perspectives"];
     var cards = cardIds.map(function (id) {
       var c = coll(id);
@@ -2778,7 +2785,10 @@
       { id: "contextual-lifestage", label: "Their stage of life" },
       { id: "contextual-openness", label: "How open they seem" },
       { id: "contextual-relationship", label: "Your relationship to them" },
-      { id: "contextual-influences", label: "What influences them most" }
+      { id: "contextual-influences", label: "What influences them most" },
+      { id: "contextual-generation", label: "Their generation" },
+      { id: "contextual-culture", label: "Their culture or community" },
+      { id: "contextual-personality", label: "Their personality" }
     ];
     var selects = guideFields.map(function (f) {
       var c = coll(f.id), rows = data[f.id] || [];
@@ -2823,14 +2833,6 @@
       "&mdash; 1 Peter 3:15</p>" +
       "</section>" +
 
-      "<section id='ctxCards' class='ctx-section'>" +
-      "<h3 class='ctx-heading'>Explore apologetics from different perspectives</h3>" +
-      "<p class='page-intro'>The truth does not change depending on the " +
-      "audience, but the way we communicate that truth can. Start where " +
-      "the person in front of you already is.</p>" +
-      "<div class='card-grid ctx-grid'>" + cards + "</div>" +
-      "</section>" +
-
       "<section id='ctxGuide' class='ctx-section ctx-guide'>" +
       "<p class='ctx-eyebrow ctx-eyebrow-dark'>Interactive Apologetics Resource</p>" +
       "<h3 class='ctx-heading'>Where Do I Begin?</h3>" +
@@ -2840,6 +2842,14 @@
       "<div class='ctx-fields'>" + selects + "</div>" +
       "<p><button type='button' class='btn ctx-btn-primary' id='ctxFind'>Find Relevant Resources</button></p>" +
       "<div id='ctxResults' aria-live='polite'></div>" +
+      "</section>" +
+
+      "<section id='ctxCards' class='ctx-section'>" +
+      "<h3 class='ctx-heading'>Explore apologetics from different perspectives</h3>" +
+      "<p class='page-intro'>The truth does not change depending on the " +
+      "audience, but the way we communicate that truth can. Start where " +
+      "the person in front of you already is.</p>" +
+      "<div class='card-grid ctx-grid'>" + cards + "</div>" +
       "</section>" +
 
       "<section class='ctx-section'>" +
@@ -2884,7 +2894,10 @@
       "contextual-lifestage": "Speak to their season of life",
       "contextual-openness": "Match their openness",
       "contextual-relationship": "Witness within this relationship",
-      "contextual-influences": "Understand what shaped them"
+      "contextual-influences": "Understand what shaped them",
+      "contextual-generation": "Speak to their generation",
+      "contextual-culture": "Begin in their world",
+      "contextual-personality": "Fit how they are wired"
     };
     document.getElementById("ctxFind").addEventListener("click", function () {
       var picks = [];
@@ -7080,7 +7093,7 @@ function genBindInteractive(node) {
       "<h3>Nothing invented, nothing auto-verified</h3>" +
       "<p>No discovery, date, biblical reference, manuscript identification, or citation is invented to fill a gap. Where adequate sources have not been found, the field stays blank and the entry stays Awaiting Review. Content drafted with AI assistance is never automatically marked verified — it earns Verified only after a source check, like any other entry.</p>" +
       "<h3>Coverage today</h3>" +
-      "<p>Of 25,313 database entries, 24 are Verified, 6 are Scholarly Debate, and 25,283 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
+      "<p>Of 25,339 database entries, 24 are Verified, 6 are Scholarly Debate, and 25,309 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
       "<p>Browse the lists: <a href='#/manuscripts'>Manuscripts</a> &middot; <a href='#/finds'>Ancient Discoveries</a></p>" +
       "<h3>Corrections</h3>" +
       "<p>Entries can be corrected and updated at any time. Corrections go through the site editor or through the site owner, and a corrected entry keeps its sources and review date visible so readers can see what changed and when it was last checked.</p>" +
@@ -7779,7 +7792,7 @@ function genBindInteractive(node) {
   /* ---------- The Havenbrook Chronicles (app-only fiction, v243) ----------
      Like Storybook: a custom section, NOT a COLLECTIONS entry — the
      fictional roster never enters the Bible reference totals (the
-     verification total stays 25,313) and gets no static pages or sitemap
+     verification total stays 25,339) and gets no static pages or sitemap
      entries. Data lives in content/havenbrook.json: series facts,
      families, teams, and the 88 characters (85 human + 3 animal).
      Connection strings resolve to roster characters by stripping
