@@ -136,6 +136,18 @@
       blurb: "Truth, justice, nature, family — beginning from what a person already loves, and following it to its source." },
     { id: "contextual-objections", label: "Apologetics by Type of Objection", file: "content/contextual-objections.json", primary: "Type",
       blurb: "Intellectual, moral, historical, emotional — the kinds of objections people raise, and how to answer each kind well." },
+    { id: "contextual-politics", label: "Apologetics by Political View", file: "content/contextual-politics.json", primary: "PoliticalView",
+      blurb: "Conservative, progressive, libertarian, apolitical — beginning from what a person cares about in public life, without reducing Jesus to a platform." },
+    { id: "contextual-religions", label: "Apologetics by Religious Background", file: "content/contextual-religions.json", primary: "ReligiousBackground",
+      blurb: "Catholic, Muslim, Jewish, Mormon, none — common ground, honest differences, and where to begin with each background." },
+    { id: "contextual-lifestage", label: "Apologetics by Stage of Life", file: "content/contextual-lifestage.json", primary: "LifeStage",
+      blurb: "Student, new parent, midlife, retired, grieving — how a season of life shapes what a person can hear." },
+    { id: "contextual-openness", label: "Apologetics by Openness", file: "content/contextual-openness.json", primary: "Openness",
+      blurb: "Curious, guarded, hostile, hurting, indifferent — reading a person's posture, and knowing when to speak and when to wait." },
+    { id: "contextual-relationship", label: "Apologetics by Relationship", file: "content/contextual-relationship.json", primary: "Relationship",
+      blurb: "Spouse, adult child, coworker, neighbor, stranger online — the long game of witness with the people closest to you." },
+    { id: "contextual-influences", label: "Apologetics by Influence", file: "content/contextual-influences.json", primary: "Influence",
+      blurb: "Social media, podcasts, church hurt, upbringing — what shaped their beliefs, and how to begin there." },
     { id: "contextual-stories", label: "Truths Through Stories", file: "content/contextual-stories.json", primary: "Title",
       blurb: "Biblical parables, pictures from Scripture, and the stories Christians tell to make a truth click — each one marked for what it is.",
       filters: [{ label: "Kind", field: "Kind" }, { label: "Source", field: "Source" }], meta: ["Kind", "Source"] },
@@ -291,7 +303,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "416";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "417";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2733,7 +2745,10 @@
     var cardIds = ["contextual-framework", "contextual-epistemology",
       "contextual-disciplines", "contextual-thinking",
       "contextual-worldviews", "contextual-experiences",
-      "contextual-values", "contextual-objections", "perspectives"];
+      "contextual-values", "contextual-objections",
+      "contextual-politics", "contextual-religions", "contextual-lifestage",
+      "contextual-openness", "contextual-relationship", "contextual-influences",
+      "perspectives"];
     var cards = cardIds.map(function (id) {
       var c = coll(id);
       if (!c) return "";
@@ -2757,7 +2772,13 @@
       { id: "contextual-thinking", label: "Their way of thinking" },
       { id: "contextual-objections", label: "Their primary objection" },
       { id: "contextual-experiences", label: "What they may be carrying" },
-      { id: "contextual-values", label: "What they value most" }
+      { id: "contextual-values", label: "What they value most" },
+      { id: "contextual-politics", label: "Their political views" },
+      { id: "contextual-religions", label: "Their religious background" },
+      { id: "contextual-lifestage", label: "Their stage of life" },
+      { id: "contextual-openness", label: "How open they seem" },
+      { id: "contextual-relationship", label: "Your relationship to them" },
+      { id: "contextual-influences", label: "What influences them most" }
     ];
     var selects = guideFields.map(function (f) {
       var c = coll(f.id), rows = data[f.id] || [];
@@ -2857,7 +2878,13 @@
       "contextual-thinking": "Speak to how they think",
       "contextual-objections": "Answer their kind of objection",
       "contextual-experiences": "Understand what they carry",
-      "contextual-values": "Begin from what they value"
+      "contextual-values": "Begin from what they value",
+      "contextual-politics": "Begin from their public concerns",
+      "contextual-religions": "Begin from their background",
+      "contextual-lifestage": "Speak to their season of life",
+      "contextual-openness": "Match their openness",
+      "contextual-relationship": "Witness within this relationship",
+      "contextual-influences": "Understand what shaped them"
     };
     document.getElementById("ctxFind").addEventListener("click", function () {
       var picks = [];
@@ -7053,7 +7080,7 @@ function genBindInteractive(node) {
       "<h3>Nothing invented, nothing auto-verified</h3>" +
       "<p>No discovery, date, biblical reference, manuscript identification, or citation is invented to fill a gap. Where adequate sources have not been found, the field stays blank and the entry stays Awaiting Review. Content drafted with AI assistance is never automatically marked verified — it earns Verified only after a source check, like any other entry.</p>" +
       "<h3>Coverage today</h3>" +
-      "<p>Of 25,249 database entries, 24 are Verified, 6 are Scholarly Debate, and 25,219 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
+      "<p>Of 25,313 database entries, 24 are Verified, 6 are Scholarly Debate, and 25,283 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
       "<p>Browse the lists: <a href='#/manuscripts'>Manuscripts</a> &middot; <a href='#/finds'>Ancient Discoveries</a></p>" +
       "<h3>Corrections</h3>" +
       "<p>Entries can be corrected and updated at any time. Corrections go through the site editor or through the site owner, and a corrected entry keeps its sources and review date visible so readers can see what changed and when it was last checked.</p>" +
@@ -7752,7 +7779,7 @@ function genBindInteractive(node) {
   /* ---------- The Havenbrook Chronicles (app-only fiction, v243) ----------
      Like Storybook: a custom section, NOT a COLLECTIONS entry — the
      fictional roster never enters the Bible reference totals (the
-     verification total stays 25,249) and gets no static pages or sitemap
+     verification total stays 25,313) and gets no static pages or sitemap
      entries. Data lives in content/havenbrook.json: series facts,
      families, teams, and the 88 characters (85 human + 3 animal).
      Connection strings resolve to roster characters by stripping
