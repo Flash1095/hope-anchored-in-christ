@@ -291,7 +291,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "398";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "399";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2282,6 +2282,11 @@
      printable certificate. Courses without lessons keep the generic
      detail page. */
   var courseLessons = {};
+  var COURSE_AUDIO_SLUGS = { "christian-apologetics-101": true };
+  var COURSE_EXAMS = {
+    "christian-apologetics-101": "Apologetics Quiz",
+    "discipleship-following-jesus": "Discipleship Quiz"
+  };
   function courseProgress(slug) {
     try { return JSON.parse(localStorage.getItem("hac_course_" + slug) || "[]"); }
     catch (e) { return []; }
@@ -2334,9 +2339,11 @@
       }).join("") + "</div>";
     html += "<h3 class='ctx-heading'>Workbook, final examination, and certificate</h3>" +
       "<p><button type='button' class='btn' id='workbookBtn'>Download the course workbook</button> " +
-      "All twelve lessons with objectives, discussion questions, and assignments in one printable file.</p>" +
-      "<p><a class='btn' href='#/quizzes/play/Apologetics%20Quiz'>Take the final examination</a> " +
-      "Complete all twelve lessons first, then test yourself.</p>";
+      "All " + lessons.length + " lessons with objectives, discussion questions, and assignments in one printable file.</p>" +
+      "<p><a class='btn' href='#/quizzes/play/" +
+      encodeURIComponent(COURSE_EXAMS[slug] || "Apologetics Quiz") +
+      "'>Take the final examination</a> " +
+      "Complete all " + lessons.length + " lessons first, then test yourself.</p>";
     if (done.length === lessons.length) {
       html += "<div class='course-cert'><h3>Certificate of Completion</h3>" +
         "<p>You have completed every lesson. Enter your name as you would like it to appear:</p>" +
@@ -2414,6 +2421,12 @@
       esc(val(row, "Course")) + " syllabus</a>" +
       "<p class='meta'>" + esc(l.module) + " &middot; Lesson " + (lessonIdx + 1) + " of " + lessons.length + "</p>" +
       "<h2>" + esc(l.title) + "</h2>" +
+      (COURSE_AUDIO_SLUGS[slug] ?
+      "<div class='post-audio'><span class='post-audio-label'>Listen to this lesson</span>" +
+      "<button type='button' class='post-voice-btn active' data-voice='male'>Male</button>" +
+      "<button type='button' class='post-voice-btn' data-voice='female'>Female</button>" +
+      "<audio controls preload='none' src='assets/audio/course-" + slug.replace(/-/g, "") +
+      "-lesson-" + (lessonIdx + 1) + ".mp3?v=" + ASSET_V + "'></audio></div>" : "") +
       "<div class='lib-toc'><p class='lib-toc-title'>Learning objectives</p><ul>" +
       l.objectives.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul></div>" +
       "<div class='detail detail-article'>" +
@@ -2450,6 +2463,19 @@
         var showingDef = !def.hidden;
         def.hidden = showingDef;
         term.hidden = !showingDef;
+      });
+    });
+    var lessonAudio = app.querySelector(".post-audio audio");
+    app.querySelectorAll(".post-voice-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        app.querySelectorAll(".post-voice-btn").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        if (!lessonAudio) return;
+        lessonAudio.src = "assets/audio/course-" + slug.replace(/-/g, "") + "-lesson-" +
+          (lessonIdx + 1) + (btn.getAttribute("data-voice") === "female" ? "-female" : "") +
+          ".mp3?v=" + ASSET_V;
+        lessonAudio.load();
+        lessonAudio.play();
       });
     });
     document.getElementById("lessonDoneBtn").addEventListener("click", function () {
@@ -6848,7 +6874,7 @@ function genBindInteractive(node) {
       "<h3>Nothing invented, nothing auto-verified</h3>" +
       "<p>No discovery, date, biblical reference, manuscript identification, or citation is invented to fill a gap. Where adequate sources have not been found, the field stays blank and the entry stays Awaiting Review. Content drafted with AI assistance is never automatically marked verified — it earns Verified only after a source check, like any other entry.</p>" +
       "<h3>Coverage today</h3>" +
-      "<p>Of 24,798 database entries, 24 are Verified, 6 are Scholarly Debate, and 24,768 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
+      "<p>Of 24,925 database entries, 24 are Verified, 6 are Scholarly Debate, and 24,895 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
       "<p>Browse the lists: <a href='#/manuscripts'>Manuscripts</a> &middot; <a href='#/finds'>Ancient Discoveries</a></p>" +
       "<h3>Corrections</h3>" +
       "<p>Entries can be corrected and updated at any time. Corrections go through the site editor or through the site owner, and a corrected entry keeps its sources and review date visible so readers can see what changed and when it was last checked.</p>" +
@@ -7547,7 +7573,7 @@ function genBindInteractive(node) {
   /* ---------- The Havenbrook Chronicles (app-only fiction, v243) ----------
      Like Storybook: a custom section, NOT a COLLECTIONS entry — the
      fictional roster never enters the Bible reference totals (the
-     verification total stays 24,798) and gets no static pages or sitemap
+     verification total stays 24,925) and gets no static pages or sitemap
      entries. Data lives in content/havenbrook.json: series facts,
      families, teams, and the 88 characters (85 human + 3 animal).
      Connection strings resolve to roster characters by stripping
