@@ -291,7 +291,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "403";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "404";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -772,6 +772,7 @@
     var html = "<h2>" + esc(c.label) + "</h2><p class='page-intro'>" + esc(c.blurb) +
       " &middot; " + rows.length + " entries</p>";
     if (id === "manuscripts") html += '<p><a class="btn" href="#/lookup">Find a manuscript by passage</a> Type a passage to see the earliest manuscripts that preserve it.</p>';
+    if (id === "prophecies") html += '<p><a class="btn" href="#/isaiah-53-suffering-servant">Isaiah 53: Israel or Jesus? &rarr;</a> The suffering servant examined both ways \u2014 which identity best fits the text?</p>';
     if (id === "typology") html += '<p><a class="btn" href="#/moses-jesus-parallels">Moses and Jesus Christ: 437 Parallels &rarr;</a> The master list showing Jesus as the Prophet like Moses \u2014 how the Old Testament is fulfilled in the New.</p>';
     if (id === "objections") html += '<p><a class="btn" href="#/objections/examine">Examine the Evidence &rarr;</a> Pick an objection and work through it step by step — the passages, the evidence and context, the competing arguments, and the conclusion.</p>';
     html += '<div class="controls"><input type="search" id="listSearch" placeholder="Search ' +
@@ -2322,7 +2323,7 @@
       html += "<h3 id='parallel-sec-fulfillment'>What Moses foreshadowed but only Jesus could fulfill</h3>" +
         pairTable("Moses \u2014 the type", "Jesus \u2014 the fulfillment", d.typeFulfillment);
       (d.closing || []).forEach(function (para) { html += "<p>" + esc(para) + "</p>"; });
-      html += "<p><a class='btn' href='#/typology'>More Foreshadows of Christ</a></p>";
+      html += "<p><a class='btn' href='#/isaiah-53-suffering-servant'>Isaiah 53: Israel or Jesus as the Suffering Servant?</a> <a class='btn' href='#/typology'>More Foreshadows of Christ</a></p>";
       app.innerHTML = html;
       app.querySelectorAll("[data-parallel-jump]").forEach(function (a) {
         a.addEventListener("click", function (e) {
@@ -2333,6 +2334,39 @@
       });
     }).catch(function () {
       app.innerHTML = "<h2>Moses and Jesus Christ</h2><p class='empty'>The parallels list could not be loaded. Please try again.</p>";
+    });
+  }
+
+
+  /* ---------- Isaiah 53 suffering servant (v404) ----------
+     Lorraine's article: Israel or Jesus as the suffering servant,
+     content/isaiah53.json blocks. Linked from Biblical Prophecies
+     and from the Moses parallels page. */
+  function viewIsaiah53() {
+    app.innerHTML = "<h2>Isaiah 53: Israel or Jesus as the Suffering Servant?</h2><p class='page-intro'>Loading\u2026</p>";
+    fetch("content/isaiah53.json?v=" + ASSET_V).then(function (r) { return r.json(); }).then(function (d) {
+      var html = "<a class='back-link' href='#/prophecies'>&larr; Biblical Prophecies</a>" +
+        "<h2>" + esc(d.title) + "</h2>";
+      d.blocks.forEach(function (b) {
+        if (b.type === "para") html += "<p>" + esc(b.text) + "</p>";
+        else if (b.type === "heading") html += "<h3>" + esc(b.text) + "</h3>";
+        else if (b.type === "verse") html += "<p class='servant-verse'><strong>" + esc(b.ref) + "</strong><br>" + esc(b.text) + "</p>";
+        else if (b.type === "quote") html += "<blockquote class='servant-quote'>" +
+          (b.ref ? "<strong>" + esc(b.ref) + "</strong><br>" : "") + esc(b.text) + "</blockquote>";
+        else if (b.type === "list") html += "<ul>" + b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>";
+        else if (b.type === "table") {
+          html += "<div class='parallel-wrap'><table class='parallel-table'><thead><tr>" +
+            b.headers.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+            b.rows.map(function (row) {
+              return "<tr>" + row.map(function (cell) { return "<td>" + esc(cell) + "</td>"; }).join("") + "</tr>";
+            }).join("") + "</tbody></table></div>";
+        }
+      });
+      html += "<p><a class='btn' href='#/moses-jesus-parallels'>Moses and Jesus Christ: 437 Parallels</a> " +
+        "<a class='btn' href='#/prophecies'>More Biblical Prophecies</a></p>";
+      app.innerHTML = html;
+    }).catch(function () {
+      app.innerHTML = "<h2>Isaiah 53</h2><p class='empty'>This article could not be loaded. Please try again.</p>";
     });
   }
 
@@ -8132,6 +8166,7 @@ function genBindInteractive(node) {
       return viewHavenbrook();
     }
     if (path[0] === "moses-jesus-parallels") return viewMosesParallels();
+    if (path[0] === "isaiah-53-suffering-servant") return viewIsaiah53();
     if (path[0] === "courses" && path[1] && path[2] === "lesson") {
       return viewLesson(parseInt(decodeURIComponent(path[1]), 10), parseInt(decodeURIComponent(path[3] || "0"), 10));
     }

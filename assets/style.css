@@ -1061,3 +1061,7 @@ html[data-theme="dark"] .lib-toc-title { color: #edf0f7; }
   .parallel-table th, .parallel-table td { padding: 0.4rem 0.45rem; }
   .parallel-table .parallel-num { width: 2rem; }
 }
+
+/* Isaiah 53 article (v404) */
+.servant-verse { margin: 0.8rem 0; padding-left: 1rem; border-left: 3px solid var(--rose, #d6336c); }
+.servant-quote { margin: 1rem 0; padding: 0.8rem 1rem; background: rgba(27, 42, 78, 0.05); border-left: 3px solid var(--navy, #1B2A4E); font-style: italic; }
