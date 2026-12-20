@@ -20,8 +20,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=405">
+<link rel="stylesheet" href="assets/style.css?v=406">
 <link rel="icon" type="image/png" href="assets/favicon.png?v=76">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1B2A4E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Hope Anchored">
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
 <body>
@@ -71,6 +78,7 @@
   <nav class="footer-nav" id="footerNav" aria-label="Collections"></nav>
   <nav class="footer-legal" aria-label="Legal and help"><a href="#/verification">Source Verification</a><nav class="footer-legal" aria-label="Legal and help"><a href="#/terms">Terms &amp; Conditions</a><a href="#/privacy">Privacy Policy</a><a href="#/store-policies">Store Policies</a><a href="#/faq">FAQ</a></nav>
   <p class="footer-note">Built from Scripture, history, and archaeology &middot; Content edited through the site admin</p>
+  <p><button class="btn" id="installAppBtn" type="button" hidden>Install the Hope Anchored app</button></p>
 </footer>
 
 <div id="audioBar" class="audio-bar" hidden aria-live="polite">
@@ -87,9 +95,34 @@
 
 <noscript><p style="text-align:center;padding:2rem">This site needs JavaScript to browse the collections.</p></noscript>
 <script src="https://js.stripe.com/v3"></script>
-<script src="assets/checkout.js?v=405"></script>
-<script src="assets/mug3d.js?v=405"></script>
-<script src="assets/app.js?v=405"></script>
+<script src="assets/checkout.js?v=406"></script>
+<script src="assets/mug3d.js?v=406"></script>
+<script src="assets/app.js?v=406"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+  var deferredInstall = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredInstall = e;
+    var btn = document.getElementById('installAppBtn');
+    if (btn) btn.hidden = false;
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    var btn = document.getElementById('installAppBtn');
+    if (btn) btn.addEventListener('click', function () {
+      if (!deferredInstall) return;
+      deferredInstall.prompt();
+      deferredInstall.userChoice.then(function () {
+        deferredInstall = null;
+        btn.hidden = true;
+      });
+    });
+  });
+</script>
 <script>
   if (window.netlifyIdentity) {
     window.netlifyIdentity.init({ APIUrl: 'https://hope-anchored-in-christ.netlify.app/.netlify/identity' });
