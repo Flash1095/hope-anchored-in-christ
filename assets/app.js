@@ -154,6 +154,8 @@
       blurb: "Rural, urban, immigrant, military, campus — how a person's community shapes what they can hear." },
     { id: "contextual-personality", label: "Apologetics by Personality", file: "content/contextual-personality.json", primary: "Personality",
       blurb: "Introvert, analytical, creative, stoic, peacemaker — personality shapes how truth is heard, not whether it is true." },
+    { id: "lessons-creation", label: "Lessons from Creation", file: "content/lessons-creation.json", primary: "Subject",
+      blurb: "The ant, the eagle, the mustard seed, the vine — animals, insects, and the created order as God\u2019s picture-book of practical principles worth following." },
     { id: "contextual-stories", label: "Truths Through Stories", file: "content/contextual-stories.json", primary: "Title",
       blurb: "Biblical parables, pictures from Scripture, and the stories Christians tell to make a truth click — each one marked for what it is.",
       filters: [{ label: "Kind", field: "Kind" }, { label: "Source", field: "Source" }], meta: ["Kind", "Source"] },
@@ -309,7 +311,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "420";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "421";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2280,7 +2282,7 @@
     { key: "church-history", title: "Church History & Christian Heritage", desc: "Two thousand years of the church — its people, witness, and song",
       ids: ["heritage", "influence", "testimonies", "symbolism", "hymns"] },
     { key: "christian-living", title: "Christian Living & Spiritual Growth", desc: "Biblical principles applied to life, identity, and contemporary issues",
-      ids: ["identity", "promises", "ethics", "politics", "socialmedia", "contextual-stories"] },
+      ids: ["identity", "promises", "ethics", "politics", "socialmedia", "contextual-stories", "lessons-creation"] },
     { key: "learning-teaching", title: "Learning & Teaching Resources", desc: "Structured learning, study guides, quizzes, and stories that teach",
       ids: ["courses", "studyguides", "parenting", "quizzes"] }
   ];
@@ -7121,7 +7123,7 @@ function genBindInteractive(node) {
       "<h3>Nothing invented, nothing auto-verified</h3>" +
       "<p>No discovery, date, biblical reference, manuscript identification, or citation is invented to fill a gap. Where adequate sources have not been found, the field stays blank and the entry stays Awaiting Review. Content drafted with AI assistance is never automatically marked verified — it earns Verified only after a source check, like any other entry.</p>" +
       "<h3>Coverage today</h3>" +
-      "<p>Of 25,339 database entries, 24 are Verified, 6 are Scholarly Debate, and 25,309 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
+      "<p>Of 25,381 database entries, 24 are Verified, 6 are Scholarly Debate, and 25,351 are Awaiting Review. The Verified entries are the Dead Sea Scrolls manuscripts audited field by field against DJD, Tov, and Ulrich in October 2026. The debated entries are the three manuscripts whose identification, dating, or provenance scholars dispute, and the three archaeological finds classed as Disputed evidence. Review continues entry by entry, and a status changes whenever new evidence or a correction warrants it.</p>" +
       "<p>Browse the lists: <a href='#/manuscripts'>Manuscripts</a> &middot; <a href='#/finds'>Ancient Discoveries</a></p>" +
       "<h3>Corrections</h3>" +
       "<p>Entries can be corrected and updated at any time. Corrections go through the site editor or through the site owner, and a corrected entry keeps its sources and review date visible so readers can see what changed and when it was last checked.</p>" +
@@ -7820,7 +7822,7 @@ function genBindInteractive(node) {
   /* ---------- The Havenbrook Chronicles (app-only fiction, v243) ----------
      Like Storybook: a custom section, NOT a COLLECTIONS entry — the
      fictional roster never enters the Bible reference totals (the
-     verification total stays 25,339) and gets no static pages or sitemap
+     verification total stays 25,381) and gets no static pages or sitemap
      entries. Data lives in content/havenbrook.json: series facts,
      families, teams, and the 88 characters (85 human + 3 animal).
      Connection strings resolve to roster characters by stripping
