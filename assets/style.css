@@ -1068,3 +1068,4 @@ html[data-theme="dark"] .lib-toc-title { color: #edf0f7; }
 
 /* Substituted-word highlight in prophecy passages (v408) */
 .sub-highlight { background: rgba(233, 30, 99, 0.18); color: inherit; padding: 0 0.15em; border-radius: 3px; font-weight: 700; }
+html[data-theme="dark"] .sub-highlight { background: #ff2e7e; color: #ffffff; box-shadow: 0 0 0 1px rgba(255, 46, 126, 0.65); }
