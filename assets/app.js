@@ -291,7 +291,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "407";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "408";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2338,6 +2338,13 @@
   }
 
 
+
+  /* Highlight the substituted identity words (Israel / Jesus) in
+     quoted prophecy passages so the substitution is visible. */
+  function highlightSubstituted(text) {
+    return esc(text).replace(/\b(Israel(?:'s|\u2019s)?|Jesus(?:'|\u2019s)?|Christ(?:'s|\u2019s)?|Messiah)\b/g,
+      "<mark class='sub-highlight'>$1</mark>");
+  }
   /* ---------- Isaiah 53 suffering servant (v404) ----------
      Lorraine's article: Israel or Jesus as the suffering servant,
      content/isaiah53.json blocks. Linked from Biblical Prophecies
@@ -2350,9 +2357,9 @@
       d.blocks.forEach(function (b) {
         if (b.type === "para") html += "<p>" + esc(b.text) + "</p>";
         else if (b.type === "heading") html += "<h3>" + esc(b.text) + "</h3>";
-        else if (b.type === "verse") html += "<p class='servant-verse'><strong>" + esc(b.ref) + "</strong><br>" + esc(b.text) + "</p>";
+        else if (b.type === "verse") html += "<p class='servant-verse'><strong>" + esc(b.ref) + "</strong><br>" + highlightSubstituted(b.text) + "</p>";
         else if (b.type === "quote") html += "<blockquote class='servant-quote'>" +
-          (b.ref ? "<strong>" + esc(b.ref) + "</strong><br>" : "") + esc(b.text) + "</blockquote>";
+          (b.ref ? "<strong>" + esc(b.ref) + "</strong><br>" : "") + highlightSubstituted(b.text) + "</blockquote>";
         else if (b.type === "list") html += "<ul>" + b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>";
         else if (b.type === "table") {
           html += "<div class='parallel-wrap'><table class='parallel-table'><thead><tr>" +
@@ -2396,9 +2403,9 @@
     d.blocks.forEach(function (b) {
       if (b.type === "para") html += "<p>" + esc(b.text) + "</p>";
       else if (b.type === "heading") html += "<h3>" + esc(b.text) + "</h3>";
-      else if (b.type === "verse") html += "<p class='servant-verse'><strong>" + esc(b.ref) + "</strong><br>" + esc(b.text) + "</p>";
+      else if (b.type === "verse") html += "<p class='servant-verse'><strong>" + esc(b.ref) + "</strong><br>" + highlightSubstituted(b.text) + "</p>";
       else if (b.type === "quote") html += "<blockquote class='servant-quote'>" +
-        (b.ref ? "<strong>" + esc(b.ref) + "</strong><br>" : "") + esc(b.text) + "</blockquote>";
+        (b.ref ? "<strong>" + esc(b.ref) + "</strong><br>" : "") + highlightSubstituted(b.text) + "</blockquote>";
       else if (b.type === "list") html += "<ul>" + b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>";
       else if (b.type === "table") {
         html += "<div class='parallel-wrap'><table class='parallel-table'><thead><tr>" +
