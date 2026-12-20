@@ -1045,3 +1045,19 @@ html[data-theme="dark"] .lib-toc-title { color: #edf0f7; }
   .certificate, .certificate * { visibility: visible; }
   .certificate { position: absolute; top: 2rem; left: 5%; right: 5%; }
 }
+
+/* Moses and Jesus parallels tables (v403) */
+.parallel-wrap { overflow-x: auto; margin: 0.5rem 0 1.5rem; }
+.parallel-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.parallel-table th { text-align: left; background: var(--navy, #1B2A4E); color: #fff; padding: 0.5rem 0.6rem; }
+.parallel-table td { padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--border, #e3e0ea); vertical-align: top; }
+.parallel-table tbody tr:nth-child(even) { background: rgba(27, 42, 78, 0.04); }
+.parallel-table .parallel-num { width: 2.6rem; color: var(--muted); font-weight: 600; }
+.parallel-toc { margin: 1rem 0; }
+.parallel-toc summary { cursor: pointer; font-weight: 600; color: var(--navy, #1B2A4E); }
+.parallel-toc ol { margin: 0.5rem 0 0 1.2rem; }
+@media (max-width: 640px) {
+  .parallel-table { font-size: 0.88rem; }
+  .parallel-table th, .parallel-table td { padding: 0.4rem 0.45rem; }
+  .parallel-table .parallel-num { width: 2rem; }
+}

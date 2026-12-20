@@ -291,7 +291,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "402";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "403";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -772,6 +772,7 @@
     var html = "<h2>" + esc(c.label) + "</h2><p class='page-intro'>" + esc(c.blurb) +
       " &middot; " + rows.length + " entries</p>";
     if (id === "manuscripts") html += '<p><a class="btn" href="#/lookup">Find a manuscript by passage</a> Type a passage to see the earliest manuscripts that preserve it.</p>';
+    if (id === "typology") html += '<p><a class="btn" href="#/moses-jesus-parallels">Moses and Jesus Christ: 437 Parallels &rarr;</a> The master list showing Jesus as the Prophet like Moses \u2014 how the Old Testament is fulfilled in the New.</p>';
     if (id === "objections") html += '<p><a class="btn" href="#/objections/examine">Examine the Evidence &rarr;</a> Pick an objection and work through it step by step — the passages, the evidence and context, the competing arguments, and the conclusion.</p>';
     html += '<div class="controls"><input type="search" id="listSearch" placeholder="Search ' +
       esc(c.label.toLowerCase()) + '…" value="' + esc(state.q) + '">';
@@ -2275,6 +2276,66 @@
   function libraryGateway(key) {
     return LIBRARY_GATEWAYS.filter(function (g) { return g.key === key; })[0];
   }
+
+  /* ---------- Moses and Jesus parallels (v403) ----------
+     Lorraine's master list: 437 numbered parallels showing Jesus as
+     the Prophet like Moses (Deuteronomy 18:15-19), in
+     content/moses-jesus-parallels.json. Linked from Foreshadows. */
+  function viewMosesParallels() {
+    app.innerHTML = "<h2>Moses and Jesus Christ</h2><p class='page-intro'>Loading the master list of biblical parallels\u2026</p>";
+    fetch("content/moses-jesus-parallels.json?v=" + ASSET_V).then(function (r) { return r.json(); }).then(function (d) {
+      function table(leftLabel, rightLabel, rows) {
+        var h = "<div class='parallel-wrap'><table class='parallel-table'><thead><tr><th class='parallel-num'>#</th><th>" +
+          esc(leftLabel) + "</th><th>" + esc(rightLabel) + "</th></tr></thead><tbody>";
+        rows.forEach(function (row) {
+          h += "<tr><td class='parallel-num'>" + row[0] + "</td><td>" + esc(row[1]) + "</td><td>" + esc(row[2]) + "</td></tr>";
+        });
+        return h + "</tbody></table></div>";
+      }
+      function pairTable(leftLabel, rightLabel, pairs) {
+        var h = "<div class='parallel-wrap'><table class='parallel-table'><thead><tr><th>" +
+          esc(leftLabel) + "</th><th>" + esc(rightLabel) + "</th></tr></thead><tbody>";
+        pairs.forEach(function (row) {
+          h += "<tr><td>" + esc(row[0]) + "</td><td>" + esc(row[1]) + "</td></tr>";
+        });
+        return h + "</tbody></table></div>";
+      }
+      var html = "<a class='back-link' href='#/typology'>&larr; Foreshadows of Christ</a>" +
+        "<h2>Moses and Jesus Christ: Master List of Biblical Parallels</h2>" +
+        "<p class='page-intro'>Jesus is the Prophet like Moses promised in Deuteronomy 18:15\u201319. " +
+        "These 437 parallels show how the concepts of the Old Testament are fulfilled in the New \u2014 they are not foreign to it.</p>";
+      (d.intro || []).forEach(function (para) { html += "<p>" + esc(para) + "</p>"; });
+      html += "<details class='parallel-toc'><summary>Jump to a section (27 sections)</summary><ol>";
+      d.sections.forEach(function (sec, i) {
+        html += "<li><a href='#/moses-jesus-parallels' data-parallel-jump='" + i + "'>" + esc(sec.title) + "</a></li>";
+      });
+      html += "<li><a href='#/moses-jesus-parallels' data-parallel-jump='doctrines'>The overarching theological parallels</a></li>" +
+        "<li><a href='#/moses-jesus-parallels' data-parallel-jump='exodus'>The entire Exodus as a picture of salvation</a></li>" +
+        "<li><a href='#/moses-jesus-parallels' data-parallel-jump='fulfillment'>What Moses foreshadowed but only Jesus could fulfill</a></li></ol></details>";
+      d.sections.forEach(function (sec, i) {
+        html += "<h3 id='parallel-sec-" + i + "'>" + esc(sec.title) + "</h3>" + table(sec.leftLabel, sec.rightLabel, sec.rows);
+      });
+      html += "<h3 id='parallel-sec-doctrines'>The overarching theological parallels</h3><p>" + esc(d.doctrinesIntro || "") + "</p>" +
+        table("Doctrine", "Exodus foreshadowing", d.doctrines);
+      html += "<h3 id='parallel-sec-exodus'>The entire Exodus as a picture of salvation</h3>" +
+        pairTable("In the Exodus", "Fulfilled in Christ", d.exodusPicture);
+      html += "<h3 id='parallel-sec-fulfillment'>What Moses foreshadowed but only Jesus could fulfill</h3>" +
+        pairTable("Moses \u2014 the type", "Jesus \u2014 the fulfillment", d.typeFulfillment);
+      (d.closing || []).forEach(function (para) { html += "<p>" + esc(para) + "</p>"; });
+      html += "<p><a class='btn' href='#/typology'>More Foreshadows of Christ</a></p>";
+      app.innerHTML = html;
+      app.querySelectorAll("[data-parallel-jump]").forEach(function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          var target = document.getElementById("parallel-sec-" + a.getAttribute("data-parallel-jump"));
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+    }).catch(function () {
+      app.innerHTML = "<h2>Moses and Jesus Christ</h2><p class='empty'>The parallels list could not be loaded. Please try again.</p>";
+    });
+  }
+
   /* ---------- College-level courses (v396 pilot) ----------
      Full lessons for courses that have them (content/course-lessons.json,
      keyed by course slug). Syllabus page, lesson pages, progress in
@@ -8070,6 +8131,7 @@ function genBindInteractive(node) {
       if (path[1] === "webtoons") return path[2] ? viewHavenbrookWebtoon(parseInt(decodeURIComponent(path[2]), 10)) : viewHavenbrookWebtoons(params);
       return viewHavenbrook();
     }
+    if (path[0] === "moses-jesus-parallels") return viewMosesParallels();
     if (path[0] === "courses" && path[1] && path[2] === "lesson") {
       return viewLesson(parseInt(decodeURIComponent(path[1]), 10), parseInt(decodeURIComponent(path[3] || "0"), 10));
     }
