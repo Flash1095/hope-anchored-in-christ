@@ -291,7 +291,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "404";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "405";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -772,7 +772,7 @@
     var html = "<h2>" + esc(c.label) + "</h2><p class='page-intro'>" + esc(c.blurb) +
       " &middot; " + rows.length + " entries</p>";
     if (id === "manuscripts") html += '<p><a class="btn" href="#/lookup">Find a manuscript by passage</a> Type a passage to see the earliest manuscripts that preserve it.</p>';
-    if (id === "prophecies") html += '<p><a class="btn" href="#/isaiah-53-suffering-servant">Isaiah 53: Israel or Jesus? &rarr;</a> The suffering servant examined both ways \u2014 which identity best fits the text?</p>';
+    if (id === "prophecies") html += '<p><a class="btn" href="#/prophecies-examined">Prophecies Examined: Jesus, or Someone Else? &rarr;</a> Isaiah 53, Psalm 22, Daniel 9 and more \u2014 each prophecy tested against the claim it refers to someone else.</p>';
     if (id === "typology") html += '<p><a class="btn" href="#/moses-jesus-parallels">Moses and Jesus Christ: 437 Parallels &rarr;</a> The master list showing Jesus as the Prophet like Moses \u2014 how the Old Testament is fulfilled in the New.</p>';
     if (id === "objections") html += '<p><a class="btn" href="#/objections/examine">Examine the Evidence &rarr;</a> Pick an objection and work through it step by step — the passages, the evidence and context, the competing arguments, and the conclusion.</p>';
     html += '<div class="controls"><input type="search" id="listSearch" placeholder="Search ' +
@@ -2367,6 +2367,80 @@
       app.innerHTML = html;
     }).catch(function () {
       app.innerHTML = "<h2>Isaiah 53</h2><p class='empty'>This article could not be loaded. Please try again.</p>";
+    });
+  }
+
+
+  /* ---------- Prophecies Examined (v405) ----------
+     Lorraine's series: prophecies said to refer to Jesus, examined
+     against the Jewish/nonbeliever reading, Isaiah 53 as template.
+     Articles in content/prophecies-examined/<slug>.json. */
+  var PROPHECIES_EXAMINED = [
+    ["genesis-3-15-seed-of-the-woman", "Genesis 3:15: The Seed of the Woman", "Specifically Jesus"],
+    ["genesis-49-10-shiloh", "Genesis 49:10: Who Is Shiloh?", "Specifically Jesus"],
+    ["numbers-24-17-star", "Numbers 24:17: A Star Out of Jacob", "Two fulfillments: David immediately in part, Jesus ultimately"],
+    ["second-samuel-7-davids-son", "2 Samuel 7: David's Son Who Reigns Forever", "Two fulfillments: Solomon immediately, Jesus ultimately"],
+    ["psalm-16-10-resurrection", "Psalm 16:10: 'Thou Wilt Not Leave My Soul in Hell'", "Specifically Jesus"],
+    ["psalm-22-pierced", "Psalm 22: David's Suffering or the Crucifixion Foretold?", "Two fulfillments: David immediately, Jesus ultimately"],
+    ["psalm-110-my-lord", "Psalm 110:1: David's Son or David's Lord?", "Specifically Jesus"],
+    ["isaiah-7-14-virgin-birth", "Isaiah 7:14: Virgin or Young Woman?", "Two fulfillments: a sign in Ahaz's day, ultimately Jesus"],
+    ["isaiah-9-6-7-child", "Isaiah 9:6–7: The Child Called Mighty God", "Two fulfillments: a royal child in Isaiah's day (often identified as Hezekiah), ultimately Jesus"],
+    ["micah-5-2-bethlehem", "Micah 5:2: Born in Bethlehem?", "Specifically Jesus"],
+    ["hosea-11-1-out-of-egypt", "Hosea 11:1: 'Out of Egypt I Called My Son'", "Two fulfillments: Israel first, Jesus ultimately"],
+    ["daniel-9-seventy-weeks", "Daniel 9: The Seventy Weeks — Jesus or Antiochus?", "Specifically Jesus"],
+    ["zechariah-11-thirty-pieces", "Zechariah 11: Thirty Pieces of Silver", "Specifically Jesus"],
+    ["zechariah-12-10-pierced", "Zechariah 12:10: 'They Shall Look Upon Me Whom They Have Pierced'", "Specifically Jesus"]
+  ];
+  function renderArticleBlocks(d) {
+    var html = "";
+    d.blocks.forEach(function (b) {
+      if (b.type === "para") html += "<p>" + esc(b.text) + "</p>";
+      else if (b.type === "heading") html += "<h3>" + esc(b.text) + "</h3>";
+      else if (b.type === "verse") html += "<p class='servant-verse'><strong>" + esc(b.ref) + "</strong><br>" + esc(b.text) + "</p>";
+      else if (b.type === "quote") html += "<blockquote class='servant-quote'>" +
+        (b.ref ? "<strong>" + esc(b.ref) + "</strong><br>" : "") + esc(b.text) + "</blockquote>";
+      else if (b.type === "list") html += "<ul>" + b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>";
+      else if (b.type === "table") {
+        html += "<div class='parallel-wrap'><table class='parallel-table'><thead><tr>" +
+          b.headers.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+          b.rows.map(function (row) {
+            return "<tr>" + row.map(function (cell) { return "<td>" + esc(cell) + "</td>"; }).join("") + "</tr>";
+          }).join("") + "</tbody></table></div>";
+      }
+    });
+    return html;
+  }
+  function viewPropheciesExamined() {
+    var html = "<a class='back-link' href='#/prophecies'>&larr; Biblical Prophecies</a>" +
+      "<h2>Prophecies Examined: Jesus, or Someone Else?</h2>" +
+      "<p class='page-intro'>Prophecies said to refer to Jesus, examined honestly against the claim that they refer to someone or something else. " +
+      "Some have two fulfillments \u2014 immediate and ultimate, like the Prophet like Moses: Joshua first, Jesus ultimately. " +
+      "Others are specifically Jesus, like the Suffering Servant. Each examination states the other reading fairly, then tests both against the text.</p>" +
+      "<div class='card-grid'>" +
+      "<a class='card' href='#/isaiah-53-suffering-servant'><h3>Isaiah 53: Israel or Jesus as the Suffering Servant?</h3>" +
+      "<p><span class='badge'>Specifically Jesus</span></p><p>The template for this series: both identities substituted into the passage and tested verse by verse.</p></a>" +
+      "<a class='card' href='#/moses-jesus-parallels'><h3>Moses and Jesus Christ: 437 Parallels</h3>" +
+      "<p><span class='badge'>Two fulfillments</span></p><p>Jesus the Prophet like Moses \u2014 Joshua immediately, Jesus ultimately.</p></a>";
+    PROPHECIES_EXAMINED.forEach(function (item) {
+      html += "<a class='card' href='#/prophecies-examined/" + item[0] + "'><h3>" + esc(item[1]) + "</h3>" +
+        "<p><span class='badge'>" + esc(item[2]) + "</span></p></a>";
+    });
+    html += "</div>";
+    app.innerHTML = html;
+  }
+  function viewProphecyExamined(slug) {
+    var known = PROPHECIES_EXAMINED.some(function (i) { return i[0] === slug; });
+    if (!known) return viewPropheciesExamined();
+    app.innerHTML = "<h2>Prophecies Examined</h2><p class='page-intro'>Loading\u2026</p>";
+    fetch("content/prophecies-examined/" + slug + ".json?v=" + ASSET_V).then(function (r) { return r.json(); }).then(function (d) {
+      app.innerHTML = "<a class='back-link' href='#/prophecies-examined'>&larr; Prophecies Examined</a>" +
+        "<h2>" + esc(d.title) + "</h2>" +
+        "<p><span class='badge'>" + esc(d.classification) + "</span></p>" +
+        renderArticleBlocks(d) +
+        "<p><a class='btn' href='#/prophecies-examined'>All Prophecies Examined</a> " +
+        "<a class='btn' href='#/isaiah-53-suffering-servant'>Isaiah 53: The Suffering Servant</a></p>";
+    }).catch(function () {
+      app.innerHTML = "<h2>Prophecies Examined</h2><p class='empty'>This article could not be loaded. Please try again.</p>";
     });
   }
 
@@ -8167,6 +8241,8 @@ function genBindInteractive(node) {
     }
     if (path[0] === "moses-jesus-parallels") return viewMosesParallels();
     if (path[0] === "isaiah-53-suffering-servant") return viewIsaiah53();
+    if (path[0] === "prophecies-examined" && path[1]) return viewProphecyExamined(decodeURIComponent(path[1]));
+    if (path[0] === "prophecies-examined") return viewPropheciesExamined();
     if (path[0] === "courses" && path[1] && path[2] === "lesson") {
       return viewLesson(parseInt(decodeURIComponent(path[1]), 10), parseInt(decodeURIComponent(path[3] || "0"), 10));
     }
