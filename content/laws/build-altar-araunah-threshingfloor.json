@@ -1,6 +1,6 @@
 {
  "Command": "Build an Altar on Araunah's Threshingfloor",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When God stopped the plague at Araunah the Jebusite's threshingfloor, Gad told David to build an altar there. David bought the floor and oxen at full price, offered sacrifice, and the plague was stayed. Solomon later built the temple on that site.",
  "Commandment": "\"And Gad came that day to David, and said unto him, Go up, rear an altar unto the LORD in the threshingfloor of Araunah the Jebusite.\" (2 Samuel 24:18)",
  "Scripture": "2 Samuel 24:18-25; 2 Chronicles 3:1",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "David was to build the altar, offer burnt and peace offerings, and see the plague stayed from Israel.",
  "Fulfillment": "David offered the sacrifices and the plague was stayed. The site became the location of Solomon's temple, as 2 Chronicles 3:1 records, so the altar of repentance became the foundation of Israel's worship.",
- "RevealsAboutGod": "God chooses the place of mercy Himself and stops judgment where sacrifice is offered; He turns a threshingfloor of plague into the site of His house."
+ "RevealsAboutGod": "God chooses the place of mercy Himself and stops judgment where sacrifice is offered; He turns a threshingfloor of plague into the site of His house.",
+ "Subcategory": "End-goal commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

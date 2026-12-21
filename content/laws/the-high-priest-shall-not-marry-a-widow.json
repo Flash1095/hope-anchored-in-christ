@@ -1,6 +1,6 @@
 {
  "Command": "The high priest shall not marry a widow",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: The high priest shall not marry a widow (Leviticus 21:14). A widow was excluded from the high priest's marriage, unlike the ordinary priest's wider permission.",
  "Commandment": "The high priest shall not marry a widow.",
  "Scripture": "Leviticus 21:14",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: for he is holy unto his God (Leviticus 21:7-8).",
  "Function": "A widow was excluded from the high priest's marriage, unlike the ordinary priest's wider permission — a ceremonial law that tightened the rule at the top. Its goal was to keep the high priest's household within the narrowest bounds, so the man who entered the holy of holies once a year lived under the strictest household rule. The evil was the same as the other marriage laws: profaning the seed of the highest priest. It restrained that by closing even this door.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Protective / regulatory; Prophetic / foreshadowing Christ; Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Bind Up the Testimony",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When the nation would not listen, God told Isaiah to seal up the teaching among his disciples and wait.",
  "Commandment": "\"Bind up the testimony, seal the law among my disciples\" (Isaiah 8:16).",
  "Scripture": "Isaiah 8:16-18",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To preserve God's teaching through a time of national unbelief, carried by Isaiah's disciples until it would be heard again.",
  "Fulfillment": "Isaiah waited on the LORD who hid His face from Jacob, and the preserved testimony became the book we still read. What was sealed in a dark hour now speaks to the whole world.",
- "RevealsAboutGod": "God protects His word even when people reject it. A small faithful remnant is enough for Him to carry truth through any darkness."
+ "RevealsAboutGod": "God protects His word even when people reject it. A small faithful remnant is enough for Him to carry truth through any darkness.",
+ "Subcategory": "Faith-testing commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

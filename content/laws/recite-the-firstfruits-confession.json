@@ -1,6 +1,6 @@
 {
  "Command": "Recite the firstfruits confession",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Recite the firstfruits confession (Deuteronomy 26:5). Bringing the basket of firstfruits, Israel confessed: a Syrian ready to perish was my father, and the LORD brought us out of Egypt into this land.",
  "Commandment": "Recite the firstfruits confession, as prescribed in Deuteronomy 26:5.",
  "Scripture": "Deuteronomy 26:5",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the confession itself gives the reason — 'a Syrian ready to perish was my father,' and God brought Israel out of Egypt and gave them this land (Deuteronomy 26:5-10).",
  "Function": "Bringing the basket of firstfruits, Israel confessed: a Syrian ready to perish was my father, and the LORD brought us out of Egypt into this land — a ceremonial law of spoken memory. Its goal was to make the giver say the story aloud, so the offering came with the history that explained it. No particular evil is in view here; its work was remembrance, not restraint. The confession kept the gift from becoming a mere tax: every basket carried the Exodus with it, told in the giver's own voice.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Tabernacle and temple",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

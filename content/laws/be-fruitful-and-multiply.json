@@ -1,6 +1,6 @@
 {
  "Command": "Be Fruitful and Multiply",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At creation God blessed Adam and Eve and told them to fill the earth and subdue it; He renewed the same words to Noah and his sons after the flood.",
  "Commandment": "\"Be fruitful, and multiply, and replenish the earth, and subdue it\" (Genesis 1:28); renewed: \"Be fruitful, and multiply, and replenish the earth\" (Genesis 9:1).",
  "Scripture": "Genesis 1:26-28; Genesis 9:1-7",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To fill the earth with image-bearers and establish mankind's calling to rule creation under God.",
  "Fulfillment": "Mankind multiplied and spread across the earth, and after the flood Noah's sons became the fathers of the nations. The blessing was spoken at those moments, though its fruit continues in every generation.",
- "RevealsAboutGod": "God is a God of blessing and purpose. He makes room for life, entrusts real responsibility to people, and renews His purpose even after judgment."
+ "RevealsAboutGod": "God is a God of blessing and purpose. He makes room for life, entrusts real responsibility to people, and renews His purpose even after judgment.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

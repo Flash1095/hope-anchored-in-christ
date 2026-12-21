@@ -1,6 +1,6 @@
 {
  "Command": "A woman shall not wear a man's garment",
- "Category": "Moral Law (for all time)",
+ "Category": "Moral Laws",
  "Summary": "One half of the Deuteronomy 22:5 distinction: a woman shall not wear a man's garment.",
  "Commandment": "A woman shall not wear a man's garment",
  "Scripture": "Deuteronomy 22:5",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated ground: for all that do so are abomination unto the LORD thy God (Deuteronomy 22:5).",
  "Function": "One half of the Deuteronomy 22:5 distinction: a woman shall not wear a man's garment. Here the Law addresses conduct and conscience, in the form Israel was given. Scripture gives the ground: for all that do so are abomination unto the LORD thy God. No particular evil is named here; its work was keeping kinds distinct and marking God's people apart, not restraint.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Everyone",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": ""
 }

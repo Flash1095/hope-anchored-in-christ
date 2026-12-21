@@ -1,6 +1,6 @@
 {
  "Command": "Give the foreleg, cheeks, and maw to the priest",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Give the foreleg, cheeks, and maw to the priest (Deuteronomy 18:3). From every animal slaughtered for food, the shoulder, the two cheeks, and the maw belonged to the priest.",
  "Commandment": "Give the foreleg, cheeks, and maw to the priest, as prescribed in Deuteronomy 18:3.",
  "Scripture": "Deuteronomy 18:3",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated ground: these were the priest's due from the people who offered sacrifice (Deuteronomy 18:3).",
  "Function": "From every animal slaughtered for food, the shoulder, the two cheeks, and the maw belonged to the priest — a ceremonial law of the priest's due. Its goal was to feed the priesthood from ordinary slaughter, not only from sacrifices, so the men who served God ate from the people's tables too. It did not address a particular evil; its work was provision, not restraint. The foreleg and the cheeks were the priest's share of every meal, and the people who ate remembered who served God for them.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

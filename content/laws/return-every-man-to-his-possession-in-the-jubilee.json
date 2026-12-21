@@ -1,6 +1,6 @@
 {
  "Command": "Return every man to his possession in the Jubilee",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "In the Jubilee, every man returns to his possession: land sold under pressure reverts to its family, and the family's footing in the land is restored.",
  "Commandment": "Return every man to his possession in the Jubilee.",
  "Scripture": "Leviticus 25:13",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). In the Jubilee, that purpose takes the form of every man returning to his possession.",
  "Function": "In the Jubilee, every man returns to his possession. Put this with the civil laws: how people treat each other under one government. It set out to prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). The evil it addressed was land lost for good — a family cut off from its inheritance. It restrained that evil by making every loss temporary: no family's loss was final.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Restitution and compensation",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Set a Watchman",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "In a vision of Babylon's fall, God told Isaiah to post a watchman who would report what he saw.",
  "Commandment": "\"Go, set a watchman, let him declare what he seeth\" (Isaiah 21:6).",
  "Scripture": "Isaiah 21:6-10",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To announce Babylon's fall in advance and comfort God's threshed people that their oppressor's end was already written.",
  "Fulfillment": "Babylon fell to Cyrus in a single night, as Daniel records, and the watchman's cry proved exact. God's people were released to go home.",
- "RevealsAboutGod": "God is never surprised by the rise or fall of nations. He posts His watchmen and keeps His timetable."
+ "RevealsAboutGod": "God is never surprised by the rise or fall of nations. He posts His watchmen and keeps His timetable.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

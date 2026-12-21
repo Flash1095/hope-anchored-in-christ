@@ -1,6 +1,6 @@
 {
  "Command": "Do not fear the enemy in battle",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Deuteronomy 20:3 addresses Israel's army before battle: 'Let not your hearts faint, fear not, and do not tremble, neither be ye terrified because of them.' The priest's charge grounds courage in God's presence with the army.",
  "Commandment": "Do not fear the enemy in battle; the LORD your God goes with you.",
  "Scripture": "Deuteronomy 20:3",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To restrain war even in conquest: offer peace, exempt the newly married and fearful, spare fruit trees (Deuteronomy 20). These laws bounded Israel's wars and do not govern any modern army as Mosaic law.",
  "Function": "Plain civil law: the Law laying down how a community handles this case. Deuteronomy 20:3 addresses Israel's army before battle. The aim was to restrain war even in conquest: offer peace, exempt the newly married and fearful, spare fruit trees (Deuteronomy 20). The Law met the wrong directly. The battle setting belonged to ancient Israel's wars, which these laws bounded but do not govern today.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Military and warfare",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

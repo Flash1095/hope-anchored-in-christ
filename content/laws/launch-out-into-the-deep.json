@@ -1,6 +1,6 @@
 {
  "Command": "Launch Out Into the Deep",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After a fruitless night, Jesus told Peter to launch into deep water and let down the nets; the catch nearly sank two boats.",
  "Commandment": "\"Launch out into the deep, and let down your nets for a draught\" (Luke 5:4).",
  "Scripture": "Luke 5:1-11",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To convict and call Peter through a miraculous catch.",
  "Fulfillment": "The nets filled, Peter confessed, and the fishermen forsook all and followed Him.",
- "RevealsAboutGod": "God commands against our calculations and rewards the 'nevertheless' of faith."
+ "RevealsAboutGod": "God commands against our calculations and rewards the 'nevertheless' of faith.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

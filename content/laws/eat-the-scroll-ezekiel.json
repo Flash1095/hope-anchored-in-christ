@@ -1,6 +1,6 @@
 {
  "Command": "Eat the Scroll",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Ezekiel: eat the roll he is given, and go speak to the house of Israel.",
  "Commandment": "Son of man, eat that thou findest; eat this roll, and go speak unto the house of Israel.",
  "Scripture": "Ezekiel 3:1-3",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was putting His word inside Ezekiel before Ezekiel spoke it to a rebellious house. The prophet had to take the message in — sweet as honey, though its contents were lamentation — so he spoke from God, not from himself.",
  "Fulfillment": "Ezekiel ate the scroll, was filled, and was sent to Israel whether they would hear or forbear (Ezekiel 2-3). He became a watchman whose faithfulness, not his results, was the measure. John was given the same command with the little book in Revelation 10 — sweet in the mouth, bitter in the belly.",
- "RevealsAboutGod": "God's word must be received before it is delivered. He prepares His messengers inwardly and holds them responsible for speaking, not for how people respond."
+ "RevealsAboutGod": "God's word must be received before it is delivered. He prepares His messengers inwardly and holds them responsible for speaking, not for how people respond.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

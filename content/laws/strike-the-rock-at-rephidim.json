@@ -1,6 +1,6 @@
 {
  "Command": "Strike the Rock at Rephidim",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command at Rephidim: smite the rock in Horeb, and water will come out for the people.",
  "Commandment": "Thou shalt smite the rock, and there shall come water out of it, that the people may drink.",
  "Scripture": "Exodus 17:6",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was giving water to a thirsting, murmuring people and proving His presence among them at the very place they asked, Is the LORD among us, or not?",
  "Fulfillment": "Moses smote the rock and water came out for the people to drink (Exodus 17:6). Paul reads it forward: they drank of that spiritual Rock that followed them, and that Rock was Christ (1 Corinthians 10:4).",
- "RevealsAboutGod": "God answers complaint with provision and stands on the rock Himself before Moses strikes it. He gives life to people who are doubting Him in the act of receiving it."
+ "RevealsAboutGod": "God answers complaint with provision and stands on the rock Himself before Moses strikes it. He gives life to people who are doubting Him in the act of receiving it.",
+ "Subcategory": "Commands of judgment",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Put Blood on the Doorposts",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "On the night of the last plague, every Israelite household was told to mark its doorposts and lintel with the blood of a lamb.",
  "Commandment": "\"They shall take of the blood, and strike it on the two side posts and on the upper door post of the houses\" (Exodus 12:7).",
  "Scripture": "Exodus 12:1-13, 21-23",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To spare Israel's firstborn that night and to teach the nation, in one unforgettable act, that salvation comes through the blood of a lamb.",
  "Fulfillment": "Israel obeyed, the destroyer passed over the marked houses, and the nation walked out of Egypt free. The command itself was completed that night, but it prefigures Christ, the Lamb of God whose blood marks all who trust in Him.",
- "RevealsAboutGod": "God is both Judge and Saviour. He does not overlook sin, yet He Himself provides the way to be spared from judgment."
+ "RevealsAboutGod": "God is both Judge and Saviour. He does not overlook sin, yet He Himself provides the way to be spared from judgment.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

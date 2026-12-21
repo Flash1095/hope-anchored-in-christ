@@ -1,6 +1,6 @@
 {
  "Command": "Obey the ruling of the high court",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "When a matter is too hard for the local court, it goes up to the central court at the place God chooses, and its ruling is obeyed.",
  "Commandment": "Obey the ruling of the high court.",
  "Scripture": "Deuteronomy 17:10",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: hard cases need a final, lawful resolution, so the central court's ruling binds — lest every dispute end in feud or private force.",
  "Function": "When a matter is too hard for the local court. Civil through and through: the Law here is governing a community, not conducting worship. TRADITIONAL reading: hard cases need a final, lawful resolution, so the central court's ruling binds — lest every dispute end in feud or private force. It set the duty where it could be kept. The central court belonged to Israel's polity; the enduring wisdom is that hard cases need a settled.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Judicial procedures and evidence",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

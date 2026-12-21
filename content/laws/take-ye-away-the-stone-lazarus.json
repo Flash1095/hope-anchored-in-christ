@@ -1,6 +1,6 @@
 {
  "Command": "Take Ye Away the Stone — Lazarus",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At the tomb of Lazarus, four days dead, Jesus commanded the stone be removed despite Martha's protest about the smell.",
  "Commandment": "\"Take ye away the stone\" (John 11:39).",
  "Scripture": "John 11:38-44",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To prepare for the raising and reveal God's glory.",
  "Fulfillment": "The stone was taken away, Jesus prayed aloud for the bystanders' sake, and Lazarus came out.",
- "RevealsAboutGod": "God's glory is seen where faith obeys past the point of decay."
+ "RevealsAboutGod": "God's glory is seen where faith obeys past the point of decay.",
+ "Subcategory": "Faith-testing commands",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

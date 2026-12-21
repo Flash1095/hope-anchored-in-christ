@@ -1,6 +1,6 @@
 {
  "Command": "Shake Off the Dust",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Jesus told the twelve, on their first preaching mission, to shake the dust from their feet when a house or town would not receive them or hear their words.",
  "Commandment": "\"Whosoever shall not receive you, nor hear your words, when ye depart out of that house or city, shake off the dust of your feet\" (Matthew 10:14).",
  "Scripture": "Matthew 10:5-15",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "That the twelve would testify faithfully, leave refused towns to God's judgment, and keep moving with the message.",
  "Fulfillment": "The twelve went out preaching repentance and healing, and the pattern appears again when Paul and Barnabas shook the dust from their feet at Pisidian Antioch (Mark 6:12-13; Acts 13:51).",
- "RevealsAboutGod": "God holds people accountable for light refused, and He does not ask His messengers to carry guilt for another's rejection."
+ "RevealsAboutGod": "God holds people accountable for light refused, and He does not ask His messengers to carry guilt for another's rejection.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Choose Seven Men of Honest Report",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When Greek-speaking widows were neglected in the daily serving, the apostles told the church to choose seven men of honest report, full of the Holy Spirit and wisdom.",
  "Commandment": "\"Wherefore, brethren, look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business\" (Acts 6:3).",
  "Scripture": "Acts 6:1-6",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To see the widows cared for fairly and free the apostles for prayer and the ministry of the word.",
  "Fulfillment": "The saying pleased the multitude; they chose Stephen, Philip, and five others, the apostles prayed and laid hands on them, and the word of God increased.",
- "RevealsAboutGod": "God cares about widows' daily bread as much as about sermons. He builds His church through character, not just gifting."
+ "RevealsAboutGod": "God cares about widows' daily bread as much as about sermons. He builds His church through character, not just gifting.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory; Role-specific"
 }

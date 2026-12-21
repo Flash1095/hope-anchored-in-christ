@@ -1,6 +1,6 @@
 {
  "Command": "Do not touch the holy vessels",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Do not touch the holy vessels (Numbers 4:15). The Kohathites carried the holy vessels only after Aaron and his sons had covered them; touching them meant death.",
  "Commandment": "Do not touch the holy vessels.",
  "Scripture": "Numbers 4:15",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: touching the holy things meant death (Numbers 4:15).",
  "Function": "The Kohathites carried the holy vessels only after Aaron and his sons had covered them; touching them meant death — a ceremonial law of deadly holiness. Its goal was to keep the holiest objects untouched by unauthorised hands, the covering itself standing between the carriers and the vessels. The evil was presumptuous handling of holy things, reaching for what God had fenced off. It restrained that with the plainest warning in the law: touch and die.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

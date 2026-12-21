@@ -1,6 +1,6 @@
 {
  "Command": "Offer the Passover lamb",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "On the fourteenth day of the first month, at evening, Israel offers the Passover lamb as the LORD commanded.",
  "Commandment": "On the fourteenth day of the first month at even, offer the Passover lamb to the LORD.",
  "Scripture": "Exodus 12:6",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the meal is eaten in haste on the night of deliverance from Egypt, ready to depart (Exodus 12:11).",
  "Function": "The lamb stands at the centre of the Passover meal, and that is what makes this a ceremonial law: a rite that rehearses deliverance. Its goal was remembrance — every year Israel ate the lamb that marked the night God passed over their houses in Egypt. I believe its work was memory, not restraint. No particular evil is in view here; the lamb taught the next generation what God had done, and the meal kept that night alive.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

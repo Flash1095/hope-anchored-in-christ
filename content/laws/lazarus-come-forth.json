@@ -1,6 +1,6 @@
 {
  "Command": "Lazarus, Come Forth",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At the tomb in Bethany, Jesus called His dead friend Lazarus out by name, and the man who had been buried four days came out alive.",
  "Commandment": "\"Lazarus, come forth\" (John 11:43).",
  "Scripture": "John 11:38-44",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To call Lazarus back to life and to prove, before witnesses, that Jesus is the resurrection and the life.",
  "Fulfillment": "Lazarus came out bound hand and foot, Jesus told them to loose him, and many who saw it believed. The echo is greater than the sign itself: Lazarus died again, but Christ rose never to die, and He promises the same life to all who trust Him.",
- "RevealsAboutGod": "God is not distant from our grief. Jesus wept at that tomb, and then He emptied it; He has both the heart and the power."
+ "RevealsAboutGod": "God is not distant from our grief. Jesus wept at that tomb, and then He emptied it; He has both the heart and the power.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

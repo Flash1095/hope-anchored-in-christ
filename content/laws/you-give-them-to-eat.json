@@ -1,6 +1,6 @@
 {
  "Command": "You Give Them to Eat",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When the disciples wanted to send the hungry crowd away, Jesus put the responsibility back on them: you give them something to eat.",
  "Commandment": "\"They need not depart; give ye them to eat\" (Matthew 14:16).",
  "Scripture": "Matthew 14:13-21",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To feed the crowd through the disciples' hands and to teach them that Christ's supply is not limited by their resources.",
  "Fulfillment": "The disciples brought the loaves and fish, Jesus blessed and broke them, and everyone ate and was filled, with twelve baskets left over. The pattern echoes through the early church, where believers shared what they had so that no one among them lacked.",
- "RevealsAboutGod": "God is compassionate and He is not short of supply. He chooses to work through His people's hands rather than around them."
+ "RevealsAboutGod": "God is compassionate and He is not short of supply. He chooses to work through His people's hands rather than around them.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

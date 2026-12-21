@@ -1,6 +1,6 @@
 {
  "Command": "A newly married man shall not go out to war for a year",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Deuteronomy 24:5 exempts a newly married man from war for a year: 'When a man hath taken a new wife, he shall not go out to war.' The army's claim waits on the household's beginning.",
  "Commandment": "A newly married man shall not go out to war for one year.",
  "Scripture": "Deuteronomy 24:5",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To protect the weaker party at each family step (Deuteronomy 21-25). Debated: the divorce certificate is read by Jesus as concession to hardness of heart, not God's design (Matthew 19:8), and levirate marriage ended, while creation marriage itself is reaffirmed. The site does not settle a single duration for this cluster because its parts do not share one fate.",
  "Function": "Deuteronomy 24:5 exempts a newly married man from war for a year. Plain civil law: the Law laying down how a community handles this case. What it wanted was to protect the weaker party at each family step (Deuteronomy 21-25). And the line held in practice. The exemption's point — the new household protected from the state's heaviest claim — is plain.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Property and inheritance",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Role-specific"
 }

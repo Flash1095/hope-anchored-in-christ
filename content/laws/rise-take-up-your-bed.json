@@ -1,6 +1,6 @@
 {
  "Command": "Rise, Take Up Your Bed",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At the pool of Bethesda, Jesus told a man who had been infirm for thirty-eight years to rise, take up his bed, and walk.",
  "Commandment": "\"Rise, take up thy bed, and walk\" (John 5:8).",
  "Scripture": "John 5:1-9",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "That the man would walk in restored strength and that Jesus' authority over the Sabbath would be made plain.",
  "Fulfillment": "Immediately the man was made whole, took up his bed, and walked, and the dispute that followed drew out Jesus' teaching in John 5:17-47.",
- "RevealsAboutGod": "God sees the one person everyone else has stepped past for years. His compassion is not stopped by man-made rules laid over His law."
+ "RevealsAboutGod": "God sees the one person everyone else has stepped past for years. His compassion is not stopped by man-made rules laid over His law.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

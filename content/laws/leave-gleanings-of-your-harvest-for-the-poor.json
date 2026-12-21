@@ -1,6 +1,6 @@
 {
  "Command": "Leave gleanings of your harvest for the poor",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "The gleanings of the harvest are left for the poor, who may gather them from the field.",
  "Commandment": "Leave gleanings of your harvest for the poor.",
  "Scripture": "Leviticus 19:9",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "God's stated care for those without a defender — widow, orphan, stranger — carried by James into the church as pure religion (James 1:27). In the harvest, that care takes the form of leaving the gleanings for the poor.",
  "Function": "On the civil side: a rule for courts and neighbours, not for the altar. The gleanings of the harvest are left for the poor, who may gather them from the field. God's stated care for the defenceless — widow, orphan, stranger — James carried into the church as pure religion. The evil it addressed was a harvest kept entirely for its owner while the poor went hungry. It restrained that evil by making what falls in the reaping belong to the poor by law: the gleanings are provision, not waste.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Property and inheritance",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

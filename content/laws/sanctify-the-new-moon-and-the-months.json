@@ -1,6 +1,6 @@
 {
  "Command": "Sanctify the new moon and the months",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The month of the Exodus is made the first month of Israel's year, so the sacred calendar counts from deliverance.",
  "Commandment": "Sanctify the new moon: let the month of the Exodus be the first month of the year to you.",
  "Scripture": "Exodus 12:2",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the month of the Exodus becomes the beginning of months for Israel (Exodus 12:2).",
  "Function": "The month of the Exodus was made the first month of Israel's year, so the sacred calendar counted from deliverance — a ceremonial law that reset time itself. Its goal was to make redemption the beginning of Israel's year, the calendar starting where God brought them out of Egypt. It addressed no particular evil — its work was remembrance, not restraint. The months were numbered from the Exodus, and every year began by remembering the night God delivered them.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

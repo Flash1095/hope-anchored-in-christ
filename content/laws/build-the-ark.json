@@ -1,6 +1,6 @@
 {
  "Command": "Build the Ark",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Noah: make an ark of gopher wood, with rooms, pitched within and without, to the dimensions and pattern given.",
  "Commandment": "Make thee an ark of gopher wood, with rooms, pitched within and without with pitch.",
  "Scripture": "Genesis 6:14-16",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was preserving a remnant through judgment. The ark was His chosen means of carrying Noah, his family, and the creatures alive through the flood He had announced.",
  "Fulfillment": "Noah built it exactly as commanded, and the vessel did its work: eight souls were saved through water (1 Peter 3:20). Peter himself reaches back to it as a picture of baptism — salvation through judgment by God's provided way, not man's. The command was never given again because its moment never came again.",
- "RevealsAboutGod": "God judges sin, but He provides the way of escape before the judgment falls. He is a God who saves by a means He Himself specifies, and asks for trust in it before there is any rain to see."
+ "RevealsAboutGod": "God judges sin, but He provides the way of escape before the judgment falls. He is a God who saves by a means He Himself specifies, and asks for trust in it before there is any rain to see.",
+ "Subcategory": "End-goal commands",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

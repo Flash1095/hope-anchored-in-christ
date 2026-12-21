@@ -1,6 +1,6 @@
 {
  "Command": "Pray Not for This People",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Three times God forbade Jeremiah to intercede for Judah, because judgment was settled.",
  "Commandment": "\"Therefore pray not thou for this people, neither lift up cry nor prayer for them\" (Jeremiah 7:16).",
  "Scripture": "Jeremiah 7:16; 11:14; 14:11",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To declare that Judah's judgment could no longer be prayed away, and to spare Jeremiah false hope.",
  "Fulfillment": "Jerusalem fell to Babylon as announced. Jeremiah survived, was protected, and his words of future restoration were preserved for the exiles.",
- "RevealsAboutGod": "God is merciful beyond measure, but He is not mocked. Persistent rebellion eventually meets a settled answer."
+ "RevealsAboutGod": "God is merciful beyond measure, but He is not mocked. Persistent rebellion eventually meets a settled answer.",
+ "Subcategory": "Commands of judgment",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

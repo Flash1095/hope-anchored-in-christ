@@ -1,6 +1,6 @@
 {
  "Command": "Fear Not to Take Mary",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Joseph, finding Mary with child, planned to put her away privately until an angel told him the child was of the Holy Ghost.",
  "Commandment": "\"Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost\" (Matthew 1:20).",
  "Scripture": "Matthew 1:18-25",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To keep the holy family together and give Jesus a Davidic father by law.",
  "Fulfillment": "Joseph took Mary as his wife, named the child Jesus, and guarded Him through flight and return.",
- "RevealsAboutGod": "God sees the righteous man's dilemma and answers it; He honours quiet, costly obedience."
+ "RevealsAboutGod": "God sees the righteous man's dilemma and answers it; He honours quiet, costly obedience.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

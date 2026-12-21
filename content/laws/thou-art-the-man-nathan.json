@@ -1,6 +1,6 @@
 {
  "Command": "Thou Art the Man",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After David took Bathsheba and arranged Uriah's death, God sent Nathan with a parable of a rich man who stole a poor man's lamb. When David condemned the man, Nathan said, 'Thou art the man,' and David confessed his sin.",
  "Commandment": "\"And Nathan said to David, Thou art the man. Thus saith the LORD God of Israel, I anointed thee king over Israel, and I delivered thee out of the hand of Saul... Wherefore hast thou despised the commandment of the LORD, to do evil in his sight?\" (2 Samuel 12:7, 9)",
  "Scripture": "2 Samuel 12:1-13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "David was to see his own sin clearly, confess it without excuse, and receive God's verdict from Nathan's mouth.",
  "Fulfillment": "David confessed, Nathan declared that God had put away his sin and he would not die, but the child born to Bathsheba died and lasting trouble entered David's house. The parable's judgment echoed through the rebellions of Amnon and Absalom that followed.",
- "RevealsAboutGod": "God sees hidden sin even in a king, confronts it through His word, and forgives the one who confesses without excuse."
+ "RevealsAboutGod": "God sees hidden sin even in a king, confronts it through His word, and forgives the one who confesses without excuse.",
+ "Subcategory": "General",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

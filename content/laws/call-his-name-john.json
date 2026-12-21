@@ -1,6 +1,6 @@
 {
  "Command": "Call His Name John",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "The angel Gabriel told Zacharias that his aged wife Elisabeth would bear a son, and named the child before he was conceived.",
  "Commandment": "\"Thy wife Elisabeth shall bear thee a son, and thou shalt call his name John\" (Luke 1:13).",
  "Scripture": "Luke 1:11-17, 57-64",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To raise up the forerunner who would prepare Israel for her Messiah.",
  "Fulfillment": "Elisabeth bore the son, Zacharias wrote 'His name is John,' and his mouth was opened in praise. John grew, preached repentance, and baptized Jesus.",
- "RevealsAboutGod": "God keeps promises across generations and speaks first; He is not waiting on human possibility."
+ "RevealsAboutGod": "God keeps promises across generations and speaks first; He is not waiting on human possibility.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

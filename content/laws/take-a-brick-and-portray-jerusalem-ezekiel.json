@@ -1,6 +1,6 @@
 {
  "Command": "Take a Brick and Portray Jerusalem",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Ezekiel to draw Jerusalem on a clay brick and build siege works against it, then lie facing it.",
  "Commandment": "\"Take thee a tile, and lay it before thee, and pourtray upon it the city, even Jerusalem\" (Ezekiel 4:1).",
  "Scripture": "Ezekiel 4:1-8",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To announce the siege as God's own act and fix its certainty before the exiles.",
  "Fulfillment": "Nebuchadnezzar besieged Jerusalem and took it, while Ezekiel's sign ran its course in Babylon. The model and the reality matched.",
- "RevealsAboutGod": "God is sovereign even over the sieges of His own city. Judgment begins at His house, by His hand."
+ "RevealsAboutGod": "God is sovereign even over the sieges of His own city. Judgment begins at His house, by His hand.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

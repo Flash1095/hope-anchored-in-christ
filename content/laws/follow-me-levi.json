@@ -1,6 +1,6 @@
 {
  "Command": "Follow Me — Levi",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Jesus saw Levi the tax collector at his booth and called him; Levi left all, rose, and followed, then made Him a feast.",
  "Commandment": "\"Follow me. And he left all, rose up, and followed him\" (Luke 5:27-28).",
  "Scripture": "Luke 5:27-32; Matthew 9:9-13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To call a sinner into apostleship and display grace to the outcast.",
  "Fulfillment": "Levi left all and followed; his Gospel still calls sinners to the King.",
- "RevealsAboutGod": "God's grace reaches the despised and remakes them completely."
+ "RevealsAboutGod": "God's grace reaches the despised and remakes them completely.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

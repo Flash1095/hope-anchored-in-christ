@@ -1,6 +1,6 @@
 {
  "Command": "Do not leave sacrifices past the time allowed for eating them",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Do not leave sacrifices past the time allowed for eating them (Leviticus 22:30). Each offering had its appointed eating time; what remained beyond it was not to be eaten.",
  "Commandment": "Do not leave sacrifices past the time allowed for eating them.",
  "Scripture": "Leviticus 22:30",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated ground: an offering eaten beyond its appointed day was not accepted (Leviticus 22:30; Leviticus 19:7-8).",
  "Function": "Each offering had its appointed eating time; what remained beyond it was not to be eaten — a ceremonial law of the deadline. Its goal was to keep the offering inside its day: an offering eaten beyond its appointed day was not accepted. The evil was the late meal, holy food stretched past its time as if the appointment did not matter. It restrained that by the refusal: past the time, the sacrifice was not eaten, and the boundary of the day held.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

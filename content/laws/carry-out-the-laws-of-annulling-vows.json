@@ -1,6 +1,6 @@
 {
  "Command": "Carry out the laws of annulling vows",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "The laws of annulling vows are carried out as the Law sets them: a father may annul his young daughter's vow on the day he hears it, and a husband his wife's, with the stated consequences.",
  "Commandment": "Carry out the laws of annulling vows.",
  "Scripture": "Numbers 30:3",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: vows bind, so release from a vow must itself follow a fixed procedure — the father's or husband's same-day annulment — rather than private disregard.",
  "Function": "The laws of annulling vows are carried out as the Law sets them. Here the Law works as Israel's civil code, ordering community life rather than temple worship. TRADITIONAL reading: vows bind, so release from a vow must itself follow a fixed procedure — the father's or husband's same-day annulment — rather than private disregard. It did not address a particular evil the way a civil law does; its work was fair process, not restraint.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Marriage and divorce regulations",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Role-specific"
 }

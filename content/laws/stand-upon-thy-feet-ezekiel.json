@@ -1,6 +1,6 @@
 {
  "Command": "Stand Upon Thy Feet",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Ezekiel's call, God commanded the fallen prophet to stand and hear, and the Spirit set him on his feet.",
  "Commandment": "\"Son of man, stand upon thy feet, and I will speak unto thee\" (Ezekiel 2:1).",
  "Scripture": "Ezekiel 1:28-2:7",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To commission Ezekiel and strengthen him for a ministry to people who would largely refuse to listen.",
  "Fulfillment": "Ezekiel stood, spoke, and bore the sign acts for over twenty years. The exiles knew a prophet had been among them, exactly as God defined it.",
- "RevealsAboutGod": "God raises His servants and supplies the strength for the assignment He gives. He does not send us out empty."
+ "RevealsAboutGod": "God raises His servants and supplies the strength for the assignment He gives. He does not send us out empty.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

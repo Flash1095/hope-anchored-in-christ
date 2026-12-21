@@ -1,6 +1,6 @@
 {
  "Command": "Set Wine Before the Rechabites",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Jeremiah to bring the Rechabite clan into the temple and offer them wine, which their father's command forbade.",
  "Commandment": "\"Go unto the house of the Rechabites... and give them wine to drink\" (Jeremiah 35:2).",
  "Scripture": "Jeremiah 35:1-19",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To shame Judah by contrast and honour the Rechabites' steadfast obedience.",
  "Fulfillment": "The Rechabites refused the wine, God pronounced blessing on their house, and Judah — which refused God — went into exile. The contrast stood exactly as staged.",
- "RevealsAboutGod": "God notices quiet, generational faithfulness and rewards it. He also lets it expose those who will not obey Him."
+ "RevealsAboutGod": "God notices quiet, generational faithfulness and rewards it. He also lets it expose those who will not obey Him.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

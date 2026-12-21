@@ -1,6 +1,6 @@
 {
  "Command": "Seal the Book",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Daniel at the end of his visions: shut up the words and seal the book to the time of the end.",
  "Commandment": "Shut up the words, and seal the book, even to the time of the end.",
  "Scripture": "Daniel 12:4",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was preserving Daniel's prophecy for a distant future. The visions were true but not for Daniel's day; sealing them protected them until the time of the end, when knowledge would increase.",
  "Fulfillment": "Daniel sealed the book, rested, and was promised he would stand in his lot at the end of the days (Daniel 12). The prophecies were preserved intact through the centuries, and their fulfillments — empires rising and falling as foretold — stand as evidence God wrote history beforehand. In Revelation the command reverses: seal not the sayings, for the time is at hand (Revelation 22:10).",
- "RevealsAboutGod": "God works on a timetable far longer than one lifetime, and He preserves His word across the centuries. What He seals, He also keeps."
+ "RevealsAboutGod": "God works on a timetable far longer than one lifetime, and He preserves His word across the centuries. What He seals, He also keeps.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

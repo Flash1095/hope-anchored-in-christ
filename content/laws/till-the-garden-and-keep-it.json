@@ -1,6 +1,6 @@
 {
  "Command": "Till the Garden and Keep It",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God placed Adam in the garden of Eden to work it and to guard and care for it.",
  "Commandment": "\"The LORD God took the man, and put him into the garden of Eden to dress it and to keep it\" (Genesis 2:15).",
  "Scripture": "Genesis 2:8-15",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To entrust Adam with caring for and guarding the garden God had planted for him.",
  "Fulfillment": "Adam tended Eden until the Fall, after which he was sent out to till the ground from which he was taken, now under the curse.",
- "RevealsAboutGod": "God is a generous Creator who shares His work with His creatures. He trusts people with real responsibility and calls care for creation good."
+ "RevealsAboutGod": "God is a generous Creator who shares His work with His creatures. He trusts people with real responsibility and calls care for creation good.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

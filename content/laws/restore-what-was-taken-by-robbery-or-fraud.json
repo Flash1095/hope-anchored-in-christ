@@ -1,6 +1,6 @@
 {
  "Command": "Restore what was taken by robbery or fraud",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "One who has taken by robbery, or defrauded, or kept a deposit, or found a lost thing and denied it, must restore the principal in full and add a fifth part, and bring his trespass offering.",
  "Commandment": "Restore what was taken by robbery or fraud.",
  "Scripture": "Leviticus 6:4",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To make wrongs right: what was taken by robbery or fraud is restored in full, with a fifth added, because justice restores and does not merely punish.",
  "Function": "Plain civil law: the Law laying down how a community handles this case. One who has taken by robbery, or defrauded, or kept a deposit, or found a lost thing and denied it. The aim was to make wrongs right: what was taken by robbery or fraud is restored in full, with a fifth added, because justice restores and does not merely punish. The wrong was met head-on. Restoration goes beyond return: principal plus a fifth marks the wrong, and confession before God accompanies repayment to man.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Restitution and compensation",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Appoint judges and officers in all your gates",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "In all your gates you shall appoint judges and officers, by tribe, to judge the people with just judgment.",
  "Commandment": "Appoint judges and officers in all your gates.",
  "Scripture": "Deuteronomy 16:18",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To secure impartial justice: no bribes, no partiality, no conviction on one witness. Here that purpose takes the form of judges and officers appointed in every town.",
  "Function": "Government, not worship — the Law acting as Israel's civil code. In all your gates you shall appoint judges and officers, by tribe, to judge the people with just judgment. The aim was to secure impartial justice: no bribes, no partiality, no conviction on one witness. It did not leave it to good intentions. Justice was local before it was national: every town had its judges.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Judicial procedures and evidence",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Role-specific"
 }

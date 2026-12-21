@@ -1,6 +1,6 @@
 {
  "Command": "Offer a peace offering as prescribed",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Offer a peace offering as prescribed (Leviticus 3:1). The peace offering of herd or flock was shared: fat burned on the altar, breast and shoulder to the priests, the rest eaten in fellowship.",
  "Commandment": "Offer a peace offering as prescribed, as prescribed in Leviticus 3:1.",
  "Scripture": "Leviticus 3:1",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To provide atonement, thanksgiving, and fellowship under the old covenant. Hebrews teaches these pointed forward to Christ's once-for-all offering (Hebrews 10:1-14), so the system ceased.",
  "Function": "The peace offering was a shared meal — fat burned on the altar, breast and shoulder to the priests, the rest eaten in fellowship — and that shared table is what makes this ceremonial. Its goal was fellowship: thanksgiving and communion with God, eaten together rather than burned whole. It did not address a particular evil the way a sin offering does; its work was fellowship and gratitude, not restraint. The meal said peace with God was something you could sit down and eat.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

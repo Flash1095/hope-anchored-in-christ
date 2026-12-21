@@ -1,6 +1,6 @@
 {
  "Command": "Execute by strangling where the Law decrees strangling",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Where the Law decrees death by strangling — as for adultery under Leviticus 20:10 — the court was to carry out that sentence by strangling.",
  "Commandment": "Execute by strangling where the Law decrees strangling.",
  "Scripture": "Leviticus 20:10",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: each mode of execution matched the offence as the Law assigned it, so that punishment was measured rather than arbitrary.",
  "Function": "Neighbours, not priests: this law belongs to the ordering of the common life. Where the Law decrees death by strangling — as for adultery under Leviticus 20:10. TRADITIONAL reading — and I hold with it: each mode of execution matched the offence as the Law assigned it, so that punishment was measured rather than arbitrary. It met the wrong on its own ground. Strangling is one of the four modes of execution the Law assigns to the court.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Criminal laws and punishments",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

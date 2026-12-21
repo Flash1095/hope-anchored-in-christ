@@ -1,6 +1,6 @@
 {
  "Command": "Give the great heave offering to the priests",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Give the great heave offering to the priests (Numbers 18:8). The heave offerings of Israel, the best of oil, wine, wheat, and firstfruits, belonged to Aaron and his sons.",
  "Commandment": "Give the great heave offering to the priests, as prescribed in Numbers 18:8.",
  "Scripture": "Numbers 18:8",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated ground: the heave offerings were the priests' portion for their service at the altar (Numbers 18:8-19).",
  "Function": "The heave offerings of Israel — the best of oil, wine, wheat, and firstfruits — belonged to Aaron and his sons, a ceremonial law of priestly provision. Its goal was to feed the priesthood from the best of the land, the priests eating what the people lifted up to God. It did not address a particular evil; its work was provision, not restraint. The best went to the altar's servants, and the people who gave it kept the priesthood alive.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Serve and pray to God",
- "Category": "Moral Law (for all time)",
+ "Category": "Moral Laws",
  "Summary": "Exodus 23:25 promises blessing on a people who serve the LORD their God: 'ye shall serve the LORD your God, and he shall bless thy bread, and thy water.' Service here is worship in action — prayer, sacrifice, and obedience bound together.",
  "Commandment": "Serve the LORD your God, and pray to him alone.",
  "Scripture": "Exodus 23:25",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: service of God is set against service of the gods of the land, whose worship Israel was to refuse (Exodus 23:24-25).",
  "Function": "This is a moral law: it names a duty of character that binds in every age. Exodus 23:25 promises blessing on a people who serve the LORD their God. Scripture gives the context: service of God is set against service of the gods of the land, whose worship Israel was to refuse. The duty had teeth behind it. Service of God is not one duty among others but the shape of the whole life: bread and water blessed.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Personal integrity",
+ "Period": "Mosaic period",
+ "Audience": "Everyone",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

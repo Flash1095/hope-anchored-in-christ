@@ -1,6 +1,6 @@
 {
  "Command": "Flee Into Egypt",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "An angel told Joseph by night to take the child and His mother into Egypt, for Herod would seek to destroy Him.",
  "Commandment": "\"Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word\" (Matthew 2:13).",
  "Scripture": "Matthew 2:13-15",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To preserve the child's life and fulfil prophecy.",
  "Fulfillment": "Joseph arose by night and departed; Herod killed the Bethlehem boys but missed the King. The family stayed until Herod died.",
- "RevealsAboutGod": "God protects His purposes by humble means and fulfils His word in detail."
+ "RevealsAboutGod": "God protects His purposes by humble means and fulfils His word in detail.",
+ "Subcategory": "Commands of deliverance",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

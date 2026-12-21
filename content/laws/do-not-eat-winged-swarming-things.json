@@ -1,6 +1,6 @@
 {
  "Command": "Do not eat winged swarming things",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "Winged creeping things that swarm and walk on all fours, apart from the clean leaping kinds, are unclean and may not be eaten.",
  "Commandment": "Do not eat winged swarming things that are unclean.",
  "Scripture": "Leviticus 11:23",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To mark Israel's table as distinct (Leviticus 11). The New Testament records the distinctions set aside: Jesus declares all foods clean (Mark 7:19) and Peter's vision confirms it (Acts 10).",
  "Function": "Winged creeping things that swarm and walk on all fours, apart from the clean leaping kinds, were unclean and might not be eaten — a ceremonial law of the swarming kinds. Its goal was to mark Israel's table as distinct, the general ban covering the swarming kinds with only the leaping locust kinds excepted. The evil was a table with no difference from the nations, eating whatever swarmed. It restrained that by the ban, and the exception proved the rule: only the leaping kinds were clean.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Ritual purity",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

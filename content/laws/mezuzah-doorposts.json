@@ -1,6 +1,6 @@
 {
  "Command": "Mezuzah: Write the Words on Your Doorposts",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "God's words are to be written upon the posts of the house and on the gates. Rabbinic tradition reads this literally as the mezuzah; the Christian reading has generally been that the household itself is to be marked by God's word. The obligation question is debated — see debated_mappings.",
  "Commandment": "Write God's words upon the doorposts of your house and upon your gates.",
  "Scripture": "Deuteronomy 6:9; Deuteronomy 11:20",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: the home is marked as belonging to the LORD, so that God's word meets everyone entering and leaving. Scripture states the act, not a separate reason beyond the Shema context (Deuteronomy 6:4-9).",
  "Function": "God's words were to be written upon the posts of the house and on the gates — a ceremonial law of the marked home. Its goal, traditionally, was to mark the home as belonging to the LORD, so that God's word met everyone entering and leaving. It did not address a particular evil; its work was belonging and remembrance, not restraint. The words on the doorpost said the house was God's before it was anyone's, and the threshold itself preached the Shema.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Tabernacle and temple",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": ""
 }

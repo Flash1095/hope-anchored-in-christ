@@ -1,6 +1,6 @@
 {
  "Command": "Do not rule over a Hebrew servant with rigour",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "A master must not rule over a Hebrew servant with rigour — with harsh, crushing severity.",
  "Commandment": "Do not rule over a Hebrew servant with rigour.",
  "Scripture": "Leviticus 25:43",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To regulate and restrain an ancient institution: six-year release, provision, no ruthless rule (Exodus 21; Deuteronomy 15). Here that restraint forbids ruling with rigour.",
  "Function": "A rule for life together: the Law here orders the common life of the people. A master must not rule over a Hebrew servant with rigour — with harsh, crushing severity. Its goal was to regulate and restrain an ancient institution: six-year release, provision, no ruthless rule (Exodus 21; Deuteronomy 15). Here is how the restraint worked. Rigour is rule meant to break rather than to employ: driving a servant beyond endurance.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Employment and servitude",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Protective / regulatory; Role-specific"
 }

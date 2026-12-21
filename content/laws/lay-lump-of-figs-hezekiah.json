@@ -1,6 +1,6 @@
 {
  "Command": "Lay a Lump of Figs on the Boil",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Told he will die, Hezekiah weeps and prays; God grants him fifteen more years, and Isaiah directs that a lump of figs be laid on his boil as he recovers.",
  "Commandment": "\"Take a lump of figs. And they took and laid it on the boil, and he recovered.\" (2 Kings 20:7, KJV); \"Let them take a lump of figs, and lay it for a plaister upon the boil, and he shall recover.\" (Isaiah 38:21, KJV)",
  "Scripture": "2 Kings 20:1-7; Isaiah 38:21",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "A lump of figs was to be laid on Hezekiah's boil so that he would recover.",
  "Fulfillment": "Hezekiah recovered, went up to the house of the LORD on the third day as promised, and lived fifteen more years. The added years were real mercy, though they also led into his showing his treasures to Babylon, a reminder that an answered prayer still has to be stewarded humbly.",
- "RevealsAboutGod": "God hears weeping prayer and can reverse a death sentence He has announced. He is merciful to a king who turns to Him, and He is not above using humble means."
+ "RevealsAboutGod": "God hears weeping prayer and can reverse a death sentence He has announced. He is merciful to a king who turns to Him, and He is not above using humble means.",
+ "Subcategory": "General",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

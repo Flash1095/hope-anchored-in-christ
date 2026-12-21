@@ -1,6 +1,6 @@
 {
  "Command": "Number the People",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Moses, given twice for two generations: take the sum of the congregation of Israel.",
  "Commandment": "Take ye the sum of all the congregation of the children of Israel, by their families and fathers' houses.",
  "Scripture": "Numbers 1:2; Numbers 26:2",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was counting Israel by tribe and family for camp order, service, and war — turning a multitude of former slaves into an ordered nation.",
  "Fulfillment": "The census was taken at Sinai and again on the plains of Moab for the new generation (Numbers 1; 26). The second count showed that the generation of unbelief was gone and their children stood ready to enter; the land was then divided by those numbers (Numbers 26:52-56).",
- "RevealsAboutGod": "God is a God of order who knows His people by name and family, not as an anonymous crowd. He counts them because each tribe and household has an assigned place in His purposes."
+ "RevealsAboutGod": "God is a God of order who knows His people by name and family, not as an anonymous crowd. He counts them because each tribe and household has an assigned place in His purposes.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

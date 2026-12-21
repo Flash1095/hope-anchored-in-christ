@@ -1,6 +1,6 @@
 {
  "Command": "Go to My Brethren — Mary Magdalene",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "The risen Jesus told Mary Magdalene not to cling to Him but to go tell His brethren He was ascending to His Father.",
  "Commandment": "\"Go to my brethren, and say unto them, I ascend unto my Father, and your Father; and to my God, and your God\" (John 20:17).",
  "Scripture": "John 20:11-18",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To announce the resurrection and the believers' adoption.",
  "Fulfillment": "Mary delivered the message; Jesus appeared to the disciples that evening.",
- "RevealsAboutGod": "God entrusts His greatest news to the redeemed and calls them family."
+ "RevealsAboutGod": "God entrusts His greatest news to the redeemed and calls them family.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

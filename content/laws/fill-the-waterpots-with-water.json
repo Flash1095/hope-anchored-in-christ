@@ -1,6 +1,6 @@
 {
  "Command": "Fill the Waterpots With Water",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At a wedding in Cana, when the wine failed, Jesus told the servants to fill six stone waterpots to the brim.",
  "Commandment": "\"Fill the waterpots with water. And they filled them up to the brim\" (John 2:7).",
  "Scripture": "John 2:1-11",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To perform His first sign and reveal His glory.",
  "Fulfillment": "The ruler of the feast tasted wine better than the first, and His disciples believed on Him.",
- "RevealsAboutGod": "God cares about a family's embarrassment and provides abundantly."
+ "RevealsAboutGod": "God cares about a family's embarrassment and provides abundantly.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory; Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Household Commands",
- "Category": "Apostolic Commands (the early church)",
+ "Category": "Apostolic and Church Commands",
  "Summary": "The household code: wives and husbands, children and parents, servants and masters — each with duties shaped by Christ's own pattern.",
  "Commandment": "Wives, submit to your husbands as to the Lord; husbands, love your wives as Christ loved the church; children, obey your parents; parents, do not provoke your children.",
  "Scripture": "Ephesians 5:22-33; Ephesians 6:1-9; Colossians 3:18-25; 1 Peter 3:1-7",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Household duties shaped by Christ's pattern (Ephesians 5-6). Debated: churches differ on how the wives/husbands, children/parents, servants/masters instructions apply today — as enduring order, or as a first-century household code whose Christ-shaped mutuality (husbands loving as Christ loved) governs application. The site does not settle this.",
  "Function": "Wives and husbands, children and parents, servants and masters — each with duties shaped by Christ's own pattern. This is an apostolic command, not Mosaic law, so the civil, ceremonial, and moral division does not sort it; churches differ on how these instructions apply today, and the site does not settle this. Its goal was a household ordered by Christ's pattern. The evil it addressed was household tyranny and disorder. It restrained that evil by its most radical stroke, addressed to the powerful: husbands must love as Christ loved — giving himself up.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Marriage and family",
+ "Period": "Apostolic period",
+ "Audience": "The church",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Protective / regulatory; Role-specific"
 }

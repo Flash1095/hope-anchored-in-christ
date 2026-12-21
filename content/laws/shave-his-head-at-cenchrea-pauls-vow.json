@@ -1,6 +1,6 @@
 {
  "Command": "Shave His Head at Cenchrea — Paul's Vow",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Leaving Corinth, Paul shaved his head at Cenchrea because he had a vow, then sailed for Syria with Priscilla and Aquila.",
  "Commandment": "\"Paul... took his leave of the brethren, and sailed thence into Syria, and with him Priscilla and Aquila; having shorn his head in Cenchrea: for he had a vow\" (Acts 18:18).",
  "Scripture": "Acts 18:18",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To complete Paul's vow before sailing, honouring a commitment made to God.",
  "Fulfillment": "Paul shaved his head at Cenchrea, sailed to Ephesus, reasoned in the synagogue there, and promised to return if God willed.",
- "RevealsAboutGod": "God notices private vows kept without display. He is honoured by a word quietly kept."
+ "RevealsAboutGod": "God notices private vows kept without display. He is honoured by a word quietly kept.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

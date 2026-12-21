@@ -1,6 +1,6 @@
 {
  "Command": "Prophesy to the Dry Bones",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God set Ezekiel in a valley of very dry bones and commanded him to prophesy life to them.",
  "Commandment": "\"Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD\" (Ezekiel 37:4).",
  "Scripture": "Ezekiel 37:1-14",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To restore hope to a despairing exiled nation and promise life by God's Spirit.",
  "Fulfillment": "Israel returned from exile and was reconstituted as a people; the vision also stands as a pledge of the final resurrection, when graves will open at Christ's word.",
- "RevealsAboutGod": "God specialises in life from death. No valley is too dry for His word and His Spirit."
+ "RevealsAboutGod": "God specialises in life from death. No valley is too dry for His word and His Spirit.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

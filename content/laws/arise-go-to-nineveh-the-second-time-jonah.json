@@ -1,6 +1,6 @@
 {
  "Command": "Arise, Go to Nineveh the Second Time",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After the fish, the word of the LORD came to Jonah a second time with the same command he had run from.",
  "Commandment": "\"Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee\" (Jonah 3:2).",
  "Scripture": "Jonah 3:1-10",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give Jonah a second chance and Nineveh a first one — a warning that could still be heeded.",
  "Fulfillment": "Jonah preached, Nineveh repented from the king down, and God spared the city. The second-time command accomplished everything the first was meant to.",
- "RevealsAboutGod": "God is the God of the second time. He recommissions failures and spares cities that repent."
+ "RevealsAboutGod": "God is the God of the second time. He recommissions failures and spares cities that repent.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

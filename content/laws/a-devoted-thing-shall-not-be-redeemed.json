@@ -1,6 +1,6 @@
 {
  "Command": "A devoted thing shall not be redeemed",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: A devoted thing shall not be redeemed (Leviticus 27:28). A thing devoted under the ban, whether man, beast, or field, could not be redeemed at any price.",
  "Commandment": "A devoted thing shall not be redeemed.",
  "Scripture": "Leviticus 27:28",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: fixed valuations kept vows honest and public, preventing both evasion and extravagant self-pricing. Scripture states the scale without a separate reason (Leviticus 27:1-29).",
  "Function": "A thing devoted under the ban, whether man, beast, or field, could not be redeemed at any price — a ceremonial law of the unredeemable. Its goal, traditionally, was to keep the ban absolute: the devoted thing was most holy, and no money could buy it back. The evil was the cheap way out, devoting a thing and then redeeming it when the cost was felt. It restrained that by the flat ban: no redemption at any price, and the devotion stood.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Tabernacle and temple",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

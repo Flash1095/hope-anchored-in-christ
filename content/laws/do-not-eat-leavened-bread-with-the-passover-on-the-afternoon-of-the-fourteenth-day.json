@@ -1,6 +1,6 @@
 {
  "Command": "Do not eat leavened bread with the Passover on the afternoon of the fourteenth day",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "On the afternoon of the fourteenth day, when the Passover lamb is sacrificed, no leavened bread may be eaten with it.",
  "Commandment": "On the afternoon of the fourteenth day, eat no leavened bread with the Passover sacrifice.",
  "Scripture": "Deuteronomy 16:3",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the meal is eaten in haste on the night of deliverance from Egypt, ready to depart (Exodus 12:11).",
  "Function": "On the afternoon of the fourteenth day, when the Passover lamb was sacrificed, no leavened bread might be eaten with it — a ceremonial law tying the leaven ban to the sacrifice itself. Its goal was to join the unleavened memorial directly to the Passover offering, not only to the seven-day feast. It did not address a particular evil; its work was remembrance and order, not restraint. The leaven was gone before the lamb was offered, and the sacrifice and the bread were one observance.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

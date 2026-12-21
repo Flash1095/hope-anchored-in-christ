@@ -1,6 +1,6 @@
 {
  "Command": "Write the Vision",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Habakkuk to write the vision plainly on tablets, so a runner could read it, and to wait for its appointed time.",
  "Commandment": "\"Write the vision, and make it plain upon tables, that he may run that readeth it\" (Habakkuk 2:2).",
  "Scripture": "Habakkuk 2:1-4",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To anchor Habakkuk, and every believer after him, in faith while God's judgment and deliverance ripened in His time.",
  "Fulfillment": "Babylon fell as the vision's woes described, and Habakkuk ended his book rejoicing in God though the fig tree did not blossom. Paul built the gospel's defence on its central sentence.",
- "RevealsAboutGod": "God answers honest questions, in His time, and calls His people to live by faith in the interval."
+ "RevealsAboutGod": "God answers honest questions, in His time, and calls His people to live by faith in the interval.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

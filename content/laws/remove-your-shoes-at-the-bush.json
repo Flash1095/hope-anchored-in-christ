@@ -1,6 +1,6 @@
 {
  "Command": "Remove Your Shoes at the Bush",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At the burning bush, God told Moses to take off his shoes because the ground where he stood was holy.",
  "Commandment": "\"Put off thy shoes from off thy feet, for the place whereon thou standest is holy ground\" (Exodus 3:5).",
  "Scripture": "Exodus 3:1-6",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To teach Moses reverence before sending him, and to mark the place of God's presence as holy.",
  "Fulfillment": "Moses obeyed, hid his face, and received his commission to lead Israel out of Egypt. The command was for that moment, though Joshua later heard the same words at Jericho.",
- "RevealsAboutGod": "God is holy and set apart, and His presence changes everything it touches. He is also the God who comes near to a shepherd in the desert."
+ "RevealsAboutGod": "God is holy and set apart, and His presence changes everything it touches. He is also the God who comes near to a shepherd in the desert.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

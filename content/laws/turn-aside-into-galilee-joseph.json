@@ -1,6 +1,6 @@
 {
  "Command": "Turn Aside Into Galilee",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Hearing that Archelaus reigned in Judea, Joseph was afraid, was warned in a dream, and settled in Nazareth of Galilee.",
  "Commandment": "\"Being warned of God in a dream, he turned aside into the parts of Galilee\" (Matthew 2:22).",
  "Scripture": "Matthew 2:22-23",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To settle the family safely and fulfil the Nazarene prophecies.",
  "Fulfillment": "They dwelt in Nazareth, and Jesus grew in wisdom and stature there.",
- "RevealsAboutGod": "God guides by warning as well as by sending; He values the hidden years."
+ "RevealsAboutGod": "God guides by warning as well as by sending; He values the hidden years.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

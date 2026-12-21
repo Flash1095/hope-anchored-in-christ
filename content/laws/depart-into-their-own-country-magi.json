@@ -1,6 +1,6 @@
 {
  "Command": "Depart Into Their Own Country Another Way",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "The Magi, warned of God in a dream not to return to Herod, went home by a different road.",
  "Commandment": "\"Being warned of God in a dream that they should not return to Herod, they departed into their own country another way\" (Matthew 2:12).",
  "Scripture": "Matthew 2:1-12",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To keep Herod from finding the child and to send the Magi home as witnesses.",
  "Fulfillment": "They departed another way, Herod was mocked in his rage, and the child was preserved for His hour.",
- "RevealsAboutGod": "God outwits tyrants quietly and guides sincere seekers safely."
+ "RevealsAboutGod": "God outwits tyrants quietly and guides sincere seekers safely.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

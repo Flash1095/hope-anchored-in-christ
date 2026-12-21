@@ -1,6 +1,6 @@
 {
  "Command": "Revere the sanctuary",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Revere the sanctuary (Leviticus 19:30). Israel was to keep God's Sabbaths and reverence his sanctuary, honouring the place of his dwelling among them.",
  "Commandment": "Revere the sanctuary, as prescribed in Leviticus 19:30.",
  "Scripture": "Leviticus 19:30",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: reverence guarded the holiness of God's dwelling place among Israel, teaching that approach to God is never casual.",
  "Function": "Keep God's Sabbaths and reverence his sanctuary — a ceremonial law of attitude, not just action. Its goal, traditionally, was to guard the holiness of God's dwelling place, teaching that approach to God is never casual. The evil was casualness toward holy things, treating God's house as common ground. It restrained that by commanding reverence itself: the sanctuary was to be honoured, not merely used, and the people learned to come carefully.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Tabernacle and temple",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

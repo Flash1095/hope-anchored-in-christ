@@ -1,6 +1,6 @@
 {
  "Command": "Ask What I Shall Give Thee",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Gibeon, God appeared to the young King Solomon in a dream and told him to ask for what he wanted. Solomon asked not for long life, riches, or victory, but for an understanding heart to judge God's people, and God gave him wisdom beyond any king before or after him, with riches and honour besides.",
  "Commandment": "\"Ask what I shall give thee.\" (1 Kings 3:5, KJV)",
  "Scripture": "1 Kings 3:5-15",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give Solomon the wisdom he needed to judge Israel, and to show what God values in a king.",
  "Fulfillment": "Solomon woke, offered sacrifices at Jerusalem, and soon judged the case of the two mothers so wisely that all Israel saw God's wisdom in him. The riches and honour God added came in full, though Solomon's later turning to other gods shows that even a great gift does not replace obedience. Jesus later pointed to a greater than Solomon, whose wisdom is not a gift received in a dream but who He is.",
- "RevealsAboutGod": "God is generous and He searches the heart. He was pleased not by the size of Solomon's request but by its aim, and He gave beyond what was asked."
+ "RevealsAboutGod": "God is generous and He searches the heart. He was pleased not by the size of Solomon's request but by its aim, and He gave beyond what was asked.",
+ "Subcategory": "General",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

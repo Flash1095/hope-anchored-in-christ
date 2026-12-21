@@ -1,6 +1,6 @@
 {
  "Command": "Do not eat fruit of a tree during its first three years",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Fruit of a newly planted tree is not to be eaten during its first three years; it is counted as uncircumcised, set apart and not for use.",
  "Commandment": "Do not eat fruit of a tree during its first three years.",
  "Scripture": "Leviticus 19:23",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: no reason is stated in Scripture for the three-year bar; it is classed among the statutes whose wisdom is God's own, teaching restraint with firstfruits.",
  "Function": "The civil order shows here — a rule keeping the common life honest and whole. Fruit of a newly planted tree is not to be eaten during its first three years. TRADITIONAL reading — and I hold with it: no reason is stated in Scripture for the three-year bar; it is classed among the statutes whose wisdom is God's own, teaching restraint with firstfruits. The three-year wait taught patience and restraint: the planter does not snatch the first fruit but lets the tree establish itself.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Covenantal"
 }

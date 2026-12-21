@@ -1,6 +1,6 @@
 {
  "Command": "Avenge Israel of the Midianites",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God commanded Moses to avenge Israel on Midian, whose women had drawn Israel into idolatry and immorality at Baal-peor, bringing a plague that killed 24,000.",
  "Commandment": "\"Avenge the children of Israel of the Midianites: afterward shalt thou be gathered unto thy people\" (Numbers 31:2).",
  "Scripture": "Numbers 25; Numbers 31:1-54",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To execute God's judgment on Midian for corrupting Israel at Baal-peor, as Moses' last campaign.",
  "Fulfillment": "Israel defeated Midian, killed its five kings and Balaam, and brought back the spoil; Moses died soon after, as God had said.",
- "RevealsAboutGod": "God judges those who deliberately lead His people into sin. He protects the holiness of His flock and settles accounts in His time."
+ "RevealsAboutGod": "God judges those who deliberately lead His people into sin. He protects the holiness of His flock and settles accounts in His time.",
+ "Subcategory": "Commands of judgment",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

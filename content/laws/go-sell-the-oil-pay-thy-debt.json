@@ -1,6 +1,6 @@
 {
  "Command": "Go, Sell the Oil, and Pay Thy Debt",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After God multiplies a widow's small jar of oil into vessel after vessel, Elisha tells her to sell it, clear the debt that threatened her sons, and live on what remains.",
  "Commandment": "\"Go, sell the oil, and pay thy debt, and live thou and thy children of the rest.\" (2 Kings 4:7, KJV)",
  "Scripture": "2 Kings 4:1-7",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "The widow was to sell the multiplied oil, pay what she owed, and support herself and her children from the remainder.",
  "Fulfillment": "She did as Elisha said, and the debt that could have taken her sons was settled with provision left over. The scene echoes Elijah and the widow of Zarephath, where God again sustained a widow's household, and it points forward to a God who notices the vulnerable rather than only the powerful.",
- "RevealsAboutGod": "God sees a widow's private crisis and answers with both abundance and dignity. He does not merely keep her alive; He restores her family's future."
+ "RevealsAboutGod": "God sees a widow's private crisis and answers with both abundance and dignity. He does not merely keep her alive; He restores her family's future.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

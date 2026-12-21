@@ -1,6 +1,6 @@
 {
  "Command": "Let Your Speech Be Seasoned with Salt",
- "Category": "Apostolic Commands (the early church)",
+ "Category": "Apostolic and Church Commands",
  "Summary": "Paul's gracious-speech command: let your speech be always with grace, seasoned with salt, that you may know how you ought to answer every man.",
  "Commandment": "Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.",
  "Scripture": "Colossians 4:6",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's own reason: 'that ye may know how ye ought to answer every man' (Colossians 4:6).",
  "Function": "Grace is the flavour, salt the preservative and bite. Apostolic, not Mosaic — the civil, ceremonial, and moral division does not sort this one. Its goal was speech to outsiders that is neither flattering nor caustic, but seasoned so that it preserves truth and answers each person fittingly. The evil it addressed was graceless talk — answers that wound, flatter, or rot. It restrained that evil by the seasoning itself: let your speech be always with grace, seasoned with salt.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "The church",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

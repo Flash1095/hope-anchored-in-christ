@@ -1,6 +1,6 @@
 {
  "Command": "Do not intermediate, guarantee, witness, or write a note for an interest loan",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "No one may act as intermediary, guarantor, witness, or scribe of a note for a loan on interest between brothers — the whole apparatus of usury is forbidden, not only the lender's hand.",
  "Commandment": "Do not intermediate, guarantee, witness, or write a note for an interest loan between brothers.",
  "Scripture": "Exodus 22:25",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To make wrongs right: the prohibition on interest to a brother binds every party who enables the loan, not only the lender.",
  "Function": "This governed neighbours, not priests — it belongs to the ordering of Israel's common life. No one may act as intermediary, guarantor. Its goal was to make wrongs right: the prohibition on interest to a brother binds every party who enables the loan, not only the lender. The fence did real work. The ban reaches everyone who would make an unlawful loan work: the middleman, the guarantor, the witness, and the clerk.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Judicial procedures and evidence",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

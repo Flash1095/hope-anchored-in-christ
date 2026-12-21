@@ -1,6 +1,6 @@
 {
  "Command": "Damsel, I Say Unto Thee, Arise",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Jesus took the dead girl by the hand and spoke to her as one asleep; she arose immediately.",
  "Commandment": "\"Damsel, I say unto thee, arise\" (Mark 5:41).",
  "Scripture": "Mark 5:41-43",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To raise Jairus' daughter and reveal Christ's power over death.",
  "Fulfillment": "She arose straightway and walked; those present were astonished with great astonishment.",
- "RevealsAboutGod": "God is the author of life; death must release what He calls."
+ "RevealsAboutGod": "God is the author of life; death must release what He calls.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

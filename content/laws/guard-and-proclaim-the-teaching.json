@@ -1,6 +1,6 @@
 {
  "Command": "Guard and Proclaim the Teaching",
- "Category": "Apostolic Commands (the early church)",
+ "Category": "Apostolic and Church Commands",
  "Summary": "The stewardship command: hold fast the apostolic teaching, preach the word in season and out, and pass it to faithful people who will teach others.",
  "Commandment": "Preach the word in season and out of season, hold fast the pattern of sound words, and entrust it to faithful people who will teach others also.",
  "Scripture": "2 Timothy 4:2; 2 Thessalonians 2:15; Titus 2:1; 2 Timothy 2:2",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "The apostolic deposit to be guarded and handed on intact to faithful teachers (2 Timothy 2:2).",
  "Function": "The teaching is a deposit to be guarded, not an invention to be improved. A command of the apostles, not of the Mosaic law, so the threefold division does not sort it. Its goal was to hold fast the apostolic teaching, preach the word in season and out, and pass it to faithful people who will teach others. The evil it addressed was the deposit corrupted — truth trimmed, added to, or handed on broken. It restrained that evil by the chain itself: each generation receives it, keeps it, and hands it on intact.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Sound doctrine",
+ "Period": "Apostolic period",
+ "Audience": "The church",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Arise, Go to Nineveh",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Jonah, given twice: arise, go to Nineveh, and cry against it.",
  "Commandment": "Arise, go to Nineveh, that great city, and cry against it; for their wickedness is come up before me.",
  "Scripture": "Jonah 1:2; Jonah 3:2",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was sending a warning to a great, violent, pagan city — not to destroy it without a word, but to give Nineveh the chance to repent. His mercy was reaching beyond Israel to Israel's enemies.",
  "Fulfillment": "Jonah ran, was swallowed, prayed, and finally preached — and Nineveh repented from the king down, so God relented from the judgment (Jonah 3). Jesus later pointed to Nineveh's repentance as a rebuke to His own generation, and to Jonah's three days as a sign of His own burial and resurrection (Matthew 12:39-41).",
- "RevealsAboutGod": "God cares about people we would write off. He pursued both the city that needed mercy and the prophet who resented giving it."
+ "RevealsAboutGod": "God cares about people we would write off. He pursued both the city that needed mercy and the prophet who resented giving it.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

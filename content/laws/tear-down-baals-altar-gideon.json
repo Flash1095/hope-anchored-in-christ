@@ -1,6 +1,6 @@
 {
  "Command": "Tear Down Baal's Altar",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "The LORD's night command to Gideon: throw down his father's Baal altar, cut down the grove, build an altar to the LORD, and offer the bullock.",
  "Commandment": "Throw down the altar of Baal that thy father hath, and cut down the grove that is by it; and build an altar unto the LORD thy God, and offer the second bullock.",
  "Scripture": "Judges 6:25-26",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was starting Israel's deliverance at home, in Gideon's own father's yard. Before Gideon could fight Midian, the idolatry in his own household had to come down and an altar to the LORD go up in its place.",
  "Fulfillment": "Gideon tore down the altar of Baal and cut down the grove by night, built an altar to God, and offered his father's bullock on it (Judges 6:25-27). When the men of the city demanded his death, his father Joash answered: if Baal is a god, let him plead for himself. The deliverance of a nation began with one household's altar.",
- "RevealsAboutGod": "God will not share His people with idols, and He starts His reforms close to home. He is patient with Gideon's fear — the night work was accepted — but the altar still had to fall."
+ "RevealsAboutGod": "God will not share His people with idols, and He starts His reforms close to home. He is patient with Gideon's fear — the night work was accepted — but the altar still had to fall.",
+ "Subcategory": "End-goal commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

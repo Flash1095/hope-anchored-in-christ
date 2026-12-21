@@ -1,6 +1,6 @@
 {
  "Command": "Be Thou Faithful Unto Death — Smyrna",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "To the poor, slandered church in Smyrna, facing prison and tribulation, Christ said not to fear what they would suffer but to be faithful unto death.",
  "Commandment": "\"Fear none of those things which thou shalt suffer... be thou faithful unto death, and I will give thee a crown of life\" (Revelation 2:10).",
  "Scripture": "Revelation 2:10",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To strengthen Smyrna to endure imprisonment and possible death without fear, trusting Christ for the crown of life.",
  "Fulfillment": "The word was delivered to Smyrna before the trial came; church history remembers that city for later martyrdom, including Polycarp, though Scripture itself leaves their response unrecorded.",
- "RevealsAboutGod": "Christ knows His people's poverty and pressure exactly, sets a limit to their trial, and rewards faithfulness with life that death cannot touch."
+ "RevealsAboutGod": "Christ knows His people's poverty and pressure exactly, sets a limit to their trial, and rewards faithfulness with life that death cannot touch.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

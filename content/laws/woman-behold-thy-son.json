@@ -1,6 +1,6 @@
 {
  "Command": "Woman, Behold Thy Son",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "From the cross Jesus entrusted His mother to John and John to her, providing for her in His dying.",
  "Commandment": "\"Woman, behold thy son! ... Behold thy mother!\" (John 19:26-27).",
  "Scripture": "John 19:25-27",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To provide for Mary and bind disciple and mother together.",
  "Fulfillment": "John cared for Mary; tradition holds she lived with him in Ephesus.",
- "RevealsAboutGod": "God cares for widows in detail, even from the cross."
+ "RevealsAboutGod": "God cares for widows in detail, even from the cross.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

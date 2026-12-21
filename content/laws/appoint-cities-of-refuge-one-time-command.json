@@ -1,6 +1,6 @@
 {
  "Command": "Appoint Cities of Refuge",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Moses to appoint six cities of refuge in Israel where a person who killed someone unintentionally could flee from the avenger of blood and stand trial.",
  "Commandment": "\"Then ye shall appoint you cities to be cities of refuge for you; that the slayer may flee thither, which killeth any person at unawares\" (Numbers 35:11).",
  "Scripture": "Numbers 35:9-34; Deuteronomy 19:1-13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To protect the unintentional killer from hasty vengeance and ensure justice was done by trial, not revenge.",
  "Fulfillment": "Six cities were appointed, three east and three west of the Jordan, and the roads to them were prepared as commanded.",
- "RevealsAboutGod": "God is just and merciful at once. He values human life, restrains vengeance, and provides a refuge for those who flee to it."
+ "RevealsAboutGod": "God is just and merciful at once. He values human life, restrains vengeance, and provides a refuge for those who flee to it.",
+ "Subcategory": "Commands of deliverance",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

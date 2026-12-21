@@ -1,6 +1,6 @@
 {
  "Command": "Walk Through the Land",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After Lot separated from him, God told Abram to lift up his eyes and walk through the length and breadth of Canaan, which He promised to give him and his seed.",
  "Commandment": "\"Arise, walk through the land in the length of it and in the breadth of it; for I will give it unto thee\" (Genesis 13:17).",
  "Scripture": "Genesis 13:14-18",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To confirm to Abram that all the land he could see would be given to him and his seed.",
  "Fulfillment": "Abram walked the land, moved his tent to Mamre in Hebron, and built an altar to the LORD there. The land later became Israel's inheritance.",
- "RevealsAboutGod": "God sees what His people give up for peace, and He answers with a larger promise. He is not outdone by anyone's generosity."
+ "RevealsAboutGod": "God sees what His people give up for peace, and He answers with a larger promise. He is not outdone by anyone's generosity.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

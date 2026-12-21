@@ -1,6 +1,6 @@
 {
  "Command": "Do not leave the sanctuary unguarded",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Do not leave the sanctuary unguarded (Numbers 18:5). Aaron and his sons kept the charge of the sanctuary and the altar, that wrath would not come upon Israel.",
  "Commandment": "Do not leave the sanctuary unguarded.",
  "Scripture": "Numbers 18:5",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: that there be no wrath upon the congregation of Israel (Numbers 18:5).",
  "Function": "Aaron and his sons kept the charge of the sanctuary and the altar, that wrath would not come upon Israel — a ceremonial law of the watch. Its goal was to keep the sanctuary guarded so that no wrath fell on the congregation. The evil was the unguarded holy place, an unwatched sanctuary open to unauthorised approach and the wrath that followed. It restrained that by the charge itself: the priests kept the watch, and the guard stood between the people and the holy things.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

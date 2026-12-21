@@ -1,6 +1,6 @@
 {
  "Command": "Do not eat flesh that has touched impurity",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Do not eat flesh that has touched impurity (Leviticus 7:19). Flesh that had touched uncleanness might not be eaten by anyone.",
  "Commandment": "Do not eat flesh that has touched impurity.",
  "Scripture": "Leviticus 7:19",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To provide atonement, thanksgiving, and fellowship under the old covenant. Hebrews teaches these pointed forward to Christ's once-for-all offering (Hebrews 10:1-14), so the system ceased.",
  "Function": "Flesh that had touched uncleanness might not be eaten by anyone — a ceremonial law guarding holy food. Its goal was to keep impurity from spreading through the sacred meal, so what was offered to God stayed clean. The evil was the careless mixing of the holy and the unclean at the table. It restrained that by a flat ban: touched flesh was not eaten, however good it had been before the touch.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

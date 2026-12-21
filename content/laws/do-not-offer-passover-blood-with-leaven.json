@@ -1,6 +1,6 @@
 {
  "Command": "Do not offer Passover blood with leaven",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The blood of the Passover sacrifice may not be offered while leaven is present; the sacrifice and leaven do not mix.",
  "Commandment": "Do not offer the blood of the Passover sacrifice with leavened bread.",
  "Scripture": "Exodus 23:18",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the meal is eaten in haste on the night of deliverance from Egypt, ready to depart (Exodus 12:11).",
  "Function": "The blood of the Passover sacrifice might not be offered while leaven was present — a ceremonial law joining sacrifice to memorial. Its goal was to keep the Passover sacrifice and the unleavened bread together: deliverance and the removal of leaven went together. It did not address a particular evil; its work was order and remembrance, not restraint. The rule said the sacrifice and the bread were one observance, not two that could be mixed and matched.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

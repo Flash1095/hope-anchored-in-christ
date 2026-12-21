@@ -1,6 +1,6 @@
 {
  "Command": "Comfort Ye My People",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God commissioned Isaiah to speak comfort to a Jerusalem that would one day have paid double for her sins.",
  "Commandment": "\"Comfort ye, comfort ye my people, saith your God\" (Isaiah 40:1).",
  "Scripture": "Isaiah 40:1-11",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To assure future exiles that their warfare would end, their iniquity be pardoned, and God Himself would come to shepherd them home.",
  "Fulfillment": "Cyrus released the exiles and Jerusalem was rebuilt; centuries later John prepared the way and Jesus came as the Shepherd of the passage. The comfort arrived in full.",
- "RevealsAboutGod": "God's discipline has a term limit, but His comfort does not. He speaks peace over His people before they can even see it coming."
+ "RevealsAboutGod": "God's discipline has a term limit, but His comfort does not. He speaks peace over His people before they can even see it coming.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Say, Speak, LORD; for Thy Servant Heareth",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When the young Samuel kept running to Eli in the night, Eli perceived that the LORD was calling the child and told him how to answer when the voice came again.",
  "Commandment": "\"Go, lie down: and it shall be, if he call thee, that thou shalt say, Speak, LORD; for thy servant heareth\" (1 Samuel 3:9).",
  "Scripture": "1 Samuel 3:8-10",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To teach Samuel how to answer when the LORD called again, so the child would receive the word God was about to give him.",
  "Fulfillment": "Samuel went and lay down, the LORD came and stood and called as at other times, and Samuel answered, Speak, for thy servant heareth. The message that followed confirmed judgment on Eli's house, and Samuel grew, the LORD was with him, and all Israel knew he was established to be a prophet of the LORD.",
- "RevealsAboutGod": "God calls people personally, by name, and He is patient with a child who does not yet know His voice. When the old order fails, He is already preparing the servant who will carry His word next."
+ "RevealsAboutGod": "God calls people personally, by name, and He is patient with a child who does not yet know His voice. When the old order fails, He is already preparing the servant who will carry His word next.",
+ "Subcategory": "General",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory; Role-specific"
 }

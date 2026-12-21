@@ -1,6 +1,6 @@
 {
  "Command": "Daughters inherit when there is no son",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "If a man dies and has no son, his inheritance passes to his daughter: daughters inherit where there is no son.",
  "Commandment": "Daughters inherit when there is no son.",
  "Scripture": "Numbers 27:8",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To keep family land within the tribe and provide for daughters where there was no son (Numbers 27; 36). Here that purpose takes the form of daughters inheriting where there is no son.",
  "Function": "If a man dies and has no son, his inheritance passes to his daughter. The Law steps in here as a civil rule for Israel, the kind a judge would apply. What it wanted was to keep family land within the tribe and provide for daughters where there was no son (Numbers 27; 36). The Law answered practically. The daughters of Zelophehad set the precedent: their appeal changed the law itself.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Property and inheritance",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

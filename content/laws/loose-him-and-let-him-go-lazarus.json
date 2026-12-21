@@ -1,6 +1,6 @@
 {
  "Command": "Loose Him and Let Him Go — Lazarus",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Lazarus came out of the tomb bound in graveclothes; Jesus told those standing by to loose him.",
  "Commandment": "\"Loose him, and let him go\" (John 11:44).",
  "Scripture": "John 11:44",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To free Lazarus fully and model the church's care.",
  "Fulfillment": "Lazarus was loosed and later sat at table with Jesus, a living sign that drew crowds.",
- "RevealsAboutGod": "God restores through community; He gives life and lets us share the unwrapping."
+ "RevealsAboutGod": "God restores through community; He gives life and lets us share the unwrapping.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

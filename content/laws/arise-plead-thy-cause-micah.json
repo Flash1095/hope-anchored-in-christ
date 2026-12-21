@@ -1,6 +1,6 @@
 {
  "Command": "Arise, Plead Thy Cause",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God summoned Micah to plead His case before the mountains, with creation itself as witness against Israel.",
  "Commandment": "\"Arise, contend thou before the mountains, and let the hills hear thy voice\" (Micah 6:1).",
  "Scripture": "Micah 6:1-8",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To convict Israel of ingratitude and define what God actually requires of His people.",
  "Fulfillment": "Micah's words were remembered generations later when Jeremiah's life was spared by elders quoting him. The requirement stands, fulfilled in lives transformed by Christ.",
- "RevealsAboutGod": "God cannot be bought with offerings. He wants justice, mercy, and humble fellowship with Himself."
+ "RevealsAboutGod": "God cannot be bought with offerings. He wants justice, mercy, and humble fellowship with Himself.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

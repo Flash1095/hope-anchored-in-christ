@@ -1,6 +1,6 @@
 {
  "Command": "Take Apollos Aside and Expound the Way",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Apollos, an eloquent Alexandrian who knew only John's baptism, was taken aside by Priscilla and Aquila, who expounded the way of God to him more perfectly.",
  "Commandment": "\"Whom when Aquila and Priscilla had heard, they took him unto them, and expounded unto him the way of God more perfectly\" (Acts 18:26).",
  "Scripture": "Acts 18:24-28",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To complete Apollos's understanding so he could preach Christ in fullness.",
  "Fulfillment": "Apollos went to Achaia with the brethren's letter, helped believers greatly, and publicly showed from Scripture that Jesus was Christ.",
- "RevealsAboutGod": "God uses ordinary, well-taught believers to shape gifted ones. He honours humility that can still learn."
+ "RevealsAboutGod": "God uses ordinary, well-taught believers to shape gifted ones. He honours humility that can still learn.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

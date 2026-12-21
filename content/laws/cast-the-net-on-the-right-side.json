@@ -1,6 +1,6 @@
 {
  "Command": "Cast the Net on the Right Side",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After a night of catching nothing, the risen Jesus told the disciples to cast their net on the right side of the boat, and they hauled in 153 large fish.",
  "Commandment": "\"Cast the net on the right side of the ship, and ye shall find\" (John 21:6).",
  "Scripture": "John 21:1-14",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To reveal the risen Jesus to His disciples and to show them that fruit comes from obeying His word.",
  "Fulfillment": "They cast the net and could not draw it in for the multitude of fish, yet the net did not break. John recognised the Lord, Peter swam to shore, and Jesus fed them all — an echo of their first call, when a full net had first told Peter who Jesus was.",
- "RevealsAboutGod": "God meets His people in ordinary work and ordinary failure. He provides, and He does it in a way that leaves no doubt whose hand it was."
+ "RevealsAboutGod": "God meets His people in ordinary work and ordinary failure. He provides, and He does it in a way that leaves no doubt whose hand it was.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

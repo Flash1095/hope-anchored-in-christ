@@ -1,6 +1,6 @@
 {
  "Command": "Return to Your Kindred",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Jacob after twenty years with Laban: return to the land of his fathers and his kindred.",
  "Commandment": "Return unto the land of thy fathers, and to thy kindred; and I will be with thee.",
  "Scripture": "Genesis 31:3; Genesis 31:13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was bringing Jacob home after twenty years with Laban, back to the land of his fathers, with the promise: I will be with thee.",
  "Fulfillment": "Jacob obeyed, Laban pursued, and God restrained Laban in a dream so the parting ended in covenant instead of violence (Genesis 31:24, 43-54). Jacob came back into the land a wealthy man with twelve sons in the making — the family of Israel.",
- "RevealsAboutGod": "God remembers His exiles and sets the time of their return. He protects His people on the road home, even speaking to the man pursuing them."
+ "RevealsAboutGod": "God remembers His exiles and sets the time of their return. He protects His people on the road home, even speaking to the man pursuing them.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

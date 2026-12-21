@@ -1,6 +1,6 @@
 {
  "Command": "Build the Temple — Solomon",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Solomon carried out David's charge and God's promise by building the temple in Jerusalem, then dedicated it with prayer as the house where God's name would dwell.",
  "Commandment": "Build a house for the name of the LORD God of Israel, as God promised David: your son whom I will set on your throne shall build the house for My name.",
  "Scripture": "1 Kings 5:5; 1 Kings 6-8",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "Solomon was to build and dedicate a house for the LORD in Jerusalem according to God's promise to David.",
  "Fulfillment": "After seven years of building, the ark was brought in, the glory of the LORD filled the house so the priests could not stand to minister, and Solomon prayed his great dedication prayer. Centuries later the temple was destroyed and rebuilt, and Jesus finally identified Himself as the true temple raised in three days.",
- "RevealsAboutGod": "God keeps His promises across generations and condescends to dwell among His people, while remaining far greater than any house built for Him."
+ "RevealsAboutGod": "God keeps His promises across generations and condescends to dwell among His people, while remaining far greater than any house built for Him.",
+ "Subcategory": "End-goal commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

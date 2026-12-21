@@ -1,6 +1,6 @@
 {
  "Command": "Eat the second Passover lamb",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "At the second Passover, the lamb is eaten roast with unleavened bread and bitter herbs, keeping all the ordinances of the Passover.",
  "Commandment": "Eat the second Passover lamb roast with fire, with unleavened bread and bitter herbs.",
  "Scripture": "Numbers 9:11",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the men defiled by a dead body asked why they should be kept back from offering the LORD's offering — and God answered with a second date, not a refusal (Numbers 9:6-11).",
  "Function": "At the second Passover, the lamb was eaten roast with unleavened bread and bitter herbs, keeping all the ordinances of the Passover — a ceremonial law of the second meal. Its goal was to give the delayed keeper the whole Passover, not a thinner version: the same lamb, the same bread, the same herbs, a month later. It did not address a particular evil; its work was mercy and remembrance, not restraint. The second date kept no one excluded for a year, and the meal was the same meal.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Dietary laws",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

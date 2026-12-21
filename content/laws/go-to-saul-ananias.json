@@ -1,6 +1,6 @@
 {
  "Command": "Go to Saul",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "The Lord sent a disciple named Ananias in Damascus to lay hands on Saul of Tarsus, the persecutor who had been blinded on the road.",
  "Commandment": "\"Arise, and go into the street which is called Straight, and enquire in the house of Judas for one called Saul, of Tarsus\" (Acts 9:11).",
  "Scripture": "Acts 9:10-19",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "That Saul would regain his sight, be filled with the Holy Spirit, and be received as a brother in Christ.",
  "Fulfillment": "Ananias went, laid hands on Saul, and immediately something like scales fell from his eyes; Saul was baptized and began preaching Christ in Damascus (Acts 9:17-20).",
- "RevealsAboutGod": "God can turn a persecutor into an apostle, and He often uses ordinary, frightened people to do it."
+ "RevealsAboutGod": "God can turn a persecutor into an apostle, and He often uses ordinary, frightened people to do it.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

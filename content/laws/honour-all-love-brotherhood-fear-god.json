@@ -1,6 +1,6 @@
 {
  "Command": "Honour All People; Love the Brotherhood; Fear God",
- "Category": "Apostolic Commands (the early church)",
+ "Category": "Apostolic and Church Commands",
  "Summary": "Peter's honour command: honour all men, love the brotherhood, fear God, honour the king.",
  "Commandment": "Honour all men. Love the brotherhood. Fear God. Honour the king.",
  "Scripture": "1 Peter 2:17",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: to order honour rightly — wide to all, deep to the church, highest to God.",
  "Function": "Honour has an order: wide to all, deep to the church, highest to God. This comes from the apostles, not from Sinai, so the old threefold division does not apply to it. Its goal, on the TRADITIONAL reading, was to order honour rightly — honour all men, love the brotherhood, fear God, honour the king. The evil it addressed was honour misplaced: contempt for outsiders, coldness to brethren, or fear given to men that belongs to God. It restrained that evil by the order itself, naming each honour in its place.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "The church",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Tarry Seven Days in Gilgal",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Samuel told the newly anointed Saul to wait seven days at Gilgal until Samuel came to offer sacrifice and show him what to do. When the Philistines gathered and his men scattered, Saul offered the sacrifice himself, and Samuel told him his kingdom would not continue.",
  "Commandment": "\"And thou shalt go down before me to Gilgal; and, behold, I will come down unto thee, to offer burnt offerings, and to sacrifice sacrifices of peace offerings: seven days shalt thou tarry, till I come to thee, and shew thee what thou shalt do.\" (1 Samuel 10:8)",
  "Scripture": "1 Samuel 10:8; 13:8-14",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "Saul was to wait for Samuel, receive direction, and begin his reign by trusting God's order instead of his own urgency.",
  "Fulfillment": "Saul waited most of the time, then offered the burnt offering himself just before Samuel arrived. Samuel rebuked him and declared that his kingdom would not continue, and that God had sought a man after His own heart — pointing ahead to David.",
- "RevealsAboutGod": "God values obedience over urgency, and He reveals a leader's heart by making him wait rather than by letting him force the moment."
+ "RevealsAboutGod": "God values obedience over urgency, and He reveals a leader's heart by making him wait rather than by letting him force the moment.",
+ "Subcategory": "End-goal commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

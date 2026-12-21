@@ -1,6 +1,6 @@
 {
  "Command": "Do not profane your daughter by making her a prostitute",
- "Category": "Moral Law (for all time)",
+ "Category": "Moral Laws",
  "Summary": "Leviticus 19:29 forbids a father from profaning his daughter by making her a harlot, 'lest the land fall to whoredom, and the land become full of wickedness.' The daughter's body is not her father's to trade.",
  "Commandment": "Do not profane your daughter by making her a prostitute.",
  "Scripture": "Leviticus 19:29",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: lest the land fall to whoredom, and the land become full of wickedness (Leviticus 19:29).",
  "Function": "The Law here is moral through and through: it calls for a certain kind of person. Leviticus 19:29 forbids a father from profaning his daughter by making her a harlot. Scripture gives the reason: lest the land fall to whoredom, and the land become full of wickedness. The wrong was met head-on. The command protects daughters from being used by their own households, and warns that private exploitation corrupts the whole land.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Marriage and family",
+ "Period": "Mosaic period",
+ "Audience": "Everyone",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Do Not Bear False Witness",
- "Category": "The Ten Commandments",
+ "Category": "Moral Laws",
  "Summary": "The ninth commandment: truth must be told, especially where another person's name and standing are at stake.",
  "Commandment": "Do not testify falsely against another person.",
  "Scripture": "Exodus 20:16; Deuteronomy 5:20; John 8:44",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To protect a neighbor's name and the integrity of justice; false testimony corrupts both.",
  "Function": "Truth matters most where another person's name is at stake. This ninth of the Ten Words is foundational moral law, traditionally classed moral, binding in every age. Its goal was to protect a neighbour's reputation and the integrity of justice, since false testimony corrupts both. The evil it addressed was lying about another — destroying a name, perverting a judgment. It restrained that evil by making truthful testimony a duty, and Jesus sets the contrast starkly: he calls the devil the father of lies.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "The Ten Commandments",
+ "Period": "Mosaic period",
+ "Audience": "Everyone",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

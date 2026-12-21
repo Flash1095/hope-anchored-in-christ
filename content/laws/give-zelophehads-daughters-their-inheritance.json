@@ -1,6 +1,6 @@
 {
  "Command": "Give Zelophehad's Daughters Their Inheritance",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When Zelophehad's five daughters asked for their father's inheritance since he had no sons, God told Moses their claim was right and to give them a possession.",
  "Commandment": "\"The daughters of Zelophehad speak right: thou shalt surely give them a possession of an inheritance among their father's brethren\" (Numbers 27:7).",
  "Scripture": "Numbers 27:1-11; Numbers 36",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give Zelophehad's daughters their father's inheritance and establish a just rule for Israel.",
  "Fulfillment": "The ruling stood, with the later provision that they marry within their tribe; in Joshua's day they received their inheritance in Manasseh.",
- "RevealsAboutGod": "God hears the overlooked and judges righteously. His law is not a blunt instrument; it makes room for the just case."
+ "RevealsAboutGod": "God hears the overlooked and judges righteously. His law is not a blunt instrument; it makes room for the just case.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

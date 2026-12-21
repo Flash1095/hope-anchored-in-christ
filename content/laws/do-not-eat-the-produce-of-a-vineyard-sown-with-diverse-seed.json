@@ -1,6 +1,6 @@
 {
  "Command": "Do not eat the produce of a vineyard sown with diverse seed",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "The produce of a vineyard sown with diverse seed is forfeited: it must not be eaten, for the whole is defiled by the mixture.",
  "Commandment": "Do not eat the produce of a vineyard sown with diverse seed.",
  "Scripture": "Deuteronomy 22:9",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: no reason is stated in Scripture; the law is classed among the chukim, statutes whose reason is not given. Deuteronomy 22:9 adds a consequence — the fruit is forfeited — but not a reason.",
  "Function": "The civil courts knew this one: a working rule for judges and neighbours. The produce of a vineyard sown with diverse seed is forfeited: it must not be eaten. TRADITIONAL reading: no reason is stated in Scripture; the law is classed among the chukim, statutes whose reason is not given. No particular evil is named here; its work was keeping kinds distinct and marking God's people apart, not restraint. The prohibition comes without a stated reason, and I will not invent one.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Agriculture and land",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

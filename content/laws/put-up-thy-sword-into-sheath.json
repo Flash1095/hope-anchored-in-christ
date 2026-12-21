@@ -1,6 +1,6 @@
 {
  "Command": "Put Up Thy Sword Into the Sheath",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When Peter struck the high priest's servant, Jesus healed the ear and ordered the sword away, accepting the cup.",
  "Commandment": "\"Put up thy sword into the sheath: the cup which my Father hath given me, shall I not drink it?\" (John 18:11).",
  "Scripture": "John 18:10-11; Matthew 26:51-54",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To stop violent defence and accept the Father's cup.",
  "Fulfillment": "The sword was sheathed, the servant healed, and Jesus was led away as foretold.",
- "RevealsAboutGod": "God's plan needs no human sword; His Son drinks the cup willingly."
+ "RevealsAboutGod": "God's plan needs no human sword; His Son drinks the cup willingly.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory; Prophetic / foreshadowing Christ; Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Do not charge interest to a brother",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "A lender must not charge interest — usury — to a fellow Israelite, above all to the poor man who borrows out of need.",
  "Commandment": "Do not charge interest to a brother.",
  "Scripture": "Exodus 22:25",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To make wrongs right and to protect the poor: a brother's need was not an occasion for profit.",
  "Function": "A lender must not charge interest — usury — to a fellow Israelite. Put this with the civil laws: it is about how people treat each other under one government. It set out to make wrongs right and to protect the poor: a brother's need was not an occasion for profit. That is the fence it built. Lending to a brother in need was help, not business: profit from a brother's poverty was forbidden.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Debt, lending and economics",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "A judge shall not base his opinion on another judge's opinion",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "A judge must not form his opinion merely by following another judge's opinion; each judge judges on the evidence before him.",
  "Commandment": "A judge shall not base his opinion on another judge's opinion.",
  "Scripture": "Exodus 23:2",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: the multitude can carry a court away from the truth, and the law guards the lone witness and the unpopular party against that pressure. Scripture states the prohibition without a separate reason (Exodus 23:2).",
  "Function": "Government, not worship — the Law acting as Israel's civil code. A judge must not form his opinion merely by following another judge's opinion. TRADITIONAL reading: the multitude can carry a court away from the truth, and the law guards the lone witness and the unpopular party against that pressure. That is the Law keeping the wrong in check. Deference is not judgment. No separate reason is stated, and I will not invent one.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Judicial procedures and evidence",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Role-specific"
 }

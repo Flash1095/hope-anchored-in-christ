@@ -1,6 +1,6 @@
 {
  "Command": "Give a bill of divorce when sending a wife away",
- "Category": "Moral Law (for all time)",
+ "Category": "Moral Laws",
  "Summary": "Deuteronomy 24:1 requires a written bill of divorcement when a man sends his wife away: 'then let him write her a bill of divorcement, and give it in her hand, and send her out of his house.' The document protects the woman's standing to remarry.",
  "Commandment": "When sending a wife away, give her a bill of divorce in her hand.",
  "Scripture": "Deuteronomy 24:1",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To protect the weaker party at each family step (Deuteronomy 21-25). Debated: the divorce certificate is read by Jesus as concession to hardness of heart, not God's design (Matthew 19:8), and levirate marriage ended, while creation marriage itself is reaffirmed. The site does not settle a single duration for this cluster because its parts do not share one fate.",
  "Function": "Deuteronomy 24:1 requires a written bill of divorcement when a man sends his wife away. Classed with the moral laws: a duty of character as Israel knew it. It set out to protect the weaker party at each family step (Deuteronomy 21-25). It set the duty where it could be kept. The protection aimed at — a dismissed wife with a document, not a word — is plain.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Marriage and family",
+ "Period": "Mosaic period",
+ "Audience": "Everyone",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Protective / regulatory; Role-specific"
 }

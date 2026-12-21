@@ -1,6 +1,6 @@
 {
  "Command": "Set a Watch Against Them",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "As enemies plot to attack Jerusalem and stop the wall, Nehemiah prays and posts a guard day and night, then arms the builders and tells them to remember the Lord and fight for their families.",
  "Commandment": "\"Nevertheless we made our prayer unto our God, and set a watch against them day and night, because of them.\" (Nehemiah 4:9, KJV); \"Be not ye afraid of them: remember the Lord, which is great and terrible, and fight for your brethren, your sons, and your daughters, your wives, and your houses.\" (Nehemiah 4:14, KJV)",
  "Scripture": "Nehemiah 4:7-9, 14",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "A guard was to be posted against the enemies day and night so the builders would not be caught unprepared.",
  "Fulfillment": "God brought the enemies' counsel to nothing, the people returned to the wall, and the work continued under guard until the wall was finished. The pattern echoes later calls to watch and pray, holding alertness and dependence together rather than choosing between them.",
- "RevealsAboutGod": "God frustrates the plots of those who oppose His work and protects His people, often through the very precautions He prompts them to take. Remembering who He is turns fear into courage."
+ "RevealsAboutGod": "God frustrates the plots of those who oppose His work and protects His people, often through the very precautions He prompts them to take. Remembering who He is turns fear into courage.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Return to Your Mistress",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "The angel's command to the runaway Hagar: return to Sarai and submit under her hands.",
  "Commandment": "Return to thy mistress, and submit thyself under her hands.",
  "Scripture": "Genesis 16:9",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was sending a runaway slave back under her mistress's hand, with a promise: her seed would be multiplied through Ishmael. It was redirection, not abandonment.",
  "Fulfillment": "Hagar returned and bore Ishmael, and she named the LORD who spoke to her: Thou God seest me (Genesis 16:13). The promise was kept — Ishmael became a great nation (Genesis 21:18) — and God heard the lad again in the wilderness when they were cast out.",
- "RevealsAboutGod": "God sees people the household overlooks, even a foreign slave girl in flight, and He speaks to them by name. His direction is not always escape; sometimes it is return, with a promise attached."
+ "RevealsAboutGod": "God sees people the household overlooks, even a foreign slave girl in flight, and He speaks to them by name. His direction is not always escape; sometimes it is return, with a promise attached.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

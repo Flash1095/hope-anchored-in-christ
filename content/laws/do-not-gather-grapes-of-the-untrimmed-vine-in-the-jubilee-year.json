@@ -1,6 +1,6 @@
 {
  "Command": "Do not gather grapes of the untrimmed vine in the Jubilee year",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "In the Jubilee year, the grapes of the untrimmed vine are not to be gathered as a harvest.",
  "Commandment": "Do not gather grapes of the untrimmed vine in the Jubilee year.",
  "Scripture": "Leviticus 25:11",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). In the Jubilee year, that purpose takes the form of leaving the untrimmed vine ungathered.",
  "Function": "In the Jubilee year, the grapes of the untrimmed vine are not to be gathered as a harvest. Plain civil law: the Law laying down how a community handles this case. What it wanted was to prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). No particular evil is named here; its work was rest, rhythm, and trust, not restraint.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Agriculture and land",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Appoint cities of refuge",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Three cities of refuge are set apart in the land, with roads prepared, so that a manslayer may flee there and live.",
  "Commandment": "Appoint cities of refuge.",
  "Scripture": "Deuteronomy 19:2",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To balance life's sacredness with intent: the unintentional killer fled to a city and stood trial, safe from vengeance (Numbers 35). Here that balance takes the form of cities appointed in advance.",
  "Function": "Here the Law works as Israel's civil code, ordering community life rather than temple worship. Three cities of refuge are set apart in the land, with roads prepared. It was meant to balance life's sacredness with intent: the unintentional killer fled to a city and stood trial, safe from vengeance (Numbers 35). The wrong was met where it lived. The cities belonged to Israel's land system and no longer function; the foresight they embody.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Agriculture and land",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Seal Not the Sayings of This Book",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Near the end of the vision, John was told not to seal up the sayings of the prophecy of Revelation, because the time is at hand.",
  "Commandment": "\"Seal not the sayings of the prophecy of this book: for the time is at hand\" (Revelation 22:10).",
  "Scripture": "Revelation 22:10",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To keep the prophecy of Revelation open and urgent for the churches, because the time is at hand.",
  "Fulfillment": "John left the book unsealed and sent it to the churches; it closes with Christ's promise to come quickly and the church's answer, Even so, come, Lord Jesus.",
- "RevealsAboutGod": "God gives His word to be opened and kept, not hidden away. He is coming soon, and He wants His people awake, worshipping Him alone."
+ "RevealsAboutGod": "God gives His word to be opened and kept, not hidden away. He is coming soon, and He wants His people awake, worshipping Him alone.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

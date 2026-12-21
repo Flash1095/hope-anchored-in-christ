@@ -1,6 +1,6 @@
 {
  "Command": "Give the Levites cities to dwell in",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "The children of Israel give to the Levites, from their inheritance, cities to dwell in, with suburbs for their cattle.",
  "Commandment": "Give the Levites cities to dwell in.",
  "Scripture": "Numbers 35:2",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: the Levites, who had no tribal territory, were provided for by cities throughout the tribes, so that ministry lived among the people rather than apart from them.",
  "Function": "The Law as civil government: setting the terms for neighbours dealing with each other. The children of Israel give to the Levites, from their inheritance, cities to dwell in, with suburbs for their cattle. TRADITIONAL reading: the Levites, who had no tribal territory, were provided for by cities throughout the tribes. The fence did real work. The tribe without a land inheritance received cities instead: forty-eight cities scattered through the tribes.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Property and inheritance",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Role-specific"
 }

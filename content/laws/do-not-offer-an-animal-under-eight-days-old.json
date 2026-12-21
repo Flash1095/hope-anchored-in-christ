@@ -1,6 +1,6 @@
 {
  "Command": "Do not offer an animal under eight days old",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Do not offer an animal under eight days old (Leviticus 22:27). A bullock, sheep, or goat had to remain seven days with its dam and might be offered only from the eighth day.",
  "Commandment": "Do not offer an animal under eight days old.",
  "Scripture": "Leviticus 22:27",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: the newborn remained seven days with its dam before it could be given, honouring the natural order God made.",
  "Function": "A bullock, sheep, or goat stayed seven days with its dam before it could be offered — a ceremonial law that honoured the natural order. Its goal, traditionally, was to let the newborn remain with its mother before it was given, honouring the order God made. It did not address a particular evil; its work was reverence and order, not restraint. The eighth day said the offering was taken in God's time, not snatched in haste.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

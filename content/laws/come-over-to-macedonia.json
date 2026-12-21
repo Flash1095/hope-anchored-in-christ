@@ -1,6 +1,6 @@
 {
  "Command": "Come Over to Macedonia",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "In a night vision at Troas, a man of Macedonia stood and pleaded with Paul: come over and help us.",
  "Commandment": "\"Come over into Macedonia, and help us\" (Acts 16:9).",
  "Scripture": "Acts 16:6-10",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To redirect Paul's mission into Macedonia and carry the gospel into Europe.",
  "Fulfillment": "Paul and his companions sailed at once, and at Philippi Lydia believed, a slave girl was freed, and a jailer and his household were baptised. The Philippian church became Paul's dear partner, supporting him for years, and Europe's first churches took root.",
- "RevealsAboutGod": "God guides by shutting some doors and opening others. His plans for the nations are bigger than our routes, and He calls people to specific places to help."
+ "RevealsAboutGod": "God guides by shutting some doors and opening others. His plans for the nations are bigger than our routes, and He calls people to specific places to help.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

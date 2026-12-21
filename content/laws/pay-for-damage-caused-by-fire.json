@@ -1,6 +1,6 @@
 {
  "Command": "Pay for damage caused by fire",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "If fire breaks out and catches thorns and consumes stacked grain or standing corn or the field, the one who kindled the fire makes restitution.",
  "Commandment": "Pay for damage caused by fire you kindled.",
  "Scripture": "Exodus 22:6",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To make wrongs right: the kindler of a fire repays the damage the fire causes.",
  "Function": "Civil through and through: the Law here is governing a community, not conducting worship. If fire breaks out and catches thorns and consumes stacked grain or standing corn or the field. Its goal was to make wrongs right: the kindler of a fire repays the damage the fire causes. The restraint worked this way. Fire spreads beyond the hand that lit it, and so does liability: the one who kindled it answers for all it consumes.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Restitution and compensation",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Protective / regulatory"
 }

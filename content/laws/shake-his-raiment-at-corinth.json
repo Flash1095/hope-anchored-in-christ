@@ -1,6 +1,6 @@
 {
  "Command": "Shake His Raiment at Corinth",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When Corinth's synagogue opposed and blasphemed, Paul shook his raiment and declared their blood on their own heads, then turned to the Gentiles.",
  "Commandment": "\"Your blood be upon your own heads; I am clean: from henceforth I will go unto the Gentiles\" (Acts 18:6).",
  "Scripture": "Acts 18:5-8",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To mark the synagogue's refusal and free Paul to preach to Corinth's Gentiles.",
  "Fulfillment": "Paul moved to Justus's house, Crispus believed, and many Corinthians hearing believed and were baptized; Paul stayed a year and six months teaching.",
- "RevealsAboutGod": "God holds hearers responsible for light refused, and He has people prepared in places that look closed."
+ "RevealsAboutGod": "God holds hearers responsible for light refused, and He has people prepared in places that look closed.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

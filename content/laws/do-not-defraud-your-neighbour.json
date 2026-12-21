@@ -1,6 +1,6 @@
 {
  "Command": "Do not defraud your neighbour",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Do not defraud your neighbour: no taking by deceit what honest dealing would not give.",
  "Commandment": "Do not defraud your neighbour.",
  "Scripture": "Leviticus 19:13",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Deuteronomy states the ground: the laborer depends on the day's pay (Deuteronomy 24:15); James warns withheld wages cry out (James 5:4). Here that ground forbids defrauding a neighbour.",
  "Function": "Do not defraud your neighbour: no taking by deceit what honest dealing would not give. This is community law, not temple law: it tells Israel how to live together justly. Deuteronomy states the ground: the laborer depends on the day's pay; James warns withheld wages cry out. That line held in practice. Fraud is theft with a plausible face — the short measure, the false account, the withheld due.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Kingship and government",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Role-specific"
 }

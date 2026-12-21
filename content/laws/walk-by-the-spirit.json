@@ -1,6 +1,6 @@
 {
  "Command": "Walk by the Spirit",
- "Category": "Apostolic Commands (the early church)",
+ "Category": "Apostolic and Church Commands",
  "Summary": "Paul's central command for Christian conduct: live by the Spirit's leading, and the works of the flesh lose their power.",
  "Commandment": "Walk by the Spirit, and you will not gratify the desires of the flesh; bear the Spirit's fruit instead.",
  "Scripture": "Galatians 5:16-25; Romans 8:1-17",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "The Spirit produces the character the Law aimed at but could not (Galatians 5:22-25).",
  "Function": "The fruit of the Spirit is the character the Law aimed at but could not produce. From the apostles rather than from Moses: the threefold division does not sort it. Its goal was life by the Spirit's leading, so the works of the flesh lose their power. The evil it addressed was the flesh — its works listed plainly in Galatians 5 — ruling a life the Law could only condemn. It restrained that evil by the walk itself: walk in the Spirit, and ye shall not fulfil the lust of the flesh.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Christian conduct",
+ "Period": "Apostolic period",
+ "Audience": "The church",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

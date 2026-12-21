@@ -1,6 +1,6 @@
 {
  "Command": "Ask of the Egyptians Jewels and Raiment",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Israel that as they left Egypt, every woman should ask her Egyptian neighbour for jewels of silver, jewels of gold, and clothing, so they would not go out empty.",
  "Commandment": "\"Every woman shall borrow of her neighbour... jewels of silver, and jewels of gold, and raiment: and ye shall put them upon your sons, and upon your daughters; and ye shall spoil the Egyptians\" (Exodus 3:22).",
  "Scripture": "Exodus 3:21-22; Exodus 11:2-3; Exodus 12:35-36",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To repay Israel for generations of slavery and send them out of Egypt with great substance.",
  "Fulfillment": "Israel asked and received silver, gold, and clothing; the Egyptians urged them out, and they spoiled the Egyptians as God had said.",
- "RevealsAboutGod": "God keeps accounts that men forget. He repays injustice, gives His people favour with their enemies, and turns spoil into provision."
+ "RevealsAboutGod": "God keeps accounts that men forget. He repays injustice, gives His people favour with their enemies, and turns spoil into provision.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

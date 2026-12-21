@@ -1,6 +1,6 @@
 {
  "Command": "Do not sell land permanently",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "The land must not be sold permanently, for the land is God's: sales were leases until Jubilee, not alienations for ever.",
  "Commandment": "Do not sell land permanently.",
  "Scripture": "Leviticus 25:23",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). Here that purpose takes the form of the land itself: it is God's, and no sale alienates it for ever.",
  "Function": "A civil law: it governed life together in Israel — courts, property, neighbours — not worship. The land must not be sold permanently, for the land is God's: sales were leases until Jubilee. It was meant to prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). The Law put teeth behind the duty. Because the land belonged to God and was apportioned to families, no sale could cut a family off from it for ever.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Foreigners and immigration",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

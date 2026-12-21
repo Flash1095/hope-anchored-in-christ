@@ -1,6 +1,6 @@
 {
  "Command": "Wait in Jerusalem for the Promise",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After His resurrection, Jesus commanded His disciples not to leave Jerusalem but to wait there for the promise of the Father, the baptism with the Holy Spirit, before beginning their witness.",
  "Commandment": "\"Wait for the promise of the Father\" (Acts 1:4); \"ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me\" (Acts 1:8).",
  "Scripture": "Acts 1:4-8",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To keep the disciples together in Jerusalem until the Holy Spirit came and empowered them for their witness.",
  "Fulfillment": "The disciples waited and prayed together, and at Pentecost the Holy Spirit fell on them, and they began witnessing in Jerusalem just as Jesus had promised.",
- "RevealsAboutGod": "God keeps His promises on His own schedule and equips His people before He sends them. He does not ask us to do His work in our own power."
+ "RevealsAboutGod": "God keeps His promises on His own schedule and equips His people before He sends them. He does not ask us to do His work in our own power.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

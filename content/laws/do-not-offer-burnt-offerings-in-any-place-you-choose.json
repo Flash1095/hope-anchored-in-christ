@@ -1,6 +1,6 @@
 {
  "Command": "Do not offer burnt offerings in any place you choose",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Do not offer burnt offerings in any place you choose (Deuteronomy 12:13). Burnt offerings might be offered only in the place the LORD chose, not in every place that seemed right.",
  "Commandment": "Do not offer burnt offerings in any place you choose.",
  "Scripture": "Deuteronomy 12:13",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: offerings belonged in the place the LORD chose to put his name, lest worship fragment into every high place (Deuteronomy 12:13-14).",
  "Function": "Burnt offerings might be offered only in the place the LORD chose, not in every place that seemed right — a ceremonial law of one altar. Its goal was to keep worship from fragmenting into every high place, the offerings gathered where God put his name. The evil was private altars, each man offering where he pleased and worship scattering with him. It restrained that by the ban: not in any place you choose, but in the place the LORD chose, and the nation worshipped together.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

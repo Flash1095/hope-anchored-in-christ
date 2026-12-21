@@ -1,6 +1,6 @@
 {
  "Command": "Judge your neighbour righteously",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Judge your neighbour in righteousness: the verdict follows the truth of the cause, not the standing of the parties.",
  "Commandment": "Judge your neighbour righteously.",
  "Scripture": "Leviticus 19:15",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: righteous judgment weighs the cause itself, with neither fear nor favour toward the parties.",
  "Function": "Civil, not ceremonial: a rule for courts and neighbours. Judge your neighbour in righteousness: the verdict follows the truth of the cause, not the standing of the parties. TRADITIONAL reading: righteous judgment weighs the cause itself, with neither fear nor favour toward the parties. The wrong was met head-on. Righteous judgment is the positive side of impartiality — not merely refusing bribes and favour, but actively weighing the cause aright.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Judicial procedures and evidence",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Do Not Move Your Neighbour's Landmark",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Thou shalt not remove thy neighbour's landmark, which they of old time have set in thine inheritance. This is the boundary-stone law, distinct from the live Inheritance row, whose Numbers and Deuteronomy 21 ranges do not include Deuteronomy 19:14.",
  "Commandment": "Do not remove your neighbour's ancient landmark in the inheritance God has given.",
  "Scripture": "Deuteronomy 19:14",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: the landmark is the inherited boundary set by former generations, and moving it steals land by stealth. Scripture states the prohibition without a separate reason (Deuteronomy 19:14).",
  "Function": "Not worship but government: the Law acting as Israel's civil code. Thou shalt not remove thy neighbour's landmark, which they of old time have set in thine inheritance. TRADITIONAL reading: the landmark is the inherited boundary set by former generations, and moving it steals land by stealth. Boundaries are property made visible: moving one is theft that no one can see at once, because the field itself looks unchanged. No separate reason is stated, and I will not invent one.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Criminal laws and punishments",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

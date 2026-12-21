@@ -1,6 +1,6 @@
 {
  "Command": "Buy the Field at Anathoth",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "While imprisoned during Babylon's siege of Jerusalem, Jeremiah obeyed God by buying his cousin Hanamel's field at Anathoth, weighing out seventeen shekels of silver and sealing the deed in a clay jar.",
  "Commandment": "\"Buy thee my field that is in Anathoth: for the right of redemption is thine to buy it\" (Jeremiah 32:7); and God confirmed, \"Buy the field for money, and take witnesses\" (Jeremiah 32:25).",
  "Scripture": "Jeremiah 32",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give Judah a visible, costly pledge that God would restore His people to the land after the exile.",
  "Fulfillment": "Jeremiah bought the field, sealed the deed, and stored it in an earthen vessel as commanded; generations later the exiles returned, and fields in the land were bought and sold again.",
- "RevealsAboutGod": "God's judgment is never His last word over His people. He prepares restoration in the middle of ruin and asks His servants to trust His future before they can see it."
+ "RevealsAboutGod": "God's judgment is never His last word over His people. He prepares restoration in the middle of ruin and asks His servants to trust His future before they can see it.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

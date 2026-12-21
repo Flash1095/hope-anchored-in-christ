@@ -1,6 +1,6 @@
 {
  "Command": "Tabitha, Arise",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Joppa, Peter knelt and prayed beside the body of Tabitha, a disciple full of good works, then said, \"Tabitha, arise,\" and she opened her eyes.",
  "Commandment": "\"But Peter put them all forth, and kneeled down, and prayed; and turning him to the body said, Tabitha, arise\" (Acts 9:40).",
  "Scripture": "Acts 9:36-42",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To restore Tabitha to the widows who loved her and lead many in Joppa to believe.",
  "Fulfillment": "She opened her eyes, sat up, and Peter presented her alive to the saints and widows; many believed in the Lord.",
- "RevealsAboutGod": "God sees the coats sewn in secret. No act of love done in His name is small to Him."
+ "RevealsAboutGod": "God sees the coats sewn in secret. No act of love done in His name is small to Him.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

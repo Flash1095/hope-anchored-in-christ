@@ -1,6 +1,6 @@
 {
  "Command": "Eat Freely, But Not of the Tree",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "In Eden God gave Adam every tree of the garden for food, with one clear exception: the tree of the knowledge of good and evil.",
  "Commandment": "\"Of every tree of the garden thou mayest freely eat: But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die\" (Genesis 2:16-17).",
  "Scripture": "Genesis 2:15-17; Genesis 3:1-7",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give Adam real freedom with a real boundary, and to test whether he would trust God's word.",
  "Fulfillment": "Adam and Eve ate of the forbidden tree, death entered the world, and they were driven from the garden. God then promised a coming seed who would crush the serpent.",
- "RevealsAboutGod": "God is generous and truthful. He gives freely, warns plainly, and means exactly what He says about both life and death."
+ "RevealsAboutGod": "God is generous and truthful. He gives freely, warns plainly, and means exactly what He says about both life and death.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

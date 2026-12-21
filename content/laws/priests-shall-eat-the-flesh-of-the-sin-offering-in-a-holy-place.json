@@ -1,6 +1,6 @@
 {
  "Command": "Priests shall eat the flesh of the sin offering in a holy place",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Priests shall eat the flesh of the sin offering in a holy place (Leviticus 6:26). The priest who offered the sin offering ate its flesh in the holy place, in the court of the tabernacle.",
  "Commandment": "Priests shall eat the flesh of the sin offering in a holy place, as prescribed in Leviticus 6:26.",
  "Scripture": "Leviticus 6:26",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To provide atonement, thanksgiving, and fellowship under the old covenant. Hebrews teaches these pointed forward to Christ's once-for-all offering (Hebrews 10:1-14), so the system ceased.",
  "Function": "The priest who offered the sin offering ate its flesh in the holy place, in the court of the tabernacle — a ceremonial law about holy food. Its goal was to keep the sin offering's flesh within the sanctuary, eaten by the priest who bore the people's guilt in the rite. It did not address a particular evil; its work was order in worship, not restraint. The holy meal stayed in the holy place, and the priest's portion was part of the atonement's work.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

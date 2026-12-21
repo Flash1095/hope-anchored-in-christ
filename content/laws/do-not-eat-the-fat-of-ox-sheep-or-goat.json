@@ -1,6 +1,6 @@
 {
  "Command": "Do not eat the fat of ox, sheep, or goat",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The fat of ox, sheep, or goat — the fat belonging to the LORD's offerings — may not be eaten, in any dwelling.",
  "Commandment": "Do not eat the fat of ox, of sheep, or of goat.",
  "Scripture": "Leviticus 7:23",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To provide atonement, thanksgiving, and fellowship under the old covenant. Hebrews teaches these pointed forward to Christ's once-for-all offering (Hebrews 10:1-14), so the system ceased.",
  "Function": "The fat was the LORD's portion on the altar, and that reservation is what makes this ceremonial: a rule about God's share. Its goal was to teach Israel that the best belonged to God — the fat burned to him, not eaten at the table. The evil was keeping for oneself what God had claimed, treating his portion as ordinary food. It restrained that by forbidding the fat outright, in any dwelling, so the best went up in smoke to God.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Leaven shall not be seen in your borders during Passover",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "During Unleavened Bread, no leaven may be seen anywhere within Israel's borders, not only in the house.",
  "Commandment": "Let no leaven be seen in all your borders during the seven days.",
  "Scripture": "Exodus 13:7",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the meal is eaten in haste on the night of deliverance from Egypt, ready to depart (Exodus 12:11).",
  "Function": "No leaven was to be seen anywhere inside Israel's borders, not just in the house — a ceremonial law that stretched the memorial across the whole land. Its goal was a clean break from leaven for the whole feast week, the entire people keeping the same remembrance together. No particular evil is in view here; its work was remembrance, not restraint. The wider boundary made the point plain: this was a nation's memory, not one household's habit.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

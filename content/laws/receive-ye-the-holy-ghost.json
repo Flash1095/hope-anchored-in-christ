@@ -1,6 +1,6 @@
 {
  "Command": "Receive Ye the Holy Ghost",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "On resurrection evening Jesus breathed on the disciples and told them to receive the Holy Ghost, sending them as the Father sent Him.",
  "Commandment": "\"Receive ye the Holy Ghost\" (John 20:22).",
  "Scripture": "John 20:19-23",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To commission the disciples and impart the Spirit for their mission.",
  "Fulfillment": "They received, waited for Pentecost, and preached with boldness to the nations.",
- "RevealsAboutGod": "God breathes new life into His people and sends them in His peace."
+ "RevealsAboutGod": "God breathes new life into His people and sends them in His peace.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Take No Wife",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God forbade Jeremiah to marry or have children in that place, as a sign of the coming desolation.",
  "Commandment": "\"Thou shalt not take thee a wife, neither shalt thou have sons or daughters in this place\" (Jeremiah 16:2).",
  "Scripture": "Jeremiah 16:1-13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To embody the coming desolation and spare Jeremiah the loss of a family in the fall of Jerusalem.",
  "Fulfillment": "Jeremiah remained unmarried, Jerusalem fell with the horrors described, and his lonely faithfulness became part of his witness to the exiles.",
- "RevealsAboutGod": "God sometimes asks costly obedience, and He does not ask it carelessly. He sees the price His servants pay."
+ "RevealsAboutGod": "God sometimes asks costly obedience, and He does not ask it carelessly. He sees the price His servants pay.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific; Covenantal"
 }

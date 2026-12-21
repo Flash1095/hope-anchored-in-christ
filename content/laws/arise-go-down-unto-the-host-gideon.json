@@ -1,6 +1,6 @@
 {
  "Command": "Arise, Go Down Unto the Host",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "On the night before the battle, God told Gideon to go down into the Midianite camp, where Gideon overheard a man telling a dream that confirmed God had delivered Midian into his hand.",
  "Commandment": "\"Arise, get thee down unto the host; for I have delivered it into thine hand. But if thou fear to go down, go thou with Phurah thy servant down to the host\" (Judges 7:9-10).",
  "Scripture": "Judges 7:9-15",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To strengthen Gideon's hands by letting him hear, from the enemy's own mouth, that God had delivered Midian into his hand.",
  "Fulfillment": "Gideon went down with Phurah, heard the dream and its interpretation, worshipped, and returned to the camp saying, Arise, for the LORD hath delivered into your hand the host of Midian. That night the three hundred blew their trumpets and broke their pitchers, and the LORD set every man's sword against his fellow until Midian fled.",
- "RevealsAboutGod": "God knows His servants' fears by name and meets them with patience, not contempt. He can put the confirmation a man needs in the mouth of his enemy."
+ "RevealsAboutGod": "God knows His servants' fears by name and meets them with patience, not contempt. He can put the confirmation a man needs in the mouth of his enemy.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

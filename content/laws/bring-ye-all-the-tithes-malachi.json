@@ -1,6 +1,6 @@
 {
  "Command": "Bring Ye All the Tithes",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Through Malachi, God challenged a robbing nation to bring the full tithe and prove Him.",
  "Commandment": "\"Bring ye all the tithes into the storehouse... and prove me now herewith\" (Malachi 3:10).",
  "Scripture": "Malachi 3:7-12",
@@ -18,5 +18,10 @@
  "Duration": "Until fulfilled",
  "Goal": "To call a withholding nation back to covenant faithfulness and trust in God's provision.",
  "Fulfillment": "The passage stands as God's rebuke and invitation to that generation; its principle of honouring God first with our substance carries into New Testament cheerful giving.",
- "RevealsAboutGod": "God owns everything and needs nothing, yet He invites His people to trust Him with their first and best."
+ "RevealsAboutGod": "God owns everything and needs nothing, yet He invites His people to trust Him with their first and best.",
+ "Subcategory": "General",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

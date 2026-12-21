@@ -1,6 +1,6 @@
 {
  "Command": "Make Bread on Dung",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Ezekiel to bake his siege-ration bread over cow dung, picturing the defiled food Israel would eat in exile.",
  "Commandment": "\"Thou shalt bake it with dung that cometh out of man, in their sight\" (Ezekiel 4:12).",
  "Scripture": "Ezekiel 4:9-17",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To show the famine and defilement awaiting Jerusalem and the exiles, in the prophet's own daily bread.",
  "Fulfillment": "Jerusalem starved under siege until the walls fell, and the exiles ate unclean bread among the nations, as Hosea also foresaw. The sign was fulfilled in full.",
- "RevealsAboutGod": "God tells the truth about consequences in concrete terms, and He still listens when His servant pleads."
+ "RevealsAboutGod": "God tells the truth about consequences in concrete terms, and He still listens when His servant pleads.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

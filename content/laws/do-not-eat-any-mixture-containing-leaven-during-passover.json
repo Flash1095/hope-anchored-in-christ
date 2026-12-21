@@ -1,6 +1,6 @@
 {
  "Command": "Do not eat any mixture containing leaven during Passover",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "Nothing containing leaven — no leavened mixture of any kind — may be eaten during the Passover feast.",
  "Commandment": "Eat nothing containing leaven during the seven days of Unleavened Bread.",
  "Scripture": "Exodus 12:20",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the meal is eaten in haste on the night of deliverance from Egypt, ready to depart (Exodus 12:11).",
  "Function": "Nothing containing leaven — no leavened mixture of any kind — might be eaten during the Passover feast, a ceremonial law that closed every loophole. Its goal was to keep the leaven ban total: leaven was excluded not only as bread but in any mixture. No particular evil is in view here; its work was remembrance, not restraint. The rule said the break from Egypt was complete — no leaven hidden in a mixture, no trace of the old life kept for the feast.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

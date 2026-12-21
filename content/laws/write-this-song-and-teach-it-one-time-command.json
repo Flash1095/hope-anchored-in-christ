@@ -1,6 +1,6 @@
 {
  "Command": "Write This Song and Teach It",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Near his death, God told Moses to write a song and teach it to Israel, so it would stand as a witness when they later turned to other gods.",
  "Commandment": "\"Now therefore write ye this song for you, and teach it the children of Israel: put it in their mouths, that this song may be a witness for me against the children of Israel\" (Deuteronomy 31:19).",
  "Scripture": "Deuteronomy 31:14-30; Deuteronomy 32:1-47",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give Israel a lasting witness that would confront their future apostasy and remind them of God's ways.",
  "Fulfillment": "Moses wrote the song that same day, taught it to Israel, and spoke its words to the whole assembly before his death.",
- "RevealsAboutGod": "God knows His people, even their future failures, and He provides witness and warning ahead of time. He is the Rock whose work is perfect."
+ "RevealsAboutGod": "God knows His people, even their future failures, and He provides witness and warning ahead of time. He is the Rock whose work is perfect.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

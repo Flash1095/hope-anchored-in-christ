@@ -1,6 +1,6 @@
 {
  "Command": "Return Into the Land of Israel",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When Herod was dead, the angel told Joseph to bring the family back, for those who sought the child's life were dead.",
  "Commandment": "\"Arise, and take the young child and his mother, and go into the land of Israel: for they are dead which sought the young child's life\" (Matthew 2:20).",
  "Scripture": "Matthew 2:19-21",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To bring the Messiah home to Israel at the appointed time.",
  "Fulfillment": "Joseph returned with Mary and Jesus; the threat was buried with Herod.",
- "RevealsAboutGod": "God's warnings and God's all-clears both come in His time; He watches the whole road."
+ "RevealsAboutGod": "God's warnings and God's all-clears both come in His time; He watches the whole road.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "An ordinary priest shall not defile himself for the dead except close kin",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: An ordinary priest shall not defile himself for the dead except close kin (Leviticus 21:1). An ordinary priest might defile himself only for his nearest kin: mother, father, son, daughter, brother, and unmarried sister.",
  "Commandment": "An ordinary priest shall not defile himself for the dead except close kin.",
  "Scripture": "Leviticus 21:1",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: they shall be holy unto their God, and not profane the name of their God (Leviticus 21:6).",
  "Function": "An ordinary priest might defile himself only for his nearest kin — mother, father, son, daughter, brother, and unmarried sister — a ceremonial law of measured separation. Its goal was to hold the priest apart from death beyond the closest family, because he handled holy things and death defiled. The evil was the casual mixing of death and holiness, a priest carrying defilement into the sanctuary. It restrained that by drawing the line at near kin: grief had its place, but the holy things came first.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

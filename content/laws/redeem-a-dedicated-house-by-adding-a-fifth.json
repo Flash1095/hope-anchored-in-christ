@@ -1,6 +1,6 @@
 {
  "Command": "Redeem a dedicated house by adding a fifth",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Redeem a dedicated house by adding a fifth (Leviticus 27:15). One who redeemed a sanctified house paid the priest's valuation plus a fifth part.",
  "Commandment": "Redeem a dedicated house by adding a fifth, as prescribed in Leviticus 27:15.",
  "Scripture": "Leviticus 27:15",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: fixed valuations kept vows honest and public, preventing both evasion and extravagant self-pricing. Scripture states the scale without a separate reason (Leviticus 27:1-29).",
  "Function": "One who redeemed a sanctified house paid the priest's valuation plus a fifth part — a ceremonial law of the dedicated house. Its goal, traditionally, was to keep vows honest and public: the house given to God could be bought back, but only at a price above its value. The evil was the cheap buy-back, dedicating freely and redeeming cheaply. It restrained that by the extra fifth, so the dedication was weighed before it was made.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Take This Belt — Agabus",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Caesarea the prophet Agabus took Paul's belt, bound his own hands and feet with it, and declared that the Jews in Jerusalem would bind Paul the same way.",
  "Commandment": "\"Thus saith the Holy Ghost, So shall the Jews at Jerusalem bind the man that owneth this girdle\" (Acts 21:11).",
  "Scripture": "Acts 21:8-14",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To forewarn Paul and the church that arrest awaited him in Jerusalem, so they would face it as God's will.",
  "Fulfillment": "Paul went up to Jerusalem, was seized in the temple, and was bound with chains exactly as Agabus had pictured. His imprisonment carried the gospel before governors and kings, and eventually to Rome itself, just as God had promised him.",
- "RevealsAboutGod": "God tells His people the truth about cost and does not hide suffering from them. His will can include chains, and He is still in control inside them."
+ "RevealsAboutGod": "God tells His people the truth about cost and does not hide suffering from them. His will can include chains, and He is still in control inside them.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

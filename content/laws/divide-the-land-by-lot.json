@@ -1,6 +1,6 @@
 {
  "Command": "Divide the Land by Lot",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Before Israel crossed the Jordan, God told Moses how Canaan was to be shared out: larger tribes receiving more, smaller tribes less, and the actual portions settled by lot.",
  "Commandment": "\"And ye shall divide the land by lot for an inheritance among your families: and to the more ye shall give the more inheritance, and to the fewer ye shall give the less inheritance\" (Numbers 33:54).",
  "Scripture": "Numbers 26:52-56; Numbers 33:54",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give every tribe its inheritance in Canaan fairly, in proportion to its size, without favouritism or strife.",
  "Fulfillment": "After the conquest, Joshua and Eleazar divided the land by lot at Shiloh, tribe by tribe, as Moses had commanded. The command belonged to that one settlement of the land and was completed there.",
- "RevealsAboutGod": "God is orderly and just. He gives His people their portion Himself, and He does not leave His gifts to be fought over."
+ "RevealsAboutGod": "God is orderly and just. He gives His people their portion Himself, and He does not leave His gifts to be fought over.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

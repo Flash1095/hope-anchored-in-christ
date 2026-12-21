@@ -1,6 +1,6 @@
 {
  "Command": "Dwell in Gerar, Do Not Go to Egypt",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Isaac in famine: do not go down to Egypt; dwell in the land God would tell him of.",
  "Commandment": "Go not down into Egypt; dwell in the land which I shall tell thee of.",
  "Scripture": "Genesis 26:2-3",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was keeping Isaac in the promised land through famine, so the covenant made with Abraham would be established with him there rather than in Egypt.",
  "Fulfillment": "Isaac dwelt in Gerar, sowed in that land, and received in the same year an hundredfold (Genesis 26:6, 12). The promise was restated to him in full, and the wells he dug became the ground of his standing with the Philistines.",
- "RevealsAboutGod": "God's guidance is personal, not copied from the last generation: Abraham went down to Egypt in famine, Isaac was told to stay. He blesses obedience in the place He assigns, even when the place looks like the harder one."
+ "RevealsAboutGod": "God's guidance is personal, not copied from the last generation: Abraham went down to Egypt in famine, Isaac was told to stay. He blesses obedience in the place He assigns, even when the place looks like the harder one.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

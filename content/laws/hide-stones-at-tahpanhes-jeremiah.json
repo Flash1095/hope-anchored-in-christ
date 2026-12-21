@@ -1,6 +1,6 @@
 {
  "Command": "Hide Stones at Tahpanhes",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "In Egypt, God told Jeremiah to bury large stones in the brick pavement before Pharaoh's palace, where Nebuchadnezzar's throne would stand.",
  "Commandment": "\"Take great stones in thine hand, and hide them in the clay in the brickkiln... in Tahpanhes\" (Jeremiah 43:9).",
  "Scripture": "Jeremiah 43:8-13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To show the refugees that Egypt would not shelter them from the judgment they were fleeing.",
  "Fulfillment": "Nebuchadnezzar invaded Egypt as prophesied, and the refugees who trusted Pharaoh met the sword they had run from.",
- "RevealsAboutGod": "God's word reaches every hiding place. He is not outrun, and false refuges do not hold."
+ "RevealsAboutGod": "God's word reaches every hiding place. He is not outrun, and false refuges do not hold.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Return to the Land of Thy Fathers — Jacob",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After twenty years serving Laban in Padanaram, God told Jacob to return to the land of his fathers and kindred, promising to be with him.",
  "Commandment": "\"Return unto the land of thy fathers, and to thy kindred; and I will be with thee\" (Genesis 31:3).",
  "Scripture": "Genesis 31:1-21",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To bring Jacob and his household back to Canaan and continue the covenant promise there.",
  "Fulfillment": "Jacob fled Laban, was overtaken and made a covenant with him, then journeyed on toward Esau and home, with God protecting him on the way.",
- "RevealsAboutGod": "God remembers His promises over decades and calls His people home at the right time. His presence goes with them into what they fear."
+ "RevealsAboutGod": "God remembers His promises over decades and calls His people home at the right time. His presence goes with them into what they fear.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

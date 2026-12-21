@@ -1,6 +1,6 @@
 {
  "Command": "Burn sacrifices left over past their eating time",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Burn sacrifices left over past their eating time (Leviticus 7:17). Flesh of a peace offering remaining on the third day was burned with fire.",
  "Commandment": "Burn sacrifices left over past their eating time, as prescribed in Leviticus 7:17.",
  "Scripture": "Leviticus 7:17",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To provide atonement, thanksgiving, and fellowship under the old covenant. Hebrews teaches these pointed forward to Christ's once-for-all offering (Hebrews 10:1-14), so the system ceased.",
  "Function": "Flesh of a peace offering remaining on the third day was burned with fire — a ceremonial law of the deadline. Its goal was to keep holy food inside its appointed time, the leftovers burned rather than eaten late or treated as common. The evil was the stale sacrifice, holy flesh kept past its day and eaten as if the time did not matter. It restrained that by the fire: what remained past the eating time was burned, and the holy meal was never stretched into an ordinary one.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

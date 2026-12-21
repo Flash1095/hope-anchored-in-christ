@@ -1,6 +1,6 @@
 {
  "Command": "Do not spread a false report",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "No one shall raise or spread a false report — neither inventing a lie nor carrying on a rumour he has not verified.",
  "Commandment": "Do not spread a false report.",
  "Scripture": "Exodus 23:1",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: truth is the foundation of just judgment, so a false report — invented or merely repeated — corrupts justice at its root.",
  "Function": "No one shall raise or spread a false report. A working rule the civil courts would have known: for judges and neighbours. TRADITIONAL reading — and I hold with it: truth is the foundation of just judgment, so a false report — invented or merely repeated — corrupts justice at its root. The Law answered practically. A false report wounds before it is checked, and in court it can condemn the innocent.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

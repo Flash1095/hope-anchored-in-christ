@@ -1,6 +1,6 @@
 {
  "Command": "Choose Life",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Standing before Israel on the edge of the promised land, Moses set life and death, blessing and cursing, before them and urged them to choose life by loving and obeying God.",
  "Commandment": "\"I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live\" (Deuteronomy 30:19).",
  "Scripture": "Deuteronomy 30:15-20",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To press Israel to choose loving obedience to God, so they and their children would live and dwell long in the land He swore to their fathers.",
  "Fulfillment": "Moses finished his charge, Joshua later renewed the same choice at Shechem, and Israel's history showed both roads taken in turn — blessing when they held fast to God, and cursing and exile when they turned to other gods.",
- "RevealsAboutGod": "God is not hiding the terms. He sets life before His people openly, urges them toward it, and honours the choice He calls them to make."
+ "RevealsAboutGod": "God is not hiding the terms. He sets life before His people openly, urges them toward it, and honours the choice He calls them to make.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

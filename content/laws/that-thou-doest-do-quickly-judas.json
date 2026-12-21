@@ -1,6 +1,6 @@
 {
  "Command": "That Thou Doest, Do Quickly — Judas",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At the last supper, knowing Judas' intent, Jesus told him to do quickly what he was about to do.",
  "Commandment": "\"That thou doest, do quickly\" (John 13:27).",
  "Scripture": "John 13:21-30",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To release the betrayal at God's appointed time.",
  "Fulfillment": "Judas betrayed Him with a kiss; Jesus was crucified and rose again, and Judas perished in remorse.",
- "RevealsAboutGod": "God rules even over treachery and turns it to salvation."
+ "RevealsAboutGod": "God rules even over treachery and turns it to salvation.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

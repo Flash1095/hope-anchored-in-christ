@@ -1,6 +1,6 @@
 {
  "Command": "Arise Up Quickly — Peter in Prison",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Chained between soldiers the night before his trial, Peter was woken by an angel, told to arise up quickly, dress, and follow him out past the guards.",
  "Commandment": "\"Arise up quickly. And his chains fell off from his hands\" (Acts 12:7); \"Gird thyself, and bind on thy sandals... Cast thy garment about thee, and follow me\" (Acts 12:8).",
  "Scripture": "Acts 12:6-11",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To deliver Peter from Herod's hand and answer the church's earnest prayer.",
  "Fulfillment": "Peter followed the angel out, came to the house where believers were praying, and declared how the Lord had brought him out of prison.",
- "RevealsAboutGod": "God is not stopped by chains, guards, or kings. He hears prayers His people barely dare to believe He will answer."
+ "RevealsAboutGod": "God is not stopped by chains, guards, or kings. He hears prayers His people barely dare to believe He will answer.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

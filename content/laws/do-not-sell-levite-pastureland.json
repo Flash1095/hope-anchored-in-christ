@@ -1,6 +1,6 @@
 {
  "Command": "Do not sell Levite pastureland",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "The field of the suburbs of the Levite cities — their pastureland — must not be sold, for it is their perpetual possession.",
  "Commandment": "Do not sell Levite pastureland.",
  "Scripture": "Leviticus 25:34",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). For Levite cities, that purpose takes the form of pastureland that may never be sold.",
  "Function": "This is community law, not temple law: it tells Israel how to live together justly. The field of the suburbs of the Levite cities — their pastureland — must not be sold. What it aimed at was to prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). Here is how it held. Levite pastureland was common land for the cities' flocks, and its sale would have stripped the Levites' towns of their livelihood.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Property and inheritance",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Role-specific"
 }

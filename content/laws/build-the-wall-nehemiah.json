@@ -1,6 +1,6 @@
 {
  "Command": "Build the Wall — Nehemiah",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Nehemiah asked King Artaxerxes for permission and materials, inspected Jerusalem's broken walls by night, and called the people to rise up and build despite mockery and threats.",
  "Commandment": "You see the distress that we are in, how Jerusalem lies waste and its gates are burned with fire. Come and let us build the wall of Jerusalem, that we may no longer be a reproach.",
  "Scripture": "Nehemiah 2:1-20",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "Nehemiah was to obtain the king's leave, rally the people, and rebuild Jerusalem's wall and gates.",
  "Fulfillment": "The wall was finished in fifty-two days, and even Israel's enemies perceived that the work had been done by God. The dedication that followed, with choirs on the wall, turned a construction project into public worship. The restored city became the stage on which later Scripture, and finally the Messiah's ministry, would unfold.",
- "RevealsAboutGod": "God puts burdens on hearts, opens doors with kings, and strengthens hands for work that looks impossible. The good hand of God is on His people, as Nehemiah kept saying."
+ "RevealsAboutGod": "God puts burdens on hearts, opens doors with kings, and strengthens hands for work that looks impossible. The good hand of God is on His people, as Nehemiah kept saying.",
+ "Subcategory": "End-goal commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

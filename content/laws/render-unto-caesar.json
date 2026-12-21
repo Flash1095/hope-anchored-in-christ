@@ -1,6 +1,6 @@
 {
  "Command": "Render Unto Caesar",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Trapped over taxes, Jesus took a coin and taught rendering to Caesar what is Caesar's and to God what is God's. Spoken once to particular men, it states a standing principle.",
  "Commandment": "\"Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's\" (Matthew 22:21).",
  "Scripture": "Matthew 22:15-22",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To answer the trap and teach the boundary between earthly and divine claims.",
  "Fulfillment": "They marvelled and left Him; the church has lived by the distinction ever since.",
- "RevealsAboutGod": "God claims the whole person, and orders earthly authority under Himself."
+ "RevealsAboutGod": "God claims the whole person, and orders earthly authority under Himself.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

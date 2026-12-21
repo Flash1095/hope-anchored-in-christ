@@ -1,6 +1,6 @@
 {
  "Command": "Recite the Shema morning and evening",
- "Category": "Moral Law (for all time)",
+ "Category": "Moral Laws",
  "Summary": "Deuteronomy 6:7 places the Shema in daily speech: 'thou shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up.' Morning and evening recitation is the traditional shape of that daily talk.",
  "Commandment": "Recite the Shema morning and evening, and talk of God's words daily.",
  "Scripture": "Deuteronomy 6:7",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: these words are to be in the heart first, and then taught — the command follows the confession of God's oneness (Deuteronomy 6:4-6).",
  "Function": "The Law here is moral through and through: it calls for a certain kind of person. Deuteronomy 6:7 places the Shema in daily speech. Scripture gives the context: these words are to be in the heart first, and then taught — the command follows the confession of God's oneness. No particular evil is named here; its work was keeping the Shema on the lips morning and evening, not restraint.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Marriage and family",
+ "Period": "Mosaic period",
+ "Audience": "Everyone",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

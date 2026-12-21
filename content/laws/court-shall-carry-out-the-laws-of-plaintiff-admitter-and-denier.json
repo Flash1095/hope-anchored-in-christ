@@ -1,6 +1,6 @@
 {
  "Command": "Court shall carry out the laws of plaintiff, admitter, and denier",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "In a dispute over goods, where one claims a deposit and the other denies or admits part, the court carries out the laws of plaintiff, admitter, and denier — including oath and double payment where the Law assigns them.",
  "Commandment": "The court shall carry out the laws of plaintiff, admitter, and denier.",
  "Scripture": "Exodus 22:8",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To make wrongs right: disputed deposits are settled by the Law's fixed procedures for plaintiff, admitter, and denier.",
  "Function": "In a dispute over goods, where one claims a deposit and the other denies or admits part. Not worship but government: the Law acting as Israel's civil code. What it wanted was to make wrongs right: disputed deposits are settled by the Law's fixed procedures for plaintiff, admitter, and denier. No particular evil is named here; its work was fair process, not restraint.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Judicial procedures and evidence",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

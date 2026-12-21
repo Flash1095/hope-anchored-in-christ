@@ -1,6 +1,6 @@
 {
  "Command": "Use just balances, weights and measures",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Keep just balances, just weights, a just ephah, and a just hin: every measure used in trade must be true.",
  "Commandment": "Use just balances, weights and measures.",
  "Scripture": "Leviticus 19:36",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Proverbs states the reason as God's own delight and abomination: a false balance is an abomination, but a just weight is his delight (Proverbs 11:1).",
  "Function": "Keep just balances, just weights, a just ephah, and a just hin: every measure used in trade must be true. The civil courts would have known this one: a working rule for judges and neighbours. Proverbs states the reason as God's own delight and abomination: a false balance is an abomination, but a just weight is his delight. The answer was practical, not abstract. The positive form of honest trade: the merchant's measures are themselves just, not merely free of proven fraud.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

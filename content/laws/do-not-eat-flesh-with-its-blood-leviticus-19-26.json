@@ -1,6 +1,6 @@
 {
  "Command": "Do not eat flesh with its blood",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "Flesh may not be eaten with its blood in it; the blood must be drained, for the life is in the blood.",
  "Commandment": "Do not eat flesh with the blood.",
  "Scripture": "Leviticus 19:26",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: for the life of the flesh is in the blood, and it is given upon the altar to make atonement (Leviticus 17:11).",
  "Function": "Flesh might not be eaten with its blood in it; the blood had to be drained, for the life is in the blood — a ceremonial law of the life itself. Its goal was to honour the blood as God's, given on the altar to make atonement, not eaten as food. The evil was eating life with the meat, treating the blood as common. It restrained that by the draining, and it was never temporary — the life in the blood was not a temporary idea.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Atonement",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

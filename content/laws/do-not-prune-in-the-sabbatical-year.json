@@ -1,6 +1,6 @@
 {
  "Command": "Do not prune in the sabbatical year",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "In the seventh year the vineyard is not pruned: the land keeps a sabbath to the LORD, and the vine is left untrimmed.",
  "Commandment": "Do not prune in the sabbatical year.",
  "Scripture": "Leviticus 25:4",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). In the sabbatical year, that purpose takes the form of a land left to rest, unpruned.",
  "Function": "Neighbours, not priests: this law belongs to the ordering of the common life. In the seventh year the vineyard is not pruned. It was meant to prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). It did not address a particular evil the way a civil law does; its work was rest, rhythm, and trust, not restraint.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Agriculture and land",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

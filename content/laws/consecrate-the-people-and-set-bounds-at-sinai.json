@@ -1,6 +1,6 @@
 {
  "Command": "Consecrate the People and Set Bounds at Sinai",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Before God descended on Mount Sinai, Moses was told to sanctify the people, have them wash their clothes, and set a boundary they must not cross.",
  "Commandment": "\"Go unto the people, and sanctify them to day and to morrow, and let them wash their clothes\" (Exodus 19:10); \"thou shalt set bounds unto the people round about\" (Exodus 19:12).",
  "Scripture": "Exodus 19:9-25",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To prepare Israel to meet God, teach them reverence, and keep them from breaking through to their own destruction.",
  "Fulfillment": "Moses sanctified the people and set the bounds; on the third day God descended in thunder, lightning, and thick cloud, and the mountain trembled.",
- "RevealsAboutGod": "God is holy and not to be trifled with. He comes near to His people, but always on His own terms."
+ "RevealsAboutGod": "God is holy and not to be trifled with. He comes near to His people, but always on His own terms.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

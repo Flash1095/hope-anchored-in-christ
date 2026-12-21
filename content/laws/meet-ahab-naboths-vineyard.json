@@ -1,6 +1,6 @@
 {
  "Command": "Go Down to Meet Ahab in Naboth's Vineyard",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After Ahab took Naboth's vineyard through Jezebel's false witnesses and Naboth's murder, God sent Elijah down to confront the king in the very vineyard he had stolen. Elijah pronounced judgment: dogs would lick Ahab's blood where they had licked Naboth's, and Jezebel would be eaten by dogs at Jezreel.",
  "Commandment": "\"Arise, go down to meet Ahab king of Israel, which is in Samaria: behold, he is in the vineyard of Naboth, whither he is gone down to possess it.\" (1 Kings 21:18, KJV)",
  "Scripture": "1 Kings 21:17-24",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To accuse Ahab of murder and theft to his face and announce the end of his dynasty.",
  "Fulfillment": "Elijah found Ahab in the vineyard and spoke the whole sentence. Ahab tore his clothes and humbled himself, so God delayed the disaster to his son's days, but Ahab still died at Ramoth-Gilead and dogs licked his blood, and Jezebel was thrown down and eaten by dogs at Jezreel. Naboth's blood was answered, field for field and dog for dog, exactly as spoken.",
- "RevealsAboutGod": "God sees the victim nobody else defends. He is just against the powerful, and He is still moved when a guilty man humbles himself."
+ "RevealsAboutGod": "God sees the victim nobody else defends. He is just against the powerful, and He is still moved when a guilty man humbles himself.",
+ "Subcategory": "Commands of judgment",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

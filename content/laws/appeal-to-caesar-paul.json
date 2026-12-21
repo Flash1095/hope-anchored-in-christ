@@ -1,6 +1,6 @@
 {
  "Command": "Appeal to Caesar — Paul",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Standing before Festus and facing a transfer to Jerusalem that would likely have killed him, Paul exercised his right as a Roman citizen: I appeal unto Caesar.",
  "Commandment": "\"I appeal unto Caesar\" (Acts 25:11).",
  "Scripture": "Acts 25:6-12",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To secure a fair hearing before Caesar and, in God's plan, to carry Paul's witness to Rome.",
  "Fulfillment": "Festus answered, 'Hast thou appealed unto Caesar? unto Caesar shalt thou go,' and Paul sailed for Rome, surviving storm and shipwreck on the way. In Rome he preached the kingdom of God unhindered, and the gospel reached even Caesar's household.",
- "RevealsAboutGod": "God works through ordinary means, including law and citizenship, to accomplish extraordinary purposes. His promises travel by whatever road He chooses."
+ "RevealsAboutGod": "God works through ordinary means, including law and citizenship, to accomplish extraordinary purposes. His promises travel by whatever road He chooses.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

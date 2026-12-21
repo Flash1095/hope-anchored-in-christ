@@ -1,6 +1,6 @@
 {
  "Command": "Do not harvest a neighbour's grain with a sickle",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "When you go into your neighbour's standing corn, you may pluck ears with your hand, but you must not move a sickle over his grain: eating in passing is allowed, harvesting is not.",
  "Commandment": "Do not harvest a neighbour's grain with a sickle.",
  "Scripture": "Deuteronomy 23:25",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: the neighbour's field feeds the passing traveller by hand, but the sickle marks a harvest, and a harvest belongs to the field's owner.",
  "Function": "The Law steps in here as a civil rule for Israel, the kind a judge would apply. When you go into your neighbour's standing corn. TRADITIONAL reading: the neighbour's field feeds the passing traveller by hand, but the sickle marks a harvest, and a harvest belongs to the field's owner. The wrong was kept in check that way. The traveller's hunger is met from the field's edge, but the sickle would turn a snack into a harvest.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Agriculture and land",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

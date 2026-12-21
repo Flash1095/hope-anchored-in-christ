@@ -1,6 +1,6 @@
 {
  "Command": "Call Bartimaeus",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Blind Bartimaeus cried out despite the crowd's rebukes; Jesus stood still and commanded that he be called.",
  "Commandment": "\"And Jesus stood still, and commanded him to be called\" (Mark 10:49).",
  "Scripture": "Mark 10:46-52",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To summon the blind man for healing and discipleship.",
  "Fulfillment": "Bartimaeus received his sight immediately and followed Jesus, glorifying God.",
- "RevealsAboutGod": "God hears the cry others try to silence; His mercy stops for one beggar."
+ "RevealsAboutGod": "God hears the cry others try to silence; His mercy stops for one beggar.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

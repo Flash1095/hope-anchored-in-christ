@@ -1,6 +1,6 @@
 {
  "Command": "Send Men to Joppa — Cornelius",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "An angel told the God-fearing Roman officer Cornelius to send men to Joppa and call for Simon Peter, who would tell him what he must do.",
  "Commandment": "\"Send men to Joppa, and call for one Simon, whose surname is Peter\" (Acts 10:5).",
  "Scripture": "Acts 10:1-8",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To bring Cornelius and his household to hear the gospel from Peter and to open the church to the Gentiles.",
  "Fulfillment": "Cornelius sent his servants at once, Peter came, preached Christ, and the Holy Spirit fell on the whole household before they were baptised. Peter later defended it in Jerusalem, and the church had to reckon with a God who shows no partiality.",
- "RevealsAboutGod": "God hears the prayers of seekers and sends them the truth they need. He shows no favouritism between peoples."
+ "RevealsAboutGod": "God hears the prayers of seekers and sends them the truth they need. He shows no favouritism between peoples.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

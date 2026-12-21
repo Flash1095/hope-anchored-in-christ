@@ -1,6 +1,6 @@
 {
  "Command": "The robe's hem shall not be torn",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: The robe's hem shall not be torn (Exodus 28:32). The ephod's robe was woven whole, with its opening bound so that it would not tear.",
  "Commandment": "The robe's hem shall not be torn.",
  "Scripture": "Exodus 28:32",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To give Israel a mediated approach to God through the tabernacle pattern (Exodus 25:40). Hebrews teaches the earthly copy gave way to Christ's priesthood in the true tabernacle (Hebrews 8:1-6).",
  "Function": "The robe was woven whole, its opening bound so it would not tear — a ceremonial law in a single stitch. Its goal was to keep the high priest's garment intact in service, the wholeness of the robe matching the wholeness of the office. Scripture gives no particular evil this restrained, and I will not invent one; its work was order and reverence, not restraint. A torn robe would have been a torn sign; the binding kept the garment, and what it signified, unbroken.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

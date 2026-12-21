@@ -1,6 +1,6 @@
 {
  "Command": "Sink the Book in Euphrates",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Jeremiah to write Babylon's doom in a book, have Seraiah read it there, tie it to a stone, and sink it in the river.",
  "Commandment": "\"Thou shalt bind a stone to it, and cast it into the midst of Euphrates\" (Jeremiah 51:63).",
  "Scripture": "Jeremiah 51:59-64",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To declare Babylon's certain fall in advance and anchor the exiles' hope.",
  "Fulfillment": "Babylon fell to Cyrus within a generation and sank into ruin, never to rise as an empire again, exactly as the sunk book pictured.",
- "RevealsAboutGod": "God judges the proudest empires and tells His people beforehand, so they can live by faith instead of fear."
+ "RevealsAboutGod": "God judges the proudest empires and tells His people beforehand, so they can live by faith instead of fear.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

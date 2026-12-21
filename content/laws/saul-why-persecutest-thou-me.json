@@ -1,6 +1,6 @@
 {
  "Command": "Saul, Why Persecutest Thou Me",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "On the road to Damascus, the risen Jesus stopped Saul the persecutor with a question that named his violence against Christians as violence against Christ Himself.",
  "Commandment": "\"Saul, Saul, why persecutest thou me?\" (Acts 9:4).",
  "Scripture": "Acts 9:1-9",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To stop Saul's persecution, reveal that Jesus lives and identifies with His church, and begin Saul's conversion.",
  "Fulfillment": "Saul rose blind, was led into Damascus, and after three days received his sight, was baptised, and began preaching the Christ he had tried to destroy. The persecutor became the apostle to the Gentiles, and his letters still teach the church today.",
- "RevealsAboutGod": "God can stop an enemy in his tracks and make him a servant. Christ stands so close to His people that their suffering is His own."
+ "RevealsAboutGod": "God can stop an enemy in his tracks and make him a servant. Christ stands so close to His people that their suffering is His own.",
+ "Subcategory": "Faith-testing commands",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

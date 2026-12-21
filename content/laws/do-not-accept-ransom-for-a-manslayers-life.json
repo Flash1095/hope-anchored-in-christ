@@ -1,6 +1,6 @@
 {
  "Command": "Do not accept ransom for a manslayer's life",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "No ransom may be taken for the life of a murderer who is guilty of death: he shall surely be put to death, and money cannot buy back a life deliberately taken.",
  "Commandment": "Do not accept ransom for a manslayer's life.",
  "Scripture": "Numbers 35:31",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To balance life's sacredness with intent: the unintentional killer fled to a city and stood trial, safe from vengeance (Numbers 35). Here that balance forbids ransoming a murderer's life.",
  "Function": "A working rule the civil courts would have known: for judges and neighbours. No ransom may be taken for the life of a murderer who is guilty of death. The aim was to balance life's sacredness with intent: the unintentional killer fled to a city and stood trial, safe from vengeance (Numbers 35). The matter was not left to good intentions. Life deliberately taken is not a debt that money can settle.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Criminal laws and punishments",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

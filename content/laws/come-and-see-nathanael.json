@@ -1,6 +1,6 @@
 {
  "Command": "Come and See — Nathanael",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Philip answered Nathanael's scepticism about Nazareth with a simple invitation: come and see.",
  "Commandment": "\"Come and see\" (John 1:46).",
  "Scripture": "John 1:43-51",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To bring a sceptical Israelite to faith in the Son of God.",
  "Fulfillment": "Nathanael confessed Jesus as Son of God and King of Israel, and was promised greater things.",
- "RevealsAboutGod": "God knows us before we know Him and answers honest questions with Himself."
+ "RevealsAboutGod": "God knows us before we know Him and answers honest questions with Himself.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

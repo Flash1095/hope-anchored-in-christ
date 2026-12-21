@@ -1,6 +1,6 @@
 {
  "Command": "Make Crowns and Set Them on Joshua",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Zechariah to make crowns from the exiles' silver and gold and set them on the high priest's head.",
  "Commandment": "\"Take silver and gold, and make crowns, and set them upon the head of Joshua\" (Zechariah 6:11).",
  "Scripture": "Zechariah 6:9-15",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To foreshadow the Branch who would unite kingship and priesthood and build God's true temple.",
  "Fulfillment": "Joshua wore the crown for the sign, and Jesus, priest after the order of Melchizedek and King of kings, fulfilled it, building His church as God's temple.",
- "RevealsAboutGod": "God planned a Priest-King from the beginning. In Christ, the throne and the altar are reconciled."
+ "RevealsAboutGod": "God planned a Priest-King from the beginning. In Christ, the throne and the altar are reconciled.",
+ "Subcategory": "End-goal commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

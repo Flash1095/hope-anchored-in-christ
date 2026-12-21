@@ -1,6 +1,6 @@
 {
  "Command": "The priest who offers a burnt offering shall have its hide",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: The priest who offers a burnt offering shall have its hide (Leviticus 7:8). The skin of the burnt offering belonged to the priest who offered it.",
  "Commandment": "The priest who offers a burnt offering shall have its hide, as prescribed in Leviticus 7:8.",
  "Scripture": "Leviticus 7:8",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To provide atonement, thanksgiving, and fellowship under the old covenant. Hebrews teaches these pointed forward to Christ's once-for-all offering (Hebrews 10:1-14), so the system ceased.",
  "Function": "The skin of the burnt offering belonged to the priest who offered it — a ceremonial law of the priest's share. Its goal was to provide for the priest from the offerings he burned, the hide going to the man who did the work. It did not address a particular evil; its work was provision, not restraint. The burnt offering went up whole to God, and the hide that remained fed the priest's household — the altar provided for its servants.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

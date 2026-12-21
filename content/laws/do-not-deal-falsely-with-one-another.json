@@ -1,6 +1,6 @@
 {
  "Command": "Do not deal falsely with one another",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Dealings between neighbours must be honest: no false dealing, no sharp practice dressed up as trade.",
  "Commandment": "Do not deal falsely with one another.",
  "Scripture": "Leviticus 19:11",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: false dealing corrupts the trust on which neighbourly life and trade depend, so it is forbidden alongside lying and stealing (Leviticus 19:11).",
  "Function": "The Law steps in here as a civil rule for Israel, the kind a judge would apply. Dealings between neighbours must be honest: no false dealing, no sharp practice dressed up as trade. TRADITIONAL reading: false dealing corrupts the trust on which neighbourly life and trade depend, so it is forbidden alongside lying and stealing. It did not leave it to good intentions. False dealing is fraud before it is theft — the rigged scale, the hidden defect, the misleading word.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Read the Writing on the Wall",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Belshazzar commanded Daniel to read the handwriting that had terrified his feast, and Daniel interpreted it without flattery.",
  "Commandment": "\"Now if thou canst read the writing, and make known to me the interpretation thereof...\" (Daniel 5:16).",
  "Scripture": "Daniel 5:1-31",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To pronounce Babylon's end and expose Belshazzar's pride at the moment of judgment.",
  "Fulfillment": "Belshazzar was killed that night and Darius the Mede took the kingdom, exactly as the writing declared.",
- "RevealsAboutGod": "God weighs kings and nations, and He cannot be bribed, flattered, or mocked with holy things."
+ "RevealsAboutGod": "God weighs kings and nations, and He cannot be bribed, flattered, or mocked with holy things.",
+ "Subcategory": "Commands of judgment",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

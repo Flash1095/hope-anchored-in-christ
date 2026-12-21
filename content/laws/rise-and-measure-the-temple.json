@@ -1,6 +1,6 @@
 {
  "Command": "Rise and Measure the Temple",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "John was given a reed like a rod and told to measure the temple of God, the altar, and those who worship there, but to leave the outer court unmeasured.",
  "Commandment": "\"Rise, and measure the temple of God, and the altar, and them that worship therein\" (Revelation 11:1).",
  "Scripture": "Revelation 11:1-2",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To mark out God's temple, altar, and worshippers as His own and preserved, while the outer court's trampling is limited to its appointed time.",
  "Fulfillment": "John received the reed and the instruction as part of the vision, immediately before the account of the two witnesses and their testimony.",
- "RevealsAboutGod": "God knows exactly who are His and sets bounds to evil's season. What looks overrun to us is still measured and governed by Him."
+ "RevealsAboutGod": "God knows exactly who are His and sets bounds to evil's season. What looks overrun to us is still measured and governed by Him.",
+ "Subcategory": "Commands of judgment",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

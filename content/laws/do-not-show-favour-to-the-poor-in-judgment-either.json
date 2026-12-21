@@ -1,6 +1,6 @@
 {
  "Command": "Do not show favour to the poor in judgment either",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "In judgment, do not favour the poor either: pity for a poor litigant must not bend the verdict any more than respect for a rich one.",
  "Commandment": "Do not show favour to the poor in judgment either.",
  "Scripture": "Exodus 23:3",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: justice is blind to wealth and poverty alike, so favour shown to the poor in judgment is partiality no less than favour shown to the rich.",
  "Function": "In judgment, do not favour the poor either. Plain civil law: the Law laying down how a community handles this case. TRADITIONAL reading: justice is blind to wealth and poverty alike, so favour shown to the poor in judgment is partiality no less than favour shown to the rich. And it held that line in practice. Impartiality cuts both ways.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Debt, lending and economics",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

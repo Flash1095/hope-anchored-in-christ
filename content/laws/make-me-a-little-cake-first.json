@@ -1,6 +1,6 @@
 {
  "Command": "Make Me a Little Cake First",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "In a famine, Elijah asked a widow at Zarephath to make him a small cake from her last handful of meal before feeding herself and her son.",
  "Commandment": "\"Make me thereof a little cake first, and bring it unto me, and after make for thee and for thy son\" (1 Kings 17:13).",
  "Scripture": "1 Kings 17:8-16",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To sustain Elijah during the drought and to give the widow a way to act on God's promise before she saw it fulfilled.",
  "Fulfillment": "She obeyed, and the meal and oil did not run out until rain returned to the land. Jesus later cited her as an example of grace reaching beyond Israel.",
- "RevealsAboutGod": "God keeps His word to the last handful. He provides for His servants and for those who trust Him, even outside the borders anyone expects."
+ "RevealsAboutGod": "God keeps His word to the last handful. He provides for His servants and for those who trust Him, even outside the borders anyone expects.",
+ "Subcategory": "End-goal commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

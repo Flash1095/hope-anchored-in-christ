@@ -1,6 +1,6 @@
 {
  "Command": "Write the Scroll Again",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After Jehoiakim burned Jeremiah's scroll column by column, God told Jeremiah to dictate it all again — with additions.",
  "Commandment": "\"Take thee again another roll, and write in it all the former words that were in the first roll\" (Jeremiah 36:28).",
  "Scripture": "Jeremiah 36:1-32",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To show that God's word survives royal censorship, and to put the warning back on record against Jehoiakim.",
  "Fulfillment": "Baruch wrote the second scroll with many like words added. Jehoiakim died as prophesied, and the book of Jeremiah is in our hands today.",
- "RevealsAboutGod": "God's word is indestructible. Men may burn the paper; they cannot burn the message."
+ "RevealsAboutGod": "God's word is indestructible. Men may burn the paper; they cannot burn the message.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

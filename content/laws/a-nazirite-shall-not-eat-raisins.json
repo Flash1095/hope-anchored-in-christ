@@ -1,6 +1,6 @@
 {
  "Command": "A Nazirite shall not eat raisins",
- "Category": "Moral Law (for all time)",
+ "Category": "Moral Laws",
  "Summary": "One component of the Nazirite vow of Numbers 6: a Nazirite shall not eat raisins. The Nazirite separated himself unto the LORD for a set time, marked by abstinence, uncut hair, and avoidance of corpses.",
  "Commandment": "A Nazirite shall not eat raisins",
  "Scripture": "Numbers 6:3",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the Nazirite separates himself unto the LORD (Numbers 6:2,5-6); no further reason is given, so the components' purposes are traditional — wine abstained from as a mark of consecration, hair uncut as the visible sign, and corpse-avoidance as the priest-like holiness of the vow.",
  "Function": "One component of the Nazirite vow of Numbers 6: a Nazirite shall not eat raisins. Here the Law addresses conduct and conscience, in the form Israel was given. Scripture gives the context: the Nazirite separates himself unto the LORD; no further reason is given, so the components' purposes are traditional. No particular evil is named here; its work was marking consecration, not restraint.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Personal integrity",
+ "Period": "Mosaic period",
+ "Audience": "Everyone",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

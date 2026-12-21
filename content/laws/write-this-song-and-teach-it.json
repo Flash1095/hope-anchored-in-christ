@@ -1,6 +1,6 @@
 {
  "Command": "Write This Song and Teach It",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "Now therefore write ye this song for you, and teach it the children of Israel: put it in their mouths, that this song may be a witness for me against the children of Israel. The verse's plain command is the Song; the Torah-scroll mitzvah traditionally derived from it is stated as a derivation, not as the verse's wording.",
  "Commandment": "Write this song for yourselves, teach it to the children of Israel, and put it in their mouths, that it may be a witness against them.",
  "Scripture": "Deuteronomy 31:19",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: that this song may be a witness for me against the children of Israel (Deuteronomy 31:19).",
  "Function": "Write ye this song for you, and teach it the children of Israel: put it in their mouths, that this song may be a witness for me against the children of Israel — a ceremonial law of the song as witness. Its goal was to leave a witness in Israel's mouths: the Song of Moses would testify against them. It did not address a particular evil; its work was memory and witness, not restraint. The verse commands the Song itself; the scroll mitzvah is only a traditional derivation.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Role-specific"
 }

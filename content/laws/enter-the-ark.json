@@ -1,6 +1,6 @@
 {
  "Command": "Enter the Ark",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Noah when the ark was ready: come, with all his house, into the ark.",
  "Commandment": "Come thou and all thy house into the ark.",
  "Scripture": "Genesis 7:1",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was bringing the righteous household inside the prepared place of safety before the waters came. Building was not enough; Noah had to go in.",
  "Fulfillment": "Noah entered with his house and the animals, and the LORD shut him in (Genesis 7:16). Jesus uses those days as a warning picture: people eating and drinking, unaware, until the flood came and took them all away (Matthew 24:38-39).",
- "RevealsAboutGod": "God does not only provide salvation, He calls people into it, and He seals those who come. The door was open until He shut it — mercy and finality in the same act."
+ "RevealsAboutGod": "God does not only provide salvation, He calls people into it, and He seals those who come. The door was open until He shut it — mercy and finality in the same act.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

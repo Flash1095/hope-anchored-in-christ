@@ -1,6 +1,6 @@
 {
  "Command": "Rise, Kill, and Eat",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "In a vision at Joppa, Peter saw a sheet full of animals let down from heaven and heard a voice tell him to rise, kill, and eat.",
  "Commandment": "\"Rise, Peter; kill, and eat\" (Acts 10:13).",
  "Scripture": "Acts 10:9-23",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "That Peter would stop calling unclean what God had cleansed and go to Cornelius without hesitation.",
  "Fulfillment": "Peter went with Cornelius's messengers, preached in his house, and the Gentiles there received the Holy Spirit and were baptized (Acts 10:34-48).",
- "RevealsAboutGod": "God is no respecter of persons, and He patiently corrects even His apostles when their boundaries are narrower than His mercy."
+ "RevealsAboutGod": "God is no respecter of persons, and He patiently corrects even His apostles when their boundaries are narrower than His mercy.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

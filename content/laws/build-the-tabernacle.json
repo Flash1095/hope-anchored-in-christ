@@ -1,6 +1,6 @@
 {
  "Command": "Build the Tabernacle",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Moses to build a portable sanctuary in the wilderness, exactly to the pattern shown to him on the mountain.",
  "Commandment": "\"Let them make me a sanctuary; that I may dwell among them\" (Exodus 25:8).",
  "Scripture": "Exodus 25:1-9; Exodus 35-40",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give Israel a dwelling place for God's presence in the wilderness and to teach them how a holy God is approached.",
  "Fulfillment": "Bezalel, Oholiab, and the willing-hearted people built it exactly as commanded, and the glory of the LORD filled it. It served until Solomon's temple, and its pattern points forward to Christ and to God dwelling with His people forever.",
- "RevealsAboutGod": "God is holy, yet He delights to dwell with His people. He makes the way near, and He sets the terms of approach."
+ "RevealsAboutGod": "God is holy, yet He delights to dwell with His people. He makes the way near, and He sets the terms of approach.",
+ "Subcategory": "End-goal commands",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

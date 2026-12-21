@@ -1,6 +1,6 @@
 {
  "Command": "A priest's daughter shall not profane herself by prostitution",
- "Category": "Moral Law (for all time)",
+ "Category": "Moral Laws",
  "Summary": "Leviticus 21:9 addresses the priest's daughter who profanes herself by playing the harlot: she profanes her father, and the sentence is burning. The priest's household shared the priesthood's holiness.",
  "Commandment": "A priest's daughter shall not profane herself by prostitution.",
  "Scripture": "Leviticus 21:9",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: for he is holy unto his God (Leviticus 21:7-8).",
  "Function": "Classed with the moral laws: a duty of character as Israel knew it. Leviticus 21:9 addresses the priest's daughter who profanes herself by playing the harlot. Scripture gives the reason: for he is holy unto his God. The duty had teeth behind it. The priestly system has passed; the call to a household above reproach, and the protection of daughters from exploitation, remains.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Marriage and family",
+ "Period": "Mosaic period",
+ "Audience": "Everyone",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

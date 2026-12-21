@@ -1,6 +1,6 @@
 {
  "Command": "Do not offer a blemished animal",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Do not offer a blemished animal (Leviticus 22:21). An offering with a blemish, blind, broken, maimed, or diseased, was not acceptable to God.",
  "Commandment": "Do not offer a blemished animal.",
  "Scripture": "Leviticus 22:21",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated ground: it shall not be accepted for you (Leviticus 22:21).",
  "Function": "Blind, broken, maimed, or diseased — no blemished animal was acceptable, and that standard is what makes this ceremonial: a rite that guards God's holiness. Its goal was to keep the offering worthy of the God who received it, because a marred gift dishonours the giver's intent. The evil was contempt disguised as worship: giving God the damaged animal and keeping the best. It restrained that by refusing the blemished outright — God would not accept what the offerer himself would not keep.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

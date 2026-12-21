@@ -1,6 +1,6 @@
 {
  "Command": "Strip Aaron of His Garments, Put Them on Eleazar",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "On Mount Hor, God told Moses to take Aaron and Eleazar up, strip Aaron of his priestly garments, put them on his son, and let Aaron die there.",
  "Commandment": "\"Take Aaron and Eleazar his son, and bring them up unto mount Hor: And strip Aaron of his garments, and put them upon Eleazar his son: and Aaron shall be gathered unto his people, and shall die there\" (Numbers 20:25-26).",
  "Scripture": "Numbers 20:22-29",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To transfer the high priesthood from Aaron to Eleazar before Aaron's death, in sight of the congregation.",
  "Fulfillment": "Moses did as commanded; Aaron died on Mount Hor, Eleazar came down wearing the garments, and Israel mourned Aaron thirty days.",
- "RevealsAboutGod": "God orders the seasons of His servants' lives, including their endings. His purposes continue when we are gathered to our people."
+ "RevealsAboutGod": "God orders the seasons of His servants' lives, including their endings. His purposes continue when we are gathered to our people.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Bring Aaron's Rod Again Before the Testimony",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After Aaron's rod budded, blossomed, and bore almonds overnight, God told Moses to put it back before the testimony as a token against rebels.",
  "Commandment": "\"Bring Aaron's rod again before the testimony, to be kept for a token against the rebels; and thou shalt quite take away their murmurings from me, that they die not\" (Numbers 17:10).",
  "Scripture": "Numbers 17:1-13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To preserve Aaron's budding rod as proof of God's chosen priest and to end Israel's murmuring.",
  "Fulfillment": "Moses placed the rod before the testimony as commanded, and Israel's complaints against Aaron's office were answered.",
- "RevealsAboutGod": "God chooses His servants and confirms His choice. He brings life out of dead wood, and His evidence stands."
+ "RevealsAboutGod": "God chooses His servants and confirms His choice. He brings life out of dead wood, and His evidence stands.",
+ "Subcategory": "Faith-testing commands",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

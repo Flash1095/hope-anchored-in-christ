@@ -1,6 +1,6 @@
 {
  "Command": "Redeem the firstborn son",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Redeem the firstborn son (Exodus 13:13). Every firstborn son was redeemed with a price paid to the priest, recalling that God spared Israel's firstborn in Egypt.",
  "Commandment": "Redeem the firstborn son, as prescribed in Exodus 13:13.",
  "Scripture": "Exodus 13:13",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: because the LORD slew all the firstborn in Egypt and spared Israel's, therefore the firstborn are his (Exodus 13:14-15).",
  "Function": "A price paid to the priest bought back the firstborn son, and that exchange is what makes this ceremonial: a rite of redemption. Its goal was to keep the memory of the Exodus alive in every family — God spared Israel's firstborn in Egypt, so the son was redeemed rather than taken. Its work was remembrance, not restraint; no particular evil is addressed. The payment said the child was God's by right, and God's by grace he was given back.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Court shall decide by majority",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "The court decides by majority: after deliberation, the verdict follows the greater number of judges.",
  "Commandment": "The court shall decide by majority.",
  "Scripture": "Exodus 23:2",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: a court must be able to reach a verdict, and the majority decides — while the companion laws guard the majority itself against following a multitude to do evil (Exodus 23:2).",
  "Function": "A rule for life together: the Law here orders the common life of the people. The court decides by majority: after deliberation, the verdict follows the greater number of judges. TRADITIONAL reading: a court must be able to reach a verdict, and the majority decides. The duty had teeth behind it. Deliberation without decision is paralysis, so the Law gives the court a way to conclude: the majority decides.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Judicial procedures and evidence",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Go, Wash in Siloam",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Jesus sent a man born blind to wash the clay from his eyes in the pool of Siloam, and the man came back seeing.",
  "Commandment": "\"Go, wash in the pool of Siloam\" (John 9:7).",
  "Scripture": "John 9:1-7",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "That the man would receive his sight and bear witness to the One who healed him.",
  "Fulfillment": "The man went, washed, and came back seeing, then stood his ground under questioning and finally worshipped Jesus (John 9:7, 38).",
- "RevealsAboutGod": "God does not heal by formula, and He is not bound to work the same way twice. He honors plain, trusting obedience."
+ "RevealsAboutGod": "God does not heal by formula, and He is not bound to work the same way twice. He honors plain, trusting obedience.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

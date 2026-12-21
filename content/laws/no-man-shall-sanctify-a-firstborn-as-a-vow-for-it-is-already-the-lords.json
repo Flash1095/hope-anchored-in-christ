@@ -1,6 +1,6 @@
 {
  "Command": "No man shall sanctify a firstborn as a vow, for it is already the LORD's",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: No man shall sanctify a firstborn as a vow, for it is already the LORD's (Leviticus 27:26). The firstling of beast was already the LORD's and could not be sanctified again by a vow.",
  "Commandment": "No man shall sanctify a firstborn as a vow, for it is already the LORD's.",
  "Scripture": "Leviticus 27:26",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: fixed valuations kept vows honest and public, preventing both evasion and extravagant self-pricing. Scripture states the scale without a separate reason (Leviticus 27:1-29).",
  "Function": "The firstling of beast was already the LORD's and could not be sanctified again by a vow — a ceremonial law against double-giving. Its goal, traditionally, was to keep vows honest: a man could not offer God what was already God's. The evil was the empty vow, promising what one did not own to give. It restrained that by the flat rule: the firstborn was already the LORD's, and the vow could not claim it twice.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Tabernacle and temple",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

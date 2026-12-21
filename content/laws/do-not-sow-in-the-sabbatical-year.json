@@ -1,6 +1,6 @@
 {
  "Command": "Do not sow in the sabbatical year",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "In the seventh year the field is not sown: the land rests through the sabbatical year.",
  "Commandment": "Do not sow in the sabbatical year.",
  "Scripture": "Leviticus 25:4",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). In the sabbatical year, that purpose takes the form of an unsown field.",
  "Function": "The Law steps in here as a civil rule for Israel, the kind a judge would apply. In the seventh year the field is not sown: the land rests through the sabbatical year. The aim was to prevent permanent destitution and permanent debt in Israel (Leviticus 25; Deuteronomy 15). No particular evil is named here; its work was rest, rhythm, and trust, not restraint.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Property and inheritance",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

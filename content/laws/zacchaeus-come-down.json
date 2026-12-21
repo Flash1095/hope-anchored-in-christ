@@ -1,6 +1,6 @@
 {
  "Command": "Zacchaeus, Come Down",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Jesus stopped under the sycamore tree, called the chief tax collector Zacchaeus by name, and told him to hurry and come down because He must stay at his house that day.",
  "Commandment": "Zacchaeus, make haste and come down, for today I must stay at your house.",
  "Scripture": "Luke 19:1-10",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "Zacchaeus was to come down quickly and receive Jesus into his house that day.",
  "Fulfillment": "Zacchaeus received Jesus joyfully, gave half his goods to the poor, and restored fourfold anyone he had cheated. Jesus declared that salvation had come to his house and that he too was a son of Abraham. The story remains the pattern of grace: Jesus seeks, the sinner responds, and a changed life follows.",
- "RevealsAboutGod": "God seeks the lost personally, by name, and is not ashamed to sit at their table. His grace creates the repentance that law and scorn never could."
+ "RevealsAboutGod": "God seeks the lost personally, by name, and is not ashamed to sit at their table. His grace creates the repentance that law and scorn never could.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

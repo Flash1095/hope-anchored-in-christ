@@ -1,6 +1,6 @@
 {
  "Command": "Join Yourself to This Chariot",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "The Spirit told Philip to go up and join the chariot of an Ethiopian official who was reading Isaiah on the desert road to Gaza.",
  "Commandment": "\"Go near, and join thyself to this chariot\" (Acts 8:29).",
  "Scripture": "Acts 8:26-40",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "That the Ethiopian would understand Isaiah's prophecy, believe in Jesus, and be baptized.",
  "Fulfillment": "Philip preached Jesus from Isaiah 53, baptized the official in water beside the road, and the man went on his way rejoicing (Acts 8:35-39).",
- "RevealsAboutGod": "God notices the lone seeker on a desert road and goes to great lengths to meet him with the truth."
+ "RevealsAboutGod": "God notices the lone seeker on a desert road and goes to great lengths to meet him with the truth.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

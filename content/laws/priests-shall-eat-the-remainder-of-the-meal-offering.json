@@ -1,6 +1,6 @@
 {
  "Command": "Priests shall eat the remainder of the meal offering",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Priests shall eat the remainder of the meal offering (Leviticus 6:16). After the memorial portion was burned, the remainder of the meal offering belonged to Aaron and his sons, eaten unleavened in the holy place.",
  "Commandment": "Priests shall eat the remainder of the meal offering, as prescribed in Leviticus 6:16.",
  "Scripture": "Leviticus 6:16",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To provide atonement, thanksgiving, and fellowship under the old covenant. Hebrews teaches these pointed forward to Christ's once-for-all offering (Hebrews 10:1-14), so the system ceased.",
  "Function": "After the memorial portion was burned, the remainder of the meal offering belonged to Aaron and his sons, eaten unleavened in the holy place — a ceremonial law of priestly provision. Its goal was to feed the priests from the people's grain offerings, the memorial burned to God and the rest eaten by his servants. It did not address a particular evil; its work was provision and order, not restraint. The meal offering fed the altar and the priests both, and the unleavened bread was eaten where God dwelt.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

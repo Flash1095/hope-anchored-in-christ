@@ -1,6 +1,6 @@
 {
  "Command": "Take My Staff and Lay It on the Child's Face",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Elisha sends Gehazi ahead with his staff to lay on the dead Shunammite boy, but nothing happens; the child revives only when Elisha himself comes, prays, and stretches himself upon him.",
  "Commandment": "\"Gird up thy loins, and take my staff in thine hand, and go thy way... and lay my staff upon the face of the child.\" (2 Kings 4:29, KJV)",
  "Scripture": "2 Kings 4:29-37",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "Gehazi was to hurry to the Shunammite's house and lay Elisha's staff on the dead child's face.",
  "Fulfillment": "The staff accomplished nothing, and Gehazi said so. Elisha then prayed and stretched himself on the child twice, and the boy sneezed seven times and opened his eyes; the raising echoes Elijah and the widow of Zarephath's son and foreshadows Jesus raising children and giving them back to their mothers.",
- "RevealsAboutGod": "God's power is personal, not mechanical, and He is not controlled by a prophet's belongings. He hears prayer and gives life where human means have reached their end."
+ "RevealsAboutGod": "God's power is personal, not mechanical, and He is not controlled by a prophet's belongings. He hears prayer and gives life where human means have reached their end.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

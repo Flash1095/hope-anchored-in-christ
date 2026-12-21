@@ -1,6 +1,6 @@
 {
  "Command": "Fetch Saul from Tarsus — Barnabas",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Barnabas left the growing church at Antioch, went to Tarsus to seek Saul, and brought him back to teach the new believers for a whole year.",
  "Commandment": "\"Then departed Barnabas to Tarsus, for to seek Saul: and when he had found him, he brought him unto Antioch\" (Acts 11:25-26).",
  "Scripture": "Acts 11:25-26",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To bring Saul into the work at Antioch so new believers would be taught well.",
  "Fulfillment": "Barnabas found Saul and brought him to Antioch; for a whole year they assembled with the church and taught much people.",
- "RevealsAboutGod": "God wastes no one's waiting years. He also uses encouragers who go and fetch the overlooked."
+ "RevealsAboutGod": "God wastes no one's waiting years. He also uses encouragers who go and fetch the overlooked.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

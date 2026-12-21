@@ -1,6 +1,6 @@
 {
  "Command": "Do no work on the Day of Atonement",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "On the Day of Atonement, no manner of work may be done; it is a sabbath of rest.",
  "Commandment": "On the Day of Atonement, do no manner of work.",
  "Scripture": "Leviticus 23:31",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To rehearse God's saving acts at appointed seasons (Leviticus 23); Paul calls Christ our Passover (1 Corinthians 5:7).",
  "Function": "On the Day of Atonement, no manner of work might be done — the strictest work ban of the year, a ceremonial law matching the strictest holiness of the day. Its goal was to keep the whole nation still on the day their sins were covered, no labour competing with the high priest's work. It did not address a particular evil; its work was solemnity, not restraint. The total ban said the day belonged wholly to atonement, and nothing else was done in it.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Covenantal"
 }

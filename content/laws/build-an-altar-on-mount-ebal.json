@@ -1,6 +1,6 @@
 {
  "Command": "Build an Altar on Mount Ebal",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When Israel entered Canaan, they were to build an altar of uncut stones on Mount Ebal and set up the words of the law there.",
  "Commandment": "\"Thou shalt build an altar unto the LORD thy God, an altar of stones: thou shalt not lift up any iron tool upon them\" (Deuteronomy 27:5).",
  "Scripture": "Deuteronomy 27:1-8; Joshua 8:30-35",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To renew the covenant in the promised land, set the law before the whole nation, and provide sacrifice on the mount of cursing.",
  "Fulfillment": "Joshua built the altar after the victory at Ai, offered sacrifices, and read all the words of the law to the assembled people. The command was completed once, as Moses had directed.",
- "RevealsAboutGod": "God is serious about His covenant — blessings and curses alike — and He provides sacrifice and mercy in the very place of judgment."
+ "RevealsAboutGod": "God is serious about His covenant — blessings and curses alike — and He provides sacrifice and mercy in the very place of judgment.",
+ "Subcategory": "End-goal commands",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

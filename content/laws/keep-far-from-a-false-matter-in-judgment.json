@@ -1,6 +1,6 @@
 {
  "Command": "Keep far from a false matter in judgment",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Keep far from a false matter: a judge must not lend his court to a charge he knows to be false, nor condemn the innocent or justify the wicked on false evidence.",
  "Commandment": "Keep far from a false matter in judgment.",
  "Scripture": "Exodus 23:7",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: falsehood in judgment sheds innocent blood, so the judge must keep far from a false matter, not merely refrain from its grossest form.",
  "Function": "Here the Law works as Israel's civil code, ordering community life rather than temple worship. Keep far from a false matter. TRADITIONAL reading: falsehood in judgment sheds innocent blood, so the judge must keep far from a false matter, not merely refrain from its grossest form. It met the wrong where it lived. Innocent blood is the price when courts traffic in false matters.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Judicial procedures and evidence",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": "Role-specific"
 }

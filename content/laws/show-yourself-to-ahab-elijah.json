@@ -1,6 +1,6 @@
 {
  "Command": "Show Yourself to Ahab",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Elijah in the third year of drought: go, show yourself to Ahab, and God will send rain.",
  "Commandment": "Go, shew thyself unto Ahab; and I will send rain upon the earth.",
  "Scripture": "1 Kings 18:1",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was ending the drought He had sent on Israel for its Baal worship, and confronting Ahab face to face. The rain would return only when it was clear who the true God was.",
  "Fulfillment": "Elijah met Ahab, called Israel to Mount Carmel, and fire fell on the LORD's altar while Baal's prophets got silence (1 Kings 18). Then the rain came. The contest settled the question Elijah put to the people: how long halt ye between two opinions?",
- "RevealsAboutGod": "God does not share His glory with idols, and He answers openly. He also sends the rain again — judgment was never His last word for a people who would turn."
+ "RevealsAboutGod": "God does not share His glory with idols, and He answers openly. He also sends the rain again — judgment was never His last word for a people who would turn.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

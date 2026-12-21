@@ -1,6 +1,6 @@
 {
  "Command": "Rest on the first day of Unleavened Bread",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The first day of Unleavened Bread is a holy convocation of rest, opening the seven days of unleavened bread.",
  "Commandment": "Keep the first day of Unleavened Bread as a holy convocation and rest on it.",
  "Scripture": "Leviticus 23:7",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To rehearse God's saving acts at appointed seasons (Leviticus 23); Paul calls Christ our Passover (1 Corinthians 5:7).",
  "Function": "The feast week opened with a day of rest, a holy convocation — and that set-apart day is what makes this ceremonial. Its goal was to open the seven days of unleavened bread in worship rather than work, tying the feast to the haste of the departure from Egypt. It addressed no particular evil — its work was remembrance, not restraint. The rest said the week belonged to God first, and the bread and the memory followed from that.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Covenantal"
 }

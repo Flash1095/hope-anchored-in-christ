@@ -1,6 +1,6 @@
 {
  "Command": "Shave Your Head and Divide the Hair",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Ezekiel to shave his head and beard with a sword, then burn, strike, and scatter the hair in thirds.",
  "Commandment": "\"Take thee a sharp knife, take thee a barber's razor, and cause it to pass upon thine head and upon thy beard\" (Ezekiel 5:1).",
  "Scripture": "Ezekiel 5:1-17",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To show the exiles exactly how Jerusalem would fall, and that only a remnant would be preserved.",
  "Fulfillment": "Jerusalem fell by famine within the walls, sword in the streets, and exile for the survivors, in the proportions pictured. A remnant was kept, as the bound hairs promised.",
- "RevealsAboutGod": "God's judgment is measured and purposeful, never chaotic — and even in it, He keeps a remnant for Himself."
+ "RevealsAboutGod": "God's judgment is measured and purposeful, never chaotic — and even in it, He keeps a remnant for Himself.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

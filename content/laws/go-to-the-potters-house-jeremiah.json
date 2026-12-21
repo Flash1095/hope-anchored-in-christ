@@ -1,6 +1,6 @@
 {
  "Command": "Go to the Potter's House",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Jeremiah: arise, go down to the potter's house, and there hear God's words.",
  "Commandment": "Arise, and go down to the potter's house, and there I will cause thee to hear my words.",
  "Scripture": "Jeremiah 18:2",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was teaching Jeremiah — and through him, Judah — that nations are clay in the Potter's hand. He can reshape, and He can also break and remake, according to how the clay responds.",
  "Fulfillment": "Jeremiah watched the marred vessel made again into another vessel, and God applied it: if a nation turns from evil, He relents; if it does evil, He withdraws the good He planned (Jeremiah 18). The lesson framed all of Jeremiah's preaching to a Judah that refused to be reshaped.",
- "RevealsAboutGod": "God is sovereign over nations, yet He genuinely responds to repentance. The clay is never in charge, but the Potter is merciful to clay that yields."
+ "RevealsAboutGod": "God is sovereign over nations, yet He genuinely responds to repentance. The clay is never in charge, but the Potter is merciful to clay that yields.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Follow Me — James and John",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Jesus called the sons of Zebedee from mending nets in their father's boat, and they left boat and father to follow Him.",
  "Commandment": "\"And he called them. And they immediately left the ship and their father, and followed him\" (Matthew 4:21-22).",
  "Scripture": "Matthew 4:21-22; Mark 1:19-20",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To call the sons of thunder into apostolic service.",
  "Fulfillment": "They followed immediately; James died by Herod's sword, John wrote the Gospel and Revelation.",
- "RevealsAboutGod": "God asks for first place, not leftovers, and gives far more than He takes."
+ "RevealsAboutGod": "God asks for first place, not leftovers, and gives far more than He takes.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

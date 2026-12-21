@@ -1,6 +1,6 @@
 {
  "Command": "Store Up Grain for the Famine",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After interpreting Pharaoh's dreams, Joseph advised Egypt to gather and store grain through seven years of plenty so the land would survive seven years of famine.",
  "Commandment": "Let Pharaoh appoint officers over the land, gather the food of the good years, lay up grain under Pharaoh's authority, and keep food in the cities for the famine to come.",
  "Scripture": "Genesis 41:33-36",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "Egypt was to gather grain during seven plentiful years so that food would be ready when seven years of famine came.",
  "Fulfillment": "Joseph stored grain in the cities until it was beyond measure, and when famine covered the earth, people from all countries came to Egypt to buy. Jacob's sons came too, and the family was preserved. Joseph later told his brothers that God had sent him ahead to preserve life, which is exactly what the stored grain did.",
- "RevealsAboutGod": "God reveals what is coming and provides the means to endure it. His providence works through wise planning, not only through sudden miracles."
+ "RevealsAboutGod": "God reveals what is coming and provides the means to endure it. His providence works through wise planning, not only through sudden miracles.",
+ "Subcategory": "End-goal commands",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

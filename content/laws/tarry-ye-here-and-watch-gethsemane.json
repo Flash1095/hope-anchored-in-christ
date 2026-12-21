@@ -1,6 +1,6 @@
 {
  "Command": "Tarry Ye Here and Watch — Gethsemane",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "In Gethsemane Jesus asked Peter, James, and John to watch with Him one hour while He prayed in agony.",
  "Commandment": "\"Tarry ye here, and watch with me\" (Matthew 26:38).",
  "Scripture": "Matthew 26:36-46",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To share His watch and warn against temptation.",
  "Fulfillment": "The disciples slept, scattered, and later learned to watch in prayer after Pentecost.",
- "RevealsAboutGod": "God's Son truly sorrowed, and truly submitted; He understands our weakness."
+ "RevealsAboutGod": "God's Son truly sorrowed, and truly submitted; He understands our weakness.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

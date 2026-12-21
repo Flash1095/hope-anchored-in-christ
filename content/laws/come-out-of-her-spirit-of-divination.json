@@ -1,6 +1,6 @@
 {
  "Command": "Come Out of Her — the Spirit of Divination",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Philippi, a slave girl with a spirit of divination followed Paul for many days until, grieved, he commanded the spirit in Jesus' name to come out of her.",
  "Commandment": "\"I command thee in the name of Jesus Christ to come out of her. And he came out the same hour\" (Acts 16:18).",
  "Scripture": "Acts 16:16-18",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To free the girl from the spirit and silence a testimony God had not sent.",
  "Fulfillment": "The spirit came out the same hour; her masters, seeing their gain gone, had Paul and Silas beaten and imprisoned, where God saved the jailer.",
- "RevealsAboutGod": "God sets captives free even when freedom is bad for business. His authority needs no help from darkness."
+ "RevealsAboutGod": "God sets captives free even when freedom is bad for business. His authority needs no help from darkness.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

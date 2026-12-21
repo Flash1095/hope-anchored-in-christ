@@ -1,6 +1,6 @@
 {
  "Command": "Take Ten Pieces",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "The prophet Ahijah met Jeroboam alone on the road, tore his new garment into twelve pieces, and told Jeroboam to take ten. The torn cloth pictured what God would do: rend ten tribes from Solomon's house because of Solomon's idolatry, leaving one tribe for David's sake.",
  "Commandment": "\"Take thee ten pieces: for thus saith the LORD, the God of Israel, Behold, I will rend the kingdom out of the hand of Solomon, and will give ten tribes to thee:\" (1 Kings 11:31, KJV)",
  "Scripture": "1 Kings 11:29-39",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To tell Jeroboam he would rule ten tribes, and to make clear the division was God's judgment, not Jeroboam's achievement.",
  "Fulfillment": "After Solomon died, the ten tribes rejected Rehoboam and made Jeroboam king, exactly as Ahijah had said. But Jeroboam did not take the condition to heart; he set up golden calves at Bethel and Dan, and his house was cut off. The torn kingdom stayed torn until both halves fell, yet God preserved David's line until the true King came from it.",
- "RevealsAboutGod": "God keeps covenant and judges sin at the same time. He did not forget David, and He did not excuse Solomon."
+ "RevealsAboutGod": "God keeps covenant and judges sin at the same time. He did not forget David, and He did not excuse Solomon.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific; Covenantal"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Hide the Linen Girdle",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Jeremiah to wear a linen belt, then bury it by the Euphrates until it rotted, as a picture of Judah's pride.",
  "Commandment": "\"Take the girdle that thou hast got... and arise, go to Euphrates, and hide it there in a hole of the rock\" (Jeremiah 13:4).",
  "Scripture": "Jeremiah 13:1-11",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To show Judah, in a form they could not unsee, that their pride had ruined the very purpose for which God had bound them to Himself.",
  "Fulfillment": "Jeremiah dug up the girdle 'marred, profitable for nothing,' and within a generation Babylon carried Judah away. The picture and the reality matched exactly.",
- "RevealsAboutGod": "God made His people to cling to Him and be His praise. He grieves, more than He gloats, when they ruin themselves."
+ "RevealsAboutGod": "God made His people to cling to Him and be His praise. He grieves, more than He gloats, when they ruin themselves.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Appoint a king over Israel",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Deuteronomy 17:15 commands setting a king over Israel when the people ask: 'thou shalt in any wise set him king over thee, whom the LORD thy God shall choose.' The king is God's choice, from among Israel's brethren.",
  "Commandment": "Appoint as king over Israel the man whom the LORD your God chooses, from among your brethren.",
  "Scripture": "Deuteronomy 17:15",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: Israel's desire for a king like the nations is answered by God's choice, not by the people's preference alone (Deuteronomy 17:14-15).",
  "Function": "Deuteronomy 17:15 commands setting a king over Israel when the people ask. A civil law, and a practical one: it settled how neighbours lived side by side. Scripture gives the context: Israel's desire for a king like the nations is answered by God's choice, not by the people's preference alone. The Law's answer was a working one. The Israelite monarchy has passed.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Kingship and government",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Role-specific"
 }

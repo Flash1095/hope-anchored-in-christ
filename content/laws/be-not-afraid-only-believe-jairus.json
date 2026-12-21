@@ -1,6 +1,6 @@
 {
  "Command": "Be Not Afraid, Only Believe — Jairus",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When word came that Jairus' daughter was dead, Jesus told the synagogue ruler not to fear, only to believe.",
  "Commandment": "\"Be not afraid, only believe\" (Mark 5:36).",
  "Scripture": "Mark 5:35-43; Luke 8:49-56",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To sustain Jairus' faith until his daughter was raised.",
  "Fulfillment": "Jesus entered, took the child by the hand, and she arose and walked.",
- "RevealsAboutGod": "God meets the worst news with His presence and a call to trust."
+ "RevealsAboutGod": "God meets the worst news with His presence and a call to trust.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

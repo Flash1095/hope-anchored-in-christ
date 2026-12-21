@@ -1,6 +1,6 @@
 {
  "Command": "Suffer It to Be So Now",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "John hesitated to baptize Jesus, knowing his own need; Jesus told him to allow it, to fulfil all righteousness.",
  "Commandment": "\"Suffer it to be so now: for thus it becometh us to fulfil all righteousness\" (Matthew 3:15).",
  "Scripture": "Matthew 3:13-17",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To inaugurate Jesus' ministry and identify Him with those He came to save.",
  "Fulfillment": "John baptized Him, heaven opened, the Spirit descended as a dove, and the Father declared His beloved Son.",
- "RevealsAboutGod": "God delights in His Son's obedience and reveals Himself plainly at the appointed moment."
+ "RevealsAboutGod": "God delights in His Son's obedience and reveals Himself plainly at the appointed moment.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

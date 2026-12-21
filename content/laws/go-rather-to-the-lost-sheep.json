@@ -1,6 +1,6 @@
 {
  "Command": "Go Rather to the Lost Sheep of Israel",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Sending the twelve, Jesus directed them first to Israel's lost sheep, not to Gentiles or Samaritans.",
  "Commandment": "\"Go rather to the lost sheep of the house of Israel\" (Matthew 10:6).",
  "Scripture": "Matthew 10:5-7",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To offer the kingdom to Israel through the twelve.",
  "Fulfillment": "They preached 'the kingdom of heaven is at hand' throughout Israel's towns.",
- "RevealsAboutGod": "God keeps covenant order and fulfils His promises in sequence."
+ "RevealsAboutGod": "God keeps covenant order and fulfils His promises in sequence.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

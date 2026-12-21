@@ -1,6 +1,6 @@
 {
  "Command": "Follow Me — Peter and Andrew",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "By the Sea of Galilee Jesus called two fishermen from their nets to become fishers of men.",
  "Commandment": "\"Follow me, and I will make you fishers of men\" (Matthew 4:19).",
  "Scripture": "Matthew 4:18-20; Mark 1:16-18",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To gather the first disciples and begin forming fishers of men.",
  "Fulfillment": "They forsook their nets and followed; Peter later preached and thousands were gathered in.",
- "RevealsAboutGod": "God calls by name, in the middle of ordinary work, and equips those He calls."
+ "RevealsAboutGod": "God calls by name, in the middle of ordinary work, and equips those He calls.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

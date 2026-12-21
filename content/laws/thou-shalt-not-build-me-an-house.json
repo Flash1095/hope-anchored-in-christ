@@ -1,6 +1,6 @@
 {
  "Command": "Thou Shalt Not Build Me an House",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "David wanted to build God a house of cedar, but through Nathan God said no — David would not build God's house; instead, God would build David a house, promising that his son would build the temple and his throne would be established for ever.",
  "Commandment": "\"Go and tell my servant David, Thus saith the LORD, Shalt thou build me an house for me to dwell in? ... Also the LORD telleth thee that he will make thee an house. And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee... He shall build an house for my name, and I will stablish the throne of his kingdom for ever.\" (2 Samuel 7:5, 11-13)",
  "Scripture": "2 Samuel 7:4-17",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "David was to receive God's refusal humbly and trust that God would establish his house and raise up his seed to build the temple.",
  "Fulfillment": "Solomon built the temple, and though David's descendants lost the throne in exile, the promise was fulfilled in Jesus, the Son of David, whose kingdom the angel told Mary would have no end.",
- "RevealsAboutGod": "God cannot be housed or obligated by human plans, yet He freely binds Himself by promise and keeps His word for ever."
+ "RevealsAboutGod": "God cannot be housed or obligated by human plans, yet He freely binds Himself by promise and keeps His word for ever.",
+ "Subcategory": "End-goal commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific; Covenantal"
 }

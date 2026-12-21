@@ -1,6 +1,6 @@
 {
  "Command": "Lay Thine Hand upon Joshua",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Moses to take Joshua, a man in whom is the Spirit, lay his hand on him, and set him before Eleazar and the congregation as Israel's next leader.",
  "Commandment": "\"Take thee Joshua the son of Nun, a man in whom is the spirit, and lay thine hand upon him\" (Numbers 27:18).",
  "Scripture": "Numbers 27:12-23; Deuteronomy 31:1-8",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To appoint Joshua as Moses' successor and transfer leadership publicly before Moses' death.",
  "Fulfillment": "Moses laid his hands on Joshua and gave him a charge as commanded; after Moses died, Joshua led Israel across the Jordan.",
- "RevealsAboutGod": "God provides shepherds for His people and prepares them long before we see the need. He does not leave His flock leaderless."
+ "RevealsAboutGod": "God provides shepherds for His people and prepares them long before we see the need. He does not leave His flock leaderless.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

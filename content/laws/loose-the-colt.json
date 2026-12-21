@@ -1,6 +1,6 @@
 {
  "Command": "Loose the Colt",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Jesus sent two disciples into a village to untie a colt that had never been ridden and bring it to Him for His entry into Jerusalem.",
  "Commandment": "\"Go into the village over against you, and straightway ye shall find an ass tied, and a colt with her: loose them, and bring them unto me\" (Matthew 21:2).",
  "Scripture": "Matthew 21:1-7",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "That Jesus would enter Jerusalem as the prophesied humble King.",
  "Fulfillment": "The disciples brought the animals, laid their garments on the colt, and Jesus rode into Jerusalem while the crowds spread garments and branches before Him (Matthew 21:6-9).",
- "RevealsAboutGod": "God keeps His prophetic word down to small details, and He delights to use humble means for great purposes."
+ "RevealsAboutGod": "God keeps His prophetic word down to small details, and He delights to use humble means for great purposes.",
+ "Subcategory": "General",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

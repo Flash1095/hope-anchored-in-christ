@@ -1,6 +1,6 @@
 {
  "Command": "Prepare the Upper Room",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Jesus sent Peter and John to follow a man carrying a pitcher of water and prepare the Passover in the furnished upper room he would show them.",
  "Commandment": "\"Go and prepare us the passover, that we may eat\" (Luke 22:8).",
  "Scripture": "Luke 22:7-13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "That the Passover would be prepared in the appointed room for Jesus and His disciples.",
  "Fulfillment": "Peter and John found everything as Jesus had said, prepared the Passover, and that evening Jesus ate with the twelve and instituted the Lord's Supper (Luke 22:13-20).",
- "RevealsAboutGod": "God orders details we cannot see, and Jesus went to the cross willingly, not as a victim of circumstance."
+ "RevealsAboutGod": "God orders details we cannot see, and Jesus went to the cross willingly, not as a victim of circumstance.",
+ "Subcategory": "End-goal commands",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

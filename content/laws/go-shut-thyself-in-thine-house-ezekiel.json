@@ -1,6 +1,6 @@
 {
  "Command": "Go, Shut Thyself in Thine House",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Ezekiel to shut himself in his house, bound, and speak only when God opened his mouth.",
  "Commandment": "\"Go, shut thyself within thine house\" (Ezekiel 3:24).",
  "Scripture": "Ezekiel 3:22-27",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To sign Israel's refusal to hear and reserve Ezekiel's speech for God's words alone.",
  "Fulfillment": "Ezekiel remained bound and silent except when God spoke through him, until the fugitive arrived with news of Jerusalem's fall and his mouth was opened.",
- "RevealsAboutGod": "God controls the timing of His word. He can make even a prophet's silence preach."
+ "RevealsAboutGod": "God controls the timing of His word. He can make even a prophet's silence preach.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

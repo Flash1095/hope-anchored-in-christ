@@ -1,6 +1,6 @@
 {
  "Command": "Send Hagar and Ishmael Away",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When Sarah demanded that Hagar and Ishmael be cast out, God told Abraham to hearken to her voice, promising that Ishmael too would become a nation while the covenant line ran through Isaac.",
  "Commandment": "\"Let it not be grievous in thy sight because of the lad, and because of thy bondwoman; in all that Sarah hath said unto thee, hearken unto her voice; for in Isaac shall thy seed be called\" (Genesis 21:12).",
  "Scripture": "Genesis 21:8-21",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To confirm Isaac as the child of promise while still providing for Ishmael's future as a nation.",
  "Fulfillment": "Abraham sent Hagar and Ishmael away with bread and water; God met them in the wilderness of Beersheba, and Ishmael grew up under God's care.",
- "RevealsAboutGod": "God keeps His covenant line clear without abandoning those outside it. He hears the cry of a cast-out boy in the desert."
+ "RevealsAboutGod": "God keeps His covenant line clear without abandoning those outside it. He hears the cry of a cast-out boy in the desert.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

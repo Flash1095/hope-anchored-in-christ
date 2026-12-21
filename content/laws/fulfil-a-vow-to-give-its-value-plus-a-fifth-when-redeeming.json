@@ -1,6 +1,6 @@
 {
  "Command": "Fulfil a vow to give its value plus a fifth when redeeming",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: Fulfil a vow to give its value plus a fifth when redeeming (Leviticus 27:13). One who redeemed a vowed beast paid the priest's estimation plus a fifth part.",
  "Commandment": "Fulfil a vow to give its value plus a fifth when redeeming, as prescribed in Leviticus 27:13.",
  "Scripture": "Leviticus 27:13",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: fixed valuations kept vows honest and public, preventing both evasion and extravagant self-pricing. Scripture states the scale without a separate reason (Leviticus 27:1-29).",
  "Function": "One who redeemed a vowed beast paid the priest's estimation plus a fifth part — a ceremonial law of costly redemption. Its goal, traditionally, was to keep vows honest and public: redeeming what was vowed cost more than its value, so the vow was not taken lightly. The evil was the cheap buy-back, vowing freely and redeeming cheaply. It restrained that by the extra fifth: the redemption stung a little, and the vow was weighed before it was made.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

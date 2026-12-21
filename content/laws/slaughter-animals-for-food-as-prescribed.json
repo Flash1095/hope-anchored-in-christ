@@ -1,6 +1,6 @@
 {
  "Command": "Slaughter animals for food as prescribed",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "Animals slaughtered for food away from the sanctuary must be killed as the LORD commanded, so that ordinary meat-eating stays within God's order.",
  "Commandment": "Slaughter animals for food as the LORD has commanded, when you eat meat away from the sanctuary.",
  "Scripture": "Deuteronomy 12:21",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: the prescribed slaughter kept even ordinary meat-eating holy and distinct, with the blood duly dealt with (Deuteronomy 12:23-24).",
  "Function": "Animals slaughtered for food away from the sanctuary had to be killed as the LORD commanded — a ceremonial law that kept even ordinary eating holy. Its goal, traditionally, was to keep meat-eating within God's order, with the blood duly dealt with, once Israel lived too far from the sanctuary for every meal to come from it. The evil was lawless slaughter, meat taken with no regard for God's order. It restrained that by prescribing the killing itself: freedom at home, but within the command.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Tabernacle and temple",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

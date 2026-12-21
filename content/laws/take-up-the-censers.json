@@ -1,6 +1,6 @@
 {
  "Command": "Take Up the Censers",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After Korah's rebellion, when fire from the LORD consumed the 250 men offering incense, God told Moses to have Eleazar gather their censers and hammer them into plates for the altar.",
  "Commandment": "\"Speak unto Eleazar the son of Aaron the priest, that he take up the censers out of the burning, and scatter thou the fire yonder; for they are hallowed\" (Numbers 16:37).",
  "Scripture": "Numbers 16:35-40",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To remove the censers from the burning and make them a lasting warning against unauthorized approach to God.",
  "Fulfillment": "Eleazar gathered the 250 censers, they were beaten into broad plates covering the altar, and they stood as a sign to Israel as God commanded.",
- "RevealsAboutGod": "God is holy and guards the way of approach to Himself. He also turns judgment into instruction so others will not repeat the sin."
+ "RevealsAboutGod": "God is holy and guards the way of approach to Himself. He also turns judgment into instruction so others will not repeat the sin.",
+ "Subcategory": "Commands of judgment",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

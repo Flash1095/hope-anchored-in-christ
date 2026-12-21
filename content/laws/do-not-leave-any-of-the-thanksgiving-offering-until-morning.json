@@ -1,6 +1,6 @@
 {
  "Command": "Do not leave any of the thanksgiving offering until morning",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The thanksgiving peace offering was a shared holy meal; unlike other peace offerings, its flesh had to be eaten the same day, with nothing kept overnight.",
  "Commandment": "The flesh of the thanksgiving offering shall be eaten on the day it is offered; none of it shall be left until morning.",
  "Scripture": "Leviticus 7:15",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: thanksgiving was to be completed promptly, the holy meal eaten the same day rather than left to spoil or treated as common.",
  "Function": "The flesh of the thanksgiving offering had to be eaten on the day it was offered; none of it was left until morning — a ceremonial law of prompt thanks. Its goal, traditionally, was to complete thanksgiving promptly, the holy meal eaten the same day rather than left to spoil or treated as common. The evil was deferred gratitude, the thanksgiving meal stretched into leftovers and the thanks with it. It restrained that by the deadline: the meal belonged to the day of the offering.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Cast Salt into the Water",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Jericho, Elisha cast salt from a new bowl into the city's bad spring, and God healed the water so it no longer brought death or barrenness.",
  "Commandment": "\"Bring me a new cruse, and put salt therein\" (2 Kings 2:20); then, \"Thus saith the LORD, I have healed these waters\" (2 Kings 2:21).",
  "Scripture": "2 Kings 2:19-22",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To heal Jericho's water and to show Israel that Elisha truly stood in Elijah's place as God's prophet.",
  "Fulfillment": "Elisha cast the salt into the spring, and the water was healed from that day forward, just as he had spoken in the LORD's name.",
- "RevealsAboutGod": "God cares about ordinary needs like water and land, not only great national moments. He is the One who heals what is spoiled and brings life where death had settled in."
+ "RevealsAboutGod": "God cares about ordinary needs like water and land, not only great national moments. He is the One who heals what is spoiled and brings life where death had settled in.",
+ "Subcategory": "General",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

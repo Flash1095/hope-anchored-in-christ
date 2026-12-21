@@ -1,6 +1,6 @@
 {
  "Command": "Rest on the seventh day of Unleavened Bread",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The seventh day of Unleavened Bread is a holy convocation of rest, closing the seven days of unleavened bread.",
  "Commandment": "Keep the seventh day of Unleavened Bread as a holy convocation and rest on it.",
  "Scripture": "Leviticus 23:8",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To rehearse God's saving acts at appointed seasons (Leviticus 23); Paul calls Christ our Passover (1 Corinthians 5:7).",
  "Function": "The feast week closed as it began, with a day of rest — a ceremonial law of holy time. Its goal was to end the seven days of unleavened bread in worship rather than work, so the week that remembered the Exodus finished the way it started. No particular evil is in view here; its work was remembrance, not restraint. The closing rest gathered the whole week together: the haste, the flat bread, and the deliverance, all sealed with a day set apart.",
- "Duration": "Debated"
+ "Duration": "Debated",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Debated — study the principle",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Covenantal"
 }

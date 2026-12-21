@@ -1,6 +1,6 @@
 {
  "Command": "Do not enter a debtor's house to take his pledge",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "When you lend your brother anything, you shall not go into his house to fetch his pledge: you stand outside, and he brings the pledge out to you.",
  "Commandment": "Do not enter a debtor's house to take his pledge.",
  "Scripture": "Deuteronomy 24:10",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: that he may sleep in his own raiment, and bless thee (Deuteronomy 24:13). Here that dignity forbids entering the debtor's house for the pledge.",
  "Function": "A civil law, about neighbours under one government. When you lend your brother anything, you shall not go into his house to fetch his pledge. Scripture gives the reason: that he may sleep in his own raiment, and bless thee. The fence did real work. Dignity is part of justice: the lender may not invade the borrower's house to seize the pledge.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Property and inheritance",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": ""
 }

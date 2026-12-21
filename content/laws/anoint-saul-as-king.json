@@ -1,6 +1,6 @@
 {
  "Command": "Anoint Saul as King",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Samuel: anoint Saul to be captain over Israel against the Philistines.",
  "Commandment": "Thou shalt anoint Saul to be captain over my people Israel, that he may save my people out of the hand of the Philistines.",
  "Scripture": "1 Samuel 9:16; 1 Samuel 10:1",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was giving Israel the king it demanded, while making clear the kingdom was still His. Saul was chosen, anointed, and given another heart — the people's request granted, on God's terms.",
  "Fulfillment": "Samuel anointed Saul, the Spirit came upon him, and he was proclaimed king and won early victories (1 Samuel 10-11). But Saul's disobedience cost him the kingdom, and the anointing passed to David. The episode taught Israel that a king without obedience is no blessing.",
- "RevealsAboutGod": "God sometimes gives people what they insist on, and lets them learn from it. Even then He governs the outcome and prepares something better."
+ "RevealsAboutGod": "God sometimes gives people what they insist on, and lets them learn from it. Even then He governs the outcome and prepares something better.",
+ "Subcategory": "Commands of judgment",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

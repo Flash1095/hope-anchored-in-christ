@@ -1,6 +1,6 @@
 {
  "Command": "Do not leave second Passover meat until morning",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "None of the second Passover lamb may be left until morning; what remains is dealt with as the ordinance prescribes.",
  "Commandment": "Leave none of the second Passover lamb until the morning.",
  "Scripture": "Numbers 9:12",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated context: the men defiled by a dead body asked why they should be kept back from offering the LORD's offering — and God answered with a second date, not a refusal (Numbers 9:6-11).",
  "Function": "None of the second Passover lamb might be left until morning; what remained was dealt with as the ordinance prescribed — a ceremonial law of the second night. Its goal was to keep the same-night rule whole on the second date, the meal eaten within its appointed night as with the first. It did not address a particular evil; its work was remembrance and consistency, not restraint. The second Passover kept the first's urgency, and the morning found nothing left of the lamb.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Dietary laws",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

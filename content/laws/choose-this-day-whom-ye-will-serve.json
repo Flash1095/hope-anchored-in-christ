@@ -1,6 +1,6 @@
 {
  "Command": "Choose This Day Whom Ye Will Serve",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Shechem, near the end of his life, Joshua set the choice before Israel: serve the LORD who had brought them into the land, or serve the gods of their fathers and of the Amorites.",
  "Commandment": "\"Choose you this day whom ye will serve; whether the gods which your fathers served that were on the other side of the flood, or the gods of the Amorites, in whose land ye dwell: but as for me and my house, we will serve the LORD\" (Joshua 24:15).",
  "Scripture": "Joshua 24:14-15",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To force a deliberate, public decision at Shechem, so Israel would put away other gods and serve the LORD in sincerity and in truth.",
  "Fulfillment": "The people answered that they would serve the LORD, Joshua made a covenant with them that day, and a great stone was set up under the oak as a witness. Israel served the LORD all the days of Joshua and of the elders who outlived him, though the book of Judges shows how quickly a later generation forgot the choice made here.",
- "RevealsAboutGod": "God does not force Himself on people, and He does not accept a divided heart as service. He lays out what He has done and then calls for a real answer."
+ "RevealsAboutGod": "God does not force Himself on people, and He does not accept a divided heart as service. He lays out what He has done and then calls for a real answer.",
+ "Subcategory": "General",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Pack Your Baggage for Exile",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Ezekiel to pack an exile's bundle by day, dig through his wall at evening, and carry it out on his shoulder in the dark.",
  "Commandment": "\"Prepare thee stuff for removing, and remove by day in their sight\" (Ezekiel 12:3).",
  "Scripture": "Ezekiel 12:1-16",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To shatter the exiles' false hope and foretell Zedekiah's capture in detail.",
  "Fulfillment": "Zedekiah fled by night, was captured at Jericho, blinded after seeing his sons slain, and taken to Babylon, exactly as the sign described.",
- "RevealsAboutGod": "God warns His people in every way He can — words, pictures, acted signs — before judgment falls. No one is left without excuse."
+ "RevealsAboutGod": "God warns His people in every way He can — words, pictures, acted signs — before judgment falls. No one is left without excuse.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

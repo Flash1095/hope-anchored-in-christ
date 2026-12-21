@@ -1,6 +1,6 @@
 {
  "Command": "Cast the Tree into the Bitter Waters",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Marah, three days after the Red Sea, Israel found water too bitter to drink, and God showed Moses a tree to cast in so the waters were made sweet.",
  "Commandment": "\"And the LORD shewed him a tree, which when he had cast into the waters, the waters were made sweet\" (Exodus 15:25).",
  "Scripture": "Exodus 15:22-27",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To give Israel drinkable water and to teach them, right after the Exodus, that God heals and tests His people.",
  "Fulfillment": "Moses cast in the tree, the waters were made sweet, and Israel later came to Elim with its wells and palm trees.",
- "RevealsAboutGod": "God is our healer. He does not abandon His people in bitter places, and He provides in ways we would never devise."
+ "RevealsAboutGod": "God is our healer. He does not abandon His people in bitter places, and He provides in ways we would never devise.",
+ "Subcategory": "Faith-testing commands",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

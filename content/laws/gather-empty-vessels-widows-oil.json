@@ -1,6 +1,6 @@
 {
  "Command": "Gather Empty Vessels — the Widow's Oil",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Elisha told a widow in debt to borrow empty vessels from all her neighbours, then pour her one jar of oil into them behind a closed door.",
  "Commandment": "\"Go, borrow thee vessels abroad of all thy neighbours, even empty vessels; borrow not a few\" (2 Kings 4:3).",
  "Scripture": "2 Kings 4:1-7",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To pay the widow's debt, save her sons from slavery, and sustain the family on what remained.",
  "Fulfillment": "She gathered the vessels, poured until every one was full, sold the oil, paid the debt, and lived on the rest. The command was carried out once, exactly as Elisha said.",
- "RevealsAboutGod": "God sees the desperate and the overlooked. His provision is generous, and it often begins with the little already in our hands."
+ "RevealsAboutGod": "God sees the desperate and the overlooked. His provision is generous, and it often begins with the little already in our hands.",
+ "Subcategory": "End-goal commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory"
 }

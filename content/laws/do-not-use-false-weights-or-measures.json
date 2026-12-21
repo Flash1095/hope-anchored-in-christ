@@ -1,6 +1,6 @@
 {
  "Command": "Do not use false weights or measures",
- "Category": "Civil Law (Israel as a nation)",
+ "Category": "Civil and Judicial Laws",
  "Summary": "Scales, weights, and measures in trade must be true: no false balance, no double standard, one weight for buying and another for selling.",
  "Commandment": "Do not use false weights or measures.",
  "Scripture": "Leviticus 19:35",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Proverbs states the reason as God's own delight and abomination: a false balance is an abomination, but a just weight is his delight (Proverbs 11:1).",
  "Function": "A civil rule for life together: courts, property, neighbours — not the altar. Scales, weights, and measures in trade must be true: no false balance, no double standard. Proverbs states the reason as God's own delight and abomination: a false balance is an abomination, but a just weight is his delight. The command carried force, not just advice. Fraud in trade is theft disguised as business, and the false balance is its oldest instrument.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

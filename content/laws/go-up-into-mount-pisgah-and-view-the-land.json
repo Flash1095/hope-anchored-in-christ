@@ -1,6 +1,6 @@
 {
  "Command": "Go Up into Mount Pisgah and View the Land",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Because Moses had struck the rock at Meribah, God would not let him enter Canaan, but He told him to climb Mount Pisgah and see the whole promised land with his own eyes before he died.",
  "Commandment": "\"Get thee up into the top of Pisgah, and lift up thine eyes westward, and northward, and southward, and eastward, and behold it with thine eyes: for thou shalt not go over this Jordan\" (Deuteronomy 3:27).",
  "Scripture": "Deuteronomy 3:27; Deuteronomy 34:1-4",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To let Moses see the promised land God would give Israel, while making clear he would not enter it, and to pass the leadership to Joshua.",
  "Fulfillment": "Moses climbed Mount Nebo, to the top of Pisgah, saw all the land as God showed him, and died there in Moab. God buried him, and Joshua led Israel across the Jordan into the land Moses had viewed.",
- "RevealsAboutGod": "God keeps His word both in promise and in consequence. He is just with even His greatest servants, and He is gentle with them in their final hour."
+ "RevealsAboutGod": "God keeps His word both in promise and in consequence. He is just with even His greatest servants, and He is gentle with them in their final hour.",
+ "Subcategory": "General",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

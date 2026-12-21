@@ -1,6 +1,6 @@
 {
  "Command": "Set Bread and Water Before Them",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "Syrian raiders, struck blind and led into Samaria, are at the king of Israel's mercy; Elisha forbids killing them and orders a feast instead, and the raids stop.",
  "Commandment": "\"Thou shalt not smite them... set bread and water before them, that they may eat and drink, and go to their master.\" (2 Kings 6:22, KJV)",
  "Scripture": "2 Kings 6:18-23",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "The king was to feed the captured Syrians and send them back to their master alive.",
  "Fulfillment": "The king prepared a great feast, the Syrians ate and drank and returned home, and their raiding bands stopped coming into Israel. It echoes the later command to feed a hungry enemy and overcome evil with good, and it anticipates Jesus teaching love of enemies rather than revenge.",
- "RevealsAboutGod": "God can defeat enemies without destroying them, and His mercy extends even to armed men who came against His people. His deliverance leaves room for repentance and peace."
+ "RevealsAboutGod": "God can defeat enemies without destroying them, and His mercy extends even to armed men who came against His people. His deliverance leaves room for repentance and peace.",
+ "Subcategory": "General",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific"
 }

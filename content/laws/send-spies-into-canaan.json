@@ -1,6 +1,6 @@
 {
  "Command": "Send Spies into Canaan",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's command to Moses in the wilderness of Paran: send men to search the land of Canaan.",
  "Commandment": "Send thou men, that they may search the land of Canaan, which I give unto the children of Israel.",
  "Scripture": "Numbers 13:1-2",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was having the promised land searched before Israel's entry, a land He said He was giving them. The sending was His command, not man's hesitation.",
  "Fulfillment": "The twelve searched the land and brought back its fruit, but ten brought an evil report and the people believed the fear instead of the promise (Numbers 13:31-14:4). That generation died in the wilderness; Joshua and Caleb, who trusted, entered forty years later. Hebrews uses it as the great warning against unbelief (Hebrews 3:16-19).",
- "RevealsAboutGod": "God lets His people see what He is giving them, and He holds them responsible for what they do with what they see. The same facts can feed faith or fear; He judges the heart that chooses fear."
+ "RevealsAboutGod": "God lets His people see what He is giving them, and He holds them responsible for what they do with what they see. The same facts can feed faith or fear; He judges the heart that chooses fear.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

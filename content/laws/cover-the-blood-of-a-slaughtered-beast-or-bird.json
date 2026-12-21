@@ -1,6 +1,6 @@
 {
  "Command": "Cover the blood of a slaughtered beast or bird",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "When a beast or bird that may be eaten is hunted and killed, its blood must be poured out and covered with dust.",
  "Commandment": "When you hunt a beast or bird that may be eaten, pour out its blood and cover it with dust.",
  "Scripture": "Leviticus 17:13",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated reason: for the life of all flesh is the blood thereof (Leviticus 17:14).",
  "Function": "When a beast or bird that might be eaten was hunted and killed, its blood was poured out and covered with dust — a ceremonial law that honoured the life. Its goal was to treat the blood as what it was: the life itself, not to be left bare on the ground like common waste. The evil was treating life cheaply, spilling blood without regard. It restrained that by the covering — the hunter himself buried what he had shed, and the life was honoured even outside the sanctuary.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Atonement",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

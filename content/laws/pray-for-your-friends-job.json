@@ -1,6 +1,6 @@
 {
  "Command": "Pray for Your Friends",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God told Job's three friends to offer sacrifice, and said Job would pray for them and be accepted.",
  "Commandment": "\"My servant Job shall pray for you: for him will I accept\" (Job 42:8).",
  "Scripture": "Job 42:7-10",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To reconcile Job and his friends, vindicate Job, and restore him through forgiving intercession.",
  "Fulfillment": "Job prayed, God accepted him, and his captivity was turned — double of all he had lost, with family, honour, and long life restored.",
- "RevealsAboutGod": "God restores through forgiveness. He makes the wounded into intercessors and turns captivity into blessing."
+ "RevealsAboutGod": "God restores through forgiveness. He makes the wounded into intercessors and turns captivity into blessing.",
+ "Subcategory": "General",
+ "Period": "Wisdom and poetry",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

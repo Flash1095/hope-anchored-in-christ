@@ -1,6 +1,6 @@
 {
  "Command": "Write This for a Memorial — Amalek",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After Joshua defeated Amalek at Rephidim while Moses held up his hands, God told Moses to write the victory down and rehearse it to Joshua.",
  "Commandment": "\"Write this for a memorial in a book, and rehearse it in the ears of Joshua: for I will utterly put out the remembrance of Amalek from under heaven\" (Exodus 17:14).",
  "Scripture": "Exodus 17:8-16",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To preserve the memory of Amalek's attack and defeat, and to commit Joshua to God's promised judgment on Amalek.",
  "Fulfillment": "Moses wrote the memorial and built the altar; generations later Saul and then David struck Amalek, as God had sworn.",
- "RevealsAboutGod": "God remembers cruelty against the weak and does not let it pass. He also teaches His people to remember His victories in writing, not by vague feeling."
+ "RevealsAboutGod": "God remembers cruelty against the weak and does not let it pass. He also teaches His people to remember His victories in writing, not by vague feeling.",
+ "Subcategory": "Commands of judgment",
+ "Period": "Mosaic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

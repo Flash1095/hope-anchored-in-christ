@@ -1,6 +1,6 @@
 {
  "Command": "Write, Blessed Are the Dead",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After the warning against worshipping the beast, a voice from heaven told John to write that the dead who die in the Lord are blessed, resting from their labours.",
  "Commandment": "\"Write, Blessed are the dead which die in the Lord from henceforth: Yea, saith the Spirit, that they may rest from their labours; and their works do follow them\" (Revelation 14:13).",
  "Scripture": "Revelation 14:13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To comfort and strengthen the saints under pressure with God's written blessing on those who die in the Lord.",
  "Fulfillment": "John wrote the blessing as commanded, and it stands in the book for every generation of believers facing loss, persecution, or death itself.",
- "RevealsAboutGod": "God blesses His dying saints and gives them rest. He remembers their labours, and death in Christ is gain, not defeat."
+ "RevealsAboutGod": "God blesses His dying saints and gives them rest. He remembers their labours, and death in Christ is gain, not defeat.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

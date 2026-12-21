@@ -1,6 +1,6 @@
 {
  "Command": "Hide at Cherith, Go to Zarephath",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's drought-exile commands to Elijah: hide by the brook Cherith, then go to Zarephath and dwell there.",
  "Commandment": "Get thee hence, and turn thee eastward, and hide thyself by the brook Cherith; then arise, get thee to Zarephath, and dwell there.",
  "Scripture": "1 Kings 17:3; 1 Kings 17:9",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was preserving His prophet during the drought and judgment, and providing for a widow in Sidon — Jezebel's own country. Even in a famine God was feeding His own, one day at a time.",
  "Fulfillment": "Ravens brought Elijah bread and flesh at Cherith, and at Zarephath the widow's barrel of meal and cruse of oil did not fail until the rain returned (1 Kings 17). Her son was even raised from the dead. Jesus cited this widow as proof God's grace has always reached outsiders (Luke 4:25-26).",
- "RevealsAboutGod": "God provides in unlikely places through unlikely means, and He does not forget one widow in a foreign land. His care is personal, daily, and exact."
+ "RevealsAboutGod": "God provides in unlikely places through unlikely means, and He does not forget one widow in a foreign land. His care is personal, daily, and exact.",
+ "Subcategory": "Mission-specific commands",
+ "Period": "Israel's history",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

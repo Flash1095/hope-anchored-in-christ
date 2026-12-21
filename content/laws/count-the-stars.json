@@ -1,6 +1,6 @@
 {
  "Command": "Count the Stars",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "When Abram feared he would die childless, God brought him outside at night and told him to count the stars, promising his seed would be just as uncountable.",
  "Commandment": "\"Look now toward heaven, and tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be\" (Genesis 15:5).",
  "Scripture": "Genesis 15:1-6",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To assure Abram that his descendants would be beyond counting, despite his present childlessness.",
  "Fulfillment": "Abram believed God, and it was counted to him for righteousness. Isaac was born in due time, and Abraham's seed multiplied as promised.",
- "RevealsAboutGod": "God meets honest fear with assurance, not rebuke. He delights to be believed, and He counts faith as righteousness."
+ "RevealsAboutGod": "God meets honest fear with assurance, not rebuke. He delights to be believed, and He counts faith as righteousness.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Role-specific; Covenantal"
 }

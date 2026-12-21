@@ -1,6 +1,6 @@
 {
  "Command": "Fear Not, Paul; Thou Must Be Brought Before Caesar",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "In the worst of the storm, an angel stood by Paul at night and told him not to fear: he must stand before Caesar, and God had given him all who sailed with him.",
  "Commandment": "\"Fear not, Paul; thou must be brought before Caesar: and, lo, God hath given thee all them that sail with thee\" (Acts 27:24).",
  "Scripture": "Acts 27:21-25",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To assure Paul he would reach Caesar and that every life aboard would be preserved, so he could encourage the ship's company.",
  "Fulfillment": "Paul believed God, told the men to be of good cheer, and though the ship was wrecked, all reached land alive and Paul was later brought to Rome.",
- "RevealsAboutGod": "God's purposes are not sunk by storms or by other people's bad decisions. He speaks peace to His servants in the middle of the danger, not only after it."
+ "RevealsAboutGod": "God's purposes are not sunk by storms or by other people's bad decisions. He speaks peace to His servants in the middle of the danger, not only after it.",
+ "Subcategory": "General",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

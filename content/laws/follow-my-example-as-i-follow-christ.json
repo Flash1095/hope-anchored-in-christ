@@ -1,6 +1,6 @@
 {
  "Command": "Follow My Example as I Follow Christ",
- "Category": "Apostolic Commands (the early church)",
+ "Category": "Apostolic and Church Commands",
  "Summary": "Paul's imitation command: be followers of me, even as I also am of Christ — and mark those who walk after the same pattern.",
  "Commandment": "Be ye followers of me, even as I also am of Christ.",
  "Scripture": "1 Corinthians 11:1; Philippians 3:17",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "TRADITIONAL reading: to make mature example a legitimate, if subordinate, guide for newer believers.",
  "Function": "Paul offers himself only insofar as he follows Christ — imitation is conditional and mediated. The apostles gave this one, not Moses — the civil, ceremonial, and moral division does not sort it. Its goal, on the TRADITIONAL reading, was to make mature example a legitimate, if subordinate, guide for newer believers. The evil it addressed was exampleless discipleship — new believers with no pattern to walk in. It restrained that evil by the pattern itself: follow me as I follow Christ, and mark those who walk after the same pattern.",
- "Duration": "For all time"
+ "Duration": "For all time",
+ "Subcategory": "Christian conduct",
+ "Period": "Apostolic period",
+ "Audience": "The church",
+ "AppliesToday": "Directly applicable today",
+ "AlsoIs": ""
 }

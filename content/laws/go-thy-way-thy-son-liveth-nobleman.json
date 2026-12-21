@@ -1,6 +1,6 @@
 {
  "Command": "Go Thy Way, Thy Son Liveth — the Nobleman",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "A royal official begged Jesus to come down and heal his dying son; Jesus sent him home with only a word.",
  "Commandment": "\"Go thy way; thy son liveth\" (John 4:50).",
  "Scripture": "John 4:46-54",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To heal the son and bring a household to faith.",
  "Fulfillment": "The servants met him with news of recovery; he and his house believed.",
- "RevealsAboutGod": "God honours faith that rests on His word without visible proof."
+ "RevealsAboutGod": "God honours faith that rests on His word without visible proof.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "Ministry of Jesus",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ"
 }

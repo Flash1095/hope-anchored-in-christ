@@ -1,6 +1,6 @@
 {
  "Command": "Aeneas, Arise and Make Thy Bed",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "At Lydda, Peter found Aeneas, who had kept his bed eight years with palsy, and told him Jesus Christ made him whole.",
  "Commandment": "\"Aeneas, Jesus Christ maketh thee whole: arise, and make thy bed. And he arose immediately\" (Acts 9:34).",
  "Scripture": "Acts 9:32-35",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To restore Aeneas and turn the people of Lydda and Sharon to the Lord.",
  "Fulfillment": "Aeneas arose immediately, and all who dwelt at Lydda and Saron saw him and turned to the Lord.",
- "RevealsAboutGod": "God counts the years we think He has forgotten. His healing restores both body and dignity."
+ "RevealsAboutGod": "God counts the years we think He has forgotten. His healing restores both body and dignity.",
+ "Subcategory": "End-goal commands",
+ "Period": "Apostolic period",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": ""
 }

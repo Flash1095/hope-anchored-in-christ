@@ -1,6 +1,6 @@
 {
  "Command": "Carry out the laws of tzara'at",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The whole tzara'at procedure is carried out as Leviticus 13–14 prescribes: the priest examines skin and house, the unclean cries 'Unclean, unclean,' the house is purified, the cleansed person shaves, washes, and brings offerings.",
  "Commandment": "Carry out the laws of tzara'at as prescribed: priestly examination, separation while unclean, and the offerings of cleansing.",
  "Scripture": "Leviticus 14:2",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To order who could approach worship while ceremonially unclean and how they were restored. TRADITIONAL reading: with the temple order ended, these washings no longer bind believers; Jesus' touch restored those the laws isolated (Mark 1:40-45; Luke 8:43-48).",
  "Function": "The whole tzara'at procedure was carried out as Leviticus 13–14 prescribes: the priest examined skin and house, the unclean cried 'Unclean, unclean,' the cleansed person shaved, washed, and brought offerings — a ceremonial law of examination and return. Its goal was to keep the camp holy and give the afflicted a road back to worship. The evil was the disease left unjudged, spreading through the camp with no priest to name it. It restrained that by the procedure: examine, separate, purify, and bring the cleansed one back.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Sacrifices and offerings",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

@@ -1,6 +1,6 @@
 {
  "Command": "Restore the Man His Wife — Abimelech",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "After Abimelech king of Gerar took Sarah into his house, God warned him in a dream to restore her to Abraham, who would pray for him so he would live.",
  "Commandment": "\"Now therefore restore the man his wife; for he is a prophet, and he shall pray for thee, and thou shalt live\" (Genesis 20:7).",
  "Scripture": "Genesis 20:1-18",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To restore Sarah to Abraham, protect the promise, and spare Abimelech through Abraham's prayer.",
  "Fulfillment": "Abimelech restored Sarah with gifts and land, Abraham prayed, and God healed Abimelech and his household.",
- "RevealsAboutGod": "God protects His promise even when His people falter, and He deals justly with outsiders. He can speak to anyone, anywhere, to accomplish His purpose."
+ "RevealsAboutGod": "God protects His promise even when His people falter, and He deals justly with outsiders. He can speak to anyone, anywhere, to accomplish His purpose.",
+ "Subcategory": "End-goal commands",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory; Role-specific"
 }

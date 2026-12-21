@@ -1,6 +1,6 @@
 {
  "Command": "Leave Your Country",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God's call command to Abram: get out of his country, kindred, and father's house to a land God would show him.",
  "Commandment": "Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee.",
  "Scripture": "Genesis 12:1",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "God was separating Abram to make of him a great nation and to bring blessing to all families of the earth through his seed. One man's departure was the start of the whole covenant story.",
  "Fulfillment": "Abram departed as commanded and came into Canaan (Genesis 12:4-5). The promise ran forward through Israel to Christ, in whom Paul says the blessing of Abraham comes on the Gentiles (Galatians 3:14). Hebrews holds up the leaving itself as faith: he went out, not knowing where he went (Hebrews 11:8).",
- "RevealsAboutGod": "God calls people out before He shows them everything, and His purposes are bigger than the one He calls. He blesses one man in order to bless the world through him."
+ "RevealsAboutGod": "God calls people out before He shows them everything, and His purposes are bigger than the one He calls. He blesses one man in order to bless the world through him.",
+ "Subcategory": "General",
+ "Period": "Creation and before Moses",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Covenantal"
 }

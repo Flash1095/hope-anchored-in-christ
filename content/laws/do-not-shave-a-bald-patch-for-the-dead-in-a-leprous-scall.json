@@ -1,6 +1,6 @@
 {
  "Command": "Do not shave a bald patch for the dead in a leprous scall",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "In examining a scall, the priest must not have the bald patch shaved away: the scall is left so its spreading or healing can be judged after seven days.",
  "Commandment": "Do not shave the bald patch in a leprous scall; let the priest examine it unshaved.",
  "Scripture": "Leviticus 13:33",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "To order who could approach worship while ceremonially unclean and how they were restored. TRADITIONAL reading: with the temple order ended, these washings no longer bind believers; Jesus' touch restored those the laws isolated (Mark 1:40-45; Luke 8:43-48).",
  "Function": "In examining a scall, the priest must not have the bald patch shaved away: the scall was left so its spreading or healing could be judged after seven days — a ceremonial law of preserving the evidence. Its goal was to keep the priest's judgment honest, the patch left unshaved so the disease could be seen truly. The evil was tampering with the signs. It restrained that by forbidding the shave: the patch stayed, and the priest judged what was really there.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }

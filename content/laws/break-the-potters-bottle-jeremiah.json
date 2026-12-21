@@ -1,6 +1,6 @@
 {
  "Command": "Break the Potter's Bottle",
- "Category": "One-time Commands (to a person, for a moment)",
+ "Category": "Specific and Situational Commands",
  "Summary": "God sent Jeremiah to buy a clay bottle, gather the elders, and smash it in the valley of Hinnom.",
  "Commandment": "\"Then shalt thou break the bottle in the sight of the men that go with thee\" (Jeremiah 19:10).",
  "Scripture": "Jeremiah 19:1-13",
@@ -18,5 +18,10 @@
  "Duration": "One-time",
  "Goal": "To declare that Jerusalem's judgment was now irreversible, as a shattered bottle cannot be made whole again.",
  "Fulfillment": "Babylon besieged and destroyed Jerusalem, and the valley of Hinnom became a place of burial, as God said. Pashur, who beat Jeremiah for it, died in exile.",
- "RevealsAboutGod": "God warns before He judges, and He warns in ways no one can misunderstand. His patience is real, and so is its end."
+ "RevealsAboutGod": "God warns before He judges, and He warns in ways no one can misunderstand. His patience is real, and so is its end.",
+ "Subcategory": "Prophetic-sign commands",
+ "Period": "The prophets",
+ "Audience": "Individual or group, for a moment",
+ "AppliesToday": "Historically specific — principle may apply",
+ "AlsoIs": "Protective / regulatory; Prophetic / foreshadowing Christ; Role-specific"
 }

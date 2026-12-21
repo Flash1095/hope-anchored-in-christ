@@ -1,6 +1,6 @@
 {
  "Command": "A priest shall not profane holy things",
- "Category": "Ceremonial Law (worship and sacrifice)",
+ "Category": "Ceremonial and Ritual Laws",
  "Summary": "The command: A priest shall not profane holy things (Leviticus 22:15). Priests were not to profane the holy things of Israel which they offered to the LORD, lest they bear the iniquity of trespass.",
  "Commandment": "A priest shall not profane holy things.",
  "Scripture": "Leviticus 22:15",
@@ -15,5 +15,10 @@
  "LastReviewed": "",
  "Purpose": "Scripture's stated ground: the holy things are the LORD's, set apart for the priesthood (Leviticus 22:3-16).",
  "Function": "Priests were not to profane the holy things of Israel which they offered to the LORD — a ceremonial law aimed at the guardians themselves. Its goal was to keep the men who handled holy things from making them common, since the priests were the very ones who could profane them. The evil was careless handling by holy hands, the slow blurring of sacred and ordinary. It restrained that by laying the iniquity of trespass on the priest who profaned, so the guardians guarded themselves.",
- "Duration": "Until fulfilled"
+ "Duration": "Until fulfilled",
+ "Subcategory": "Priests and Levites",
+ "Period": "Mosaic period",
+ "Audience": "Israel as a nation",
+ "AppliesToday": "Fulfilled in Christ — principle may apply",
+ "AlsoIs": "Prophetic / foreshadowing Christ; Role-specific"
 }
