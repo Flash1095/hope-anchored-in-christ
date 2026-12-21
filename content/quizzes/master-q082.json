@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What is at the heart of the dispute over Isaiah naming Cyrus (Isaiah 44:28), and what circularity must both sides avoid?",
+ "OptionA": "Whether Babylon fell; Daniel's kingdoms are unrelated",
+ "OptionB": "The date of Isaiah 40-66: dating it late because it names Cyrus, then denying it is prophecy because it is late, assumes the conclusion",
+ "OptionC": "Cyrus's decree in Ezra 1, which critics and traditional readers both deny",
+ "OptionD": "Whether Cyrus existed; no one disputes the date of Isaiah",
+ "CorrectAnswer": "B",
+ "Explanation": "Traditional readers see sixth-century-and-earlier prediction fulfilled when Cyrus freed the exiles; critics date Isaiah 40-66 to the exile or later. The same dating issue underlies Daniel's kingdoms, where both readings should be stated fairly.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Isaiah 44:28; Daniel 2:44; Ezra 1:2-3",
+ "Slug": "master-q082",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

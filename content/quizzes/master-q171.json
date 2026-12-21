@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "In a conversation, someone says, 'Faith is believing without evidence, so we have nothing to discuss.' What should you do first, according to this module?",
+ "OptionA": "Present all your evidence immediately, before the moment passes.",
+ "OptionB": "Point out that their definition is foolish and move on.",
+ "OptionC": "Agree with the definition to keep the peace, even though you do not hold it.",
+ "OptionD": "Listen and ask clarifying questions — 'What do you mean by faith? What would count as evidence for you?' — surfacing hidden assumptions, defining terms, and building on common ground before answering.",
+ "CorrectAnswer": "D",
+ "Explanation": "Most failed conversations fail before evidence is mentioned, because nobody listened. Clarifying questions reveal assumptions and separate stated obstacles from actual ones.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "James 1:19",
+ "Slug": "master-q171",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

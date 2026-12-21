@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which pairing of apologetic approaches is correct?",
+ "OptionA": "Classical: reason and natural theology first, then historical evidence for Christ. Evidential: start with facts such as the resurrection and let evidence accumulate. Presuppositional: everyone interprets evidence through prior commitments, so neutrality is a myth. Reformed epistemology: belief in God can be properly basic, like belief in other minds.",
+ "OptionB": "Classical: belief needs no reasons of any kind. Evidential: presuppose the Bible and refuse all questions. Presuppositional: collect facts with no prior commitments. Reformed epistemology: only laboratory proof counts as knowledge.",
+ "OptionC": "Classical: tell stories only. Evidential: argue from feelings. Presuppositional: start with fine-tuning data. Reformed epistemology: win by debating technique.",
+ "OptionD": "All four approaches are identical in method and differ only in name.",
+ "CorrectAnswer": "A",
+ "Explanation": "The approaches are honorable complements, not rival teams. Each suits different people and questions, and the cumulative-case approach gathers strands from several of them.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Romans 1:20",
+ "Slug": "master-q169",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

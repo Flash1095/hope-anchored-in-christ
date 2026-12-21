@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Someone says, 'Universities had to escape the church to become places of real learning.' What does the module reply?",
+ "OptionA": "Universities were founded in opposition to Christianity from the start.",
+ "OptionB": "Faith requires anti-intellectualism, so the charge should be embraced.",
+ "OptionC": "Disputation meant arguing only one side and punishing questions.",
+ "OptionD": "Give the history fairly: universities and liberal-arts schools developed in medieval Christian Europe, disputation formally argued both sides, and real failures like Galileo are admitted rather than hidden.",
+ "CorrectAnswer": "D",
+ "Explanation": "'The fear of the LORD is the beginning of knowledge' (Proverbs 1:7) and the Bereans were commended for searching Scripture daily (Acts 17:11). Anti-intellectualism betrays rather than protects the faith; fear of inquiry has at times dishonored it, and that too is owned.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Proverbs 1:7; Acts 17:11; Colossians 2:3",
+ "Slug": "master-q124",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

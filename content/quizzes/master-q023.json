@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "The fine-tuning argument, as the lesson frames it, asks which three explanations best account for life-permitting constants?",
+ "OptionA": "Chance, necessity, or design",
+ "OptionB": "Chance, ignorance, or tradition",
+ "OptionC": "Design, design, or design",
+ "OptionD": "Necessity, impossibility, or irrelevance",
+ "CorrectAnswer": "A",
+ "Explanation": "Many constants fall in narrow life-permitting ranges; the lesson weighs chance, physical necessity, and design without overstating the case.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Romans 1:20",
+ "Slug": "master-q023",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

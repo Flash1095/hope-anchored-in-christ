@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "In the argument from desire, how should a naturalistic account of how a longing arose be weighed?",
+ "OptionA": "A. Explaining a desire's origin automatically shows its object is unreal.",
+ "OptionB": "B. Natural explanations should not be heard at all.",
+ "OptionC": "C. The argument is a mathematical proof that leaves no room for debate.",
+ "OptionD": "D. A mechanism may explain part of the longing, but the excess beyond survival still needs explaining; origin is not the same as unreality.",
+ "CorrectAnswer": "D",
+ "Explanation": "Hunger arising naturally does not make food unreal. The lesson grants evolutionary mechanisms in part and asks why longing outruns survival and sharpens with partial fulfillment.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Psalm 16:11",
+ "Slug": "master-q044",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

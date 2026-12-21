@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Why does the lesson call the origin of biological information, rather than mere chemistry, the hard part of abiogenesis?",
+ "OptionA": "Because DNA contains no information",
+ "OptionB": "Because proteins form easily in any mixture of amino acids",
+ "OptionC": "Because the specified sequences in DNA and RNA direct protein-building, and only a tiny fraction of amino-acid sequences fold into working proteins",
+ "OptionD": "Because living and nonliving chemistry are identical",
+ "CorrectAnswer": "C",
+ "Explanation": "The challenge is specified information: sequences that direct the cell's machinery, when almost all possible sequences do not function.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 139:14",
+ "Slug": "master-q025",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

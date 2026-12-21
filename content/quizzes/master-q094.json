@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "How do redemption, propitiation, and victory relate as meanings of the cross, and where does the moral-example view fit?",
+ "OptionA": "They are complementary: a ransom price paid, God's wrath satisfied, and powers triumphed over; moral example is true as far as it goes but insufficient alone",
+ "OptionB": "Propitiation means God was bought off by an unwilling victim",
+ "OptionC": "Works plus the cross together complete salvation",
+ "OptionD": "They are rival theories, only one of which can be true",
+ "CorrectAnswer": "A",
+ "Explanation": "1 Peter 1:18-19 (redemption price), Romans 3:25 (propitiation), and Colossians 2:15 (victory) describe one offering, sufficient and unrepeatable (Hebrews 10:14); works cannot save.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Romans 3:25; Colossians 2:15; Hebrews 10:14",
+ "Slug": "master-q094",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

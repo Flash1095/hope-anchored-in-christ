@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "In the Christian account, what do the image of God and the Fall each explain?",
+ "OptionA": "The image means humans are gods; the Fall is only a myth with no explanatory role",
+ "OptionB": "The image explains human dignity and purpose; the Fall explains why a very good creation is now marked by sin, suffering, and death",
+ "OptionC": "The Fall means creation was evil from the beginning",
+ "OptionD": "Human purpose is unrelated to God's nature",
+ "CorrectAnswer": "B",
+ "Explanation": "Genesis 1:27 grounds dignity and stewardship, Genesis 1:31 calls creation very good, and Genesis 3 explains its corruption — holding both together rather than choosing one.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Genesis 1:27; Genesis 1:31; Genesis 3:15",
+ "Slug": "master-q087",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

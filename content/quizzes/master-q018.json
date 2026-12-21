@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Plantinga's evolutionary argument against naturalism claims that if naturalism and unguided evolution are both true, then:",
+ "OptionA": "Evolution cannot produce any survival-enhancing behavior",
+ "OptionB": "Human beings would have no cognitive faculties at all",
+ "OptionC": "Selection for survival does not guarantee true beliefs, giving a defeater for trusting our faculties — including the belief in naturalism itself",
+ "OptionD": "Christians are guaranteed to reason without error",
+ "CorrectAnswer": "C",
+ "Explanation": "Selection favors adaptive behavior, not necessarily true belief, so naturalism plus evolution undercuts trust in the faculties that produced belief in naturalism.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Proverbs 1:7",
+ "Slug": "master-q018",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

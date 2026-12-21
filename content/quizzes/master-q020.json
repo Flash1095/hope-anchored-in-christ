@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Hume's problem of induction, as the lesson presents it, is that reasoning from past to future:",
+ "OptionA": "Has never worked in practice",
+ "OptionB": "Is forbidden by the scientific method",
+ "OptionC": "Assumes the uniformity of nature that it is trying to prove, so induction alone cannot ground science's foundation",
+ "OptionD": "Proves that nature is not uniform",
+ "CorrectAnswer": "C",
+ "Explanation": "Science depends on nature's order persisting, but past success only supports that if uniformity is already assumed.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Genesis 8:22",
+ "Slug": "master-q020",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

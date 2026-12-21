@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "In the modal ontological argument, what is the mirror argument, and why does it matter?",
+ "OptionA": "A parallel argument from 'possibly, no maximally great being exists' to God's non-existence, showing the debate turns on which possibility claim is genuinely coherent",
+ "OptionB": "An argument that mirrors and therefore proves the original argument",
+ "OptionC": "A claim that possible worlds can be seen in mirrors",
+ "OptionD": "An objection that modal logic may never be used in theology",
+ "CorrectAnswer": "A",
+ "Explanation": "Both possibility claims cannot be true together, so the argument becomes a contest over the possibility premise — its stated strength and limitation.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Malachi 3:6",
+ "Slug": "master-q016",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

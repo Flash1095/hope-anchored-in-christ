@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A view grounds dignity in rationality and self-awareness. What is the lesson's fair criticism of that grounding?",
+ "OptionA": "A. Rationality is unimportant and should play no part in ethics.",
+ "OptionB": "B. It proves that human rights are gifts governments may revoke.",
+ "OptionC": "C. It draws a line that can leave infants and people with profound cognitive loss outside full dignity.",
+ "OptionD": "D. It is identical to grounding dignity in the image of God.",
+ "CorrectAnswer": "C",
+ "Explanation": "The lesson grants that reason and sentience matter, but argues each capacity- or agreement-based line excludes someone; the vulnerable are the test case.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Matthew 25:40",
+ "Slug": "master-q036",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

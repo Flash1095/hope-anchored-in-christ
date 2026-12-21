@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Why can the major religions not all be true in the same sense, even though their followers deserve respect?",
+ "OptionA": "Because only one religion has sincere, kind followers.",
+ "OptionB": "Because they contradict one another on God, the self, and salvation — for example, Hinduism teaches the self is ultimately one with Brahman and reborn, classic Buddhism denies a permanent self, Islam teaches God has no son, and Christianity teaches one God in three persons whose Son died and rose.",
+ "OptionC": "Because religious claims are feelings, and feelings cannot be compared.",
+ "OptionD": "Because every religion except one was invented for political control.",
+ "CorrectAnswer": "B",
+ "Explanation": "Contradictory claims cannot all be true in the same sense. Respecting people does not require pretending their beliefs agree when they do not.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "John 14:6",
+ "Slug": "master-q165",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

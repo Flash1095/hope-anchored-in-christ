@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which pairing correctly distinguishes justification from sanctification?",
+ "OptionA": "Justification is the lifelong process of becoming Christlike; sanctification is God's one-time legal verdict.",
+ "OptionB": "Justification and sanctification are two names for exactly the same process, so assurance rises and falls with performance.",
+ "OptionC": "Justification is God's complete legal declaration that the believing sinner is righteous in Christ; sanctification is the lifelong, progressive transformation that follows.",
+ "OptionD": "Justification is earned by sanctification once a believer is holy enough.",
+ "CorrectAnswer": "C",
+ "Explanation": "Justification is a verdict, complete at faith, resting on Christ's righteousness reckoned to the believer (Romans 5:1); sanctification is the progressive process of being conformed to Christ (Philippians 2:12-13). Confusing verdict with process destroys assurance, which rests on the Giver's promise, not the receiver's performance.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Romans 5:1; Philippians 2:12-13",
+ "Slug": "master-q098",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A ruler enacts a law that is legal under his own constitution but treats a whole class of people as less than human. How does the natural-law tradition described in Module 65 judge that law, and why?",
+ "OptionA": "It is just, because whatever a lawful authority enacts defines justice",
+ "OptionB": "It can be genuinely unjust, because human laws are measured against a moral order built into creation that binds rulers as well as subjects",
+ "OptionC": "It is unjust only if a majority of citizens vote against it",
+ "OptionD": "It cannot be judged at all, because morality is whatever each culture prefers",
+ "CorrectAnswer": "B",
+ "Explanation": "Natural law holds that moral order is built into creation and knowable by reason, so a statute violating it is not merely unpopular but unjust. Nathan confronting David and Daniel refusing Nebuchadnezzar illustrate a law above the ruler; the image of God and the fallenness of rulers also ground constitutional limits and rights of conscience.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Micah 6:8",
+ "Slug": "master-q129",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

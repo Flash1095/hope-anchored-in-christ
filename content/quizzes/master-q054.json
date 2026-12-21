@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Where does Hume's objection to miracles beg the question, in the lesson's critique?",
+ "OptionA": "A. It treats testimony as relevant evidence for extraordinary events.",
+ "OptionB": "B. Its 'uniform experience' dismisses the very reports under examination in advance because miracles do not happen.",
+ "OptionC": "C. It admits that meteorites were once dismissed and later accepted.",
+ "OptionD": "D. It distinguishes nature's ordinary course from God's action within it.",
+ "CorrectAnswer": "B",
+ "Explanation": "If laws describe God's ordinary governance, they are not a cage. Testimony that is early, multiple, and against interest can establish extraordinary events.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "John 10:37-38",
+ "Slug": "master-q054",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

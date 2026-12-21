@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Why does the lesson describe sin as both bondage and rebellion?",
+ "OptionA": "Rebellion means people can free themselves whenever they choose",
+ "OptionB": "The two descriptions contradict each other, so one must be dropped",
+ "OptionC": "Bondage means people are never responsible",
+ "OptionD": "Sinners are enslaved and cannot free themselves by willpower alone, yet they willfully turn to their own way — so rescue, not mere advice, is needed",
+ "CorrectAnswer": "D",
+ "Explanation": "John 8:34 calls the sinner sin's servant; Isaiah 53:6 says all have turned to their own way. Guilt is removed by forgiveness, though consequences may remain; alternative explanations of evil are compared fairly.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "John 8:34; Isaiah 53:6; Romans 6:23",
+ "Slug": "master-q092",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

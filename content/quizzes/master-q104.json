@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A man whose believing wife died despite much prayer says, 'Either God couldn't heal her or He didn't care.' Which distinctions does the module offer — without diagnosing her death?",
+ "OptionA": "Permission versus approval, and discipline versus punishment: God allows much He hates, the righteous do suffer (Psalm 34:19), and Jesus Himself wept at a grave (John 11:35).",
+ "OptionB": "Her death proves her faith was defective, since the righteous are always healed.",
+ "OptionC": "God approved of her death and delighted in it, so grief is unbelief.",
+ "OptionD": "Discipline means God was punishing her for a hidden sin her husband should identify.",
+ "CorrectAnswer": "A",
+ "Explanation": "Permitting evil for now is not approving it, and fatherly discipline aimed at growth is not retributive punishment — and neither may be confidently assigned to a particular death. Redemptive purpose means God brings good out of evil without the evil being good, and eternal restoration (Romans 8:18) answers suffering without minimizing it.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Psalm 34:19; John 11:35; Romans 8:18",
+ "Slug": "master-q104",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

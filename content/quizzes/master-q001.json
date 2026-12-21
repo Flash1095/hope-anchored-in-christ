@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "In the lesson's rope-versus-chain picture, what makes a cumulative case different from a single-argument approach?",
+ "OptionA": "It requires every strand to be proven beyond any possible doubt before belief is reasonable",
+ "OptionB": "Many lines of evidence converge on one conclusion, so the case can hold even if one strand is weakened",
+ "OptionC": "It links arguments in sequence so that each one depends entirely on the one before it",
+ "OptionD": "It avoids evidence altogether and rests on personal experience alone",
+ "CorrectAnswer": "B",
+ "Explanation": "A chain fails if one link breaks; a rope of converging strands holds because no single strand carries the whole weight.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Ecclesiastes 4:12",
+ "Slug": "master-q001",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

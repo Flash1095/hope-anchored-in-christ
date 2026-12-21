@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "How does Romans 3:26 — God 'just, and the justifier of him which believeth in Jesus' — resolve the tension between mercy and justice?",
+ "OptionA": "Love means God never judges evil",
+ "OptionB": "At the cross God remains just while justifying believers, so mercy and justice meet rather than compete",
+ "OptionC": "God sets justice aside in order to be merciful",
+ "OptionD": "God sets mercy aside in order to be just",
+ "CorrectAnswer": "B",
+ "Explanation": "Holiness and love, mercy and justice, interpret one another; wrath is God's settled opposition to evil, not a temper loss. The cross displays the attributes together.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Romans 3:26; Psalm 103:8",
+ "Slug": "master-q089",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

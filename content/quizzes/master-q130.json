@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which answer best explains both Christianity's historic encouragement of art and science and the honest counterweight the course insists on naming?",
+ "OptionA": "Art and science flourished only where the church was absent, and Christians contributed nothing of note",
+ "OptionB": "The church funded art purely for vanity, so no theological reason for creativity exists",
+ "OptionC": "Christians valued beauty but believed the material world was evil, so they avoided studying nature",
+ "OptionD": "Belief in a rational Creator, a world called very good, and God incarnate in flesh gave reasons to make and to investigate — while iconoclasm, censorship, and patronage serving power must also be admitted",
+ "CorrectAnswer": "D",
+ "Explanation": "Creation and incarnation underlie centuries of patronage, Gothic architecture, Bach's Soli Deo Gloria, and believing scientists from Newton to Mendel. The same lesson concedes image-smashing, censorship, and cathedrals built by taxing the poor; telling the whole story is apologetics, not advertising.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 19:1",
+ "Slug": "master-q130",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

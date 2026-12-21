@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A tree exists but might not have existed, and depends on soil, water, and light. In the lesson's terms, the tree's existence is:",
+ "OptionA": "Contingent — it exists, but its non-existence is possible and it depends on conditions outside itself",
+ "OptionB": "Necessary — its non-existence is impossible",
+ "OptionC": "A brute fact that may not be questioned",
+ "OptionD": "Self-explanatory, needing no reason at all",
+ "CorrectAnswer": "A",
+ "Explanation": "Contingent things receive their existence from beyond themselves; necessary existence cannot fail and its reason lies in the being's own nature.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Acts 17:28",
+ "Slug": "master-q013",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

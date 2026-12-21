@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which statement best captures the lesson's view of beauty?",
+ "OptionA": "A. Beauty is partly objective — grounded in form, order, and proportion — and partly received through subjective taste.",
+ "OptionB": "B. Beauty is only private feeling, so a sunset and a rubbish heap are truly equal.",
+ "OptionC": "C. Beauty is only objective, so honest people can never differ in taste.",
+ "OptionD": "D. Beauty exists only where human beings are present to invent it.",
+ "CorrectAnswer": "A",
+ "Explanation": "Some judgments can be better than others and people can learn to see beauty, yet memory and association shape individual response. Both sides are kept.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Psalm 19:1",
+ "Slug": "master-q041",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which statement captures Hindu belief without flattening its diversity?",
+ "OptionA": "All Hindus worship one personal god and reject reincarnation",
+ "OptionB": "Hinduism has a single creed every adherent must sign",
+ "OptionC": "Karma is a god who forgives sins on request",
+ "OptionD": "Brahman is ultimate reality, infinite and beyond name and form, while bhakti devotion loves personal deities such as Krishna or Shiva; karma is the moral law of cause and effect bearing fruit across lives",
+ "CorrectAnswer": "D",
+ "Explanation": "Hindu traditions are enormously diverse, from Advaita's teaching that atman is finally identical with Brahman to heartfelt devotion to a personal god. Karma's moral seriousness is real; the Christian assessment asks whether a system without forgiveness is finally good news.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Galatians 6:7",
+ "Slug": "master-q147",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

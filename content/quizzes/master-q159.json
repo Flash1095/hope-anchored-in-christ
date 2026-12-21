@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A friend produces an internet list of Bible 'contradictions' and says the text was corrupted and written to control people. Which approach follows Module 80?",
+ "OptionA": "Deny that any manuscript variants or real difficulties exist",
+ "OptionB": "Answer every item on the list in one sitting without reading the passages",
+ "OptionC": "Take one item and read both passages in context and genre; note that textual criticism compares manuscripts and most variants are spelling or word order overturning no doctrine; and observe that the text rebukes the powerful — 'it shall not be so among you'",
+ "OptionD": "Agree that genre and context are irrelevant to what a text affirms",
+ "CorrectAnswer": "C",
+ "Explanation": "Showing the method matters more than winning a point, and remaining difficulties are admitted honestly. A book written to control people would be an odd place to find rulers judged, servants exalted, and leaders told not to lord it over others (Matthew 20:25-26).",
+ "Difficulty": "Medium",
+ "ScriptureReference": "2 Timothy 2:15",
+ "Slug": "master-q159",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

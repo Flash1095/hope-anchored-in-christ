@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Before examining particular miracle reports, what fair starting point does the lesson ask for?",
+ "OptionA": "A. Assume naturalism, so miracles are impossible in principle.",
+ "OptionB": "B. Assume every miracle story ever told is true.",
+ "OptionC": "C. If God exists and made nature's order, He could act within it; ruling miracles out beforehand begs the question.",
+ "OptionD": "D. Miracles must be performed on demand to count as signs.",
+ "CorrectAnswer": "C",
+ "Explanation": "Miracles are presented as divine authentication and acts of compassion, not party tricks. Each claim is then weighed on its evidence.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Acts 2:22",
+ "Slug": "master-q053",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

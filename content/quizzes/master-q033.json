@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A friend says, 'I am an atheist and a good person, so the moral argument fails.' What distinction does the lesson use in reply?",
+ "OptionA": "A. Moral values are real, but moral duties are only cultural preferences.",
+ "OptionB": "B. Knowing right from wrong is different from grounding what makes it objectively binding.",
+ "OptionC": "C. Atheists can know moral rules only by borrowing them from the Bible.",
+ "OptionD": "D. Good behaviour proves that objective morality does not exist.",
+ "CorrectAnswer": "B",
+ "Explanation": "The argument does not deny that atheists can know and do good. It asks what foundation makes values and duties objectively true and binding, rather than merely preferred.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Romans 2:14-15",
+ "Slug": "master-q033",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

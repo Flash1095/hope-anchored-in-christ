@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "How does the lesson handle apparent contradictions and hard passages?",
+ "OptionA": "Force a harmonization onto every difficulty, however strained",
+ "OptionB": "Honestly: seek coherence of God's character and redemption, consider context and genre, and admit the limits of harmonization where difficulties remain",
+ "OptionC": "Treat every difficulty as proof the whole Bible is incoherent",
+ "OptionD": "Deny that any passage is hard to understand",
+ "CorrectAnswer": "B",
+ "Explanation": "Peter himself calls some things in Paul 'hard to be understood' (2 Peter 3:16). Mercy and wrath, and Abraham justified by faith (Genesis 15:6), are read within one continuous redemption, without pretending every difficulty is solved.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Exodus 34:6; Genesis 15:6; 2 Peter 3:16",
+ "Slug": "master-q076",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

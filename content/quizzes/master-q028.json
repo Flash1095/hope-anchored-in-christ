@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "How does the lesson evaluate irreducible complexity alongside natural selection?",
+ "OptionA": "Selection explains nothing and should be ignored",
+ "OptionB": "Irreducible complexity — matched parts where removing one destroys function — raises the assembly question, while selection, mutation, and variation genuinely explain real change and must be stated at their strongest",
+ "OptionC": "Irreducible complexity proves every detail of Genesis",
+ "OptionD": "Natural selection and design inferences can never be compared by the same standards",
+ "CorrectAnswer": "B",
+ "Explanation": "Both are weighed by common standards: whether a demonstrated unguided pathway exists, and whether the pattern matches what minds produce.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "1 Thessalonians 5:21",
+ "Slug": "master-q028",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

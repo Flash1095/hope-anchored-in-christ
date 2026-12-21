@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A Muslim friend says the original Gospel agreed with the Quran but Christians corrupted it. Which reply answers historically and respectfully?",
+ "OptionA": "Deny that Muslims have any reason for the corruption claim",
+ "OptionB": "Point to biblical manuscripts that predate Islam and ask when, where, and by whom the text could have been changed everywhere without leaving a trace, while stating the Muslim view fairly",
+ "OptionC": "Claim the Quran was copied from the Bible, ending the discussion",
+ "OptionD": "Agree that no ancient manuscripts of the New Testament exist",
+ "CorrectAnswer": "B",
+ "Explanation": "The corruption claim explains why the Bible differs from the Quran, and Muhammad is confessed as the final prophet. The historical test is the manuscript record before Islam; the theological difference remains salvation by grace through faith versus a record weighed in mercy.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Ephesians 2:8",
+ "Slug": "master-q146",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

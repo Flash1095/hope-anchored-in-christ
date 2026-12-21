@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "An atheist friend lives generously and says, 'I don't need God to be moral — and look at the hypocrites in church.' Which response reflects this module?",
+ "OptionA": "Atheists cannot really do good deeds, so his generosity must be an act.",
+ "OptionB": "Church hypocrisy proves Christianity is false, since true beliefs always produce perfect followers.",
+ "OptionC": "He can practice morality without believing in God; the harder question is what grounds objective obligation, and hypocrisy is a charge only because Christ's own standard condemns the hypocrite — real failures should be admitted, not excused.",
+ "OptionD": "Morality is whatever each culture prefers, so neither side can criticize the other.",
+ "CorrectAnswer": "C",
+ "Explanation": "The module separates practicing morality from grounding it, and treats hypocrisy as a violation of Christianity's own standard rather than a refutation of it. Judging Christianity by its worst followers and atheism by its best thinkers is not fairness.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Matthew 22:39",
+ "Slug": "master-q164",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which statement best captures this module's teaching on justice and reform?",
+ "OptionA": "Charity is only guilt money and recruiting, as prison reform and orphan care show.",
+ "OptionB": "Biblical justice means equal outcomes enforced regardless of conduct and guilt assigned by group.",
+ "OptionC": "Justice is whatever the current fashion calls social justice, and Scripture should borrow the slogan without examination.",
+ "OptionD": "Biblical justice is right treatment of persons under God's standard — honest courts, protection for widow, orphan, stranger, and prisoner (Micah 6:8; Matthew 25:36) — the conviction behind prison reformers like John Howard and Elizabeth Fry, orphan care, and humanitarian organizations.",
+ "CorrectAnswer": "D",
+ "Explanation": "'Do justly, and to love mercy, and to walk humbly with thy God' (Micah 6:8); 'relieve the oppressed, judge the fatherless, plead for the widow' (Isaiah 1:17). The modern phrase 'social justice' is used in varying senses, so Scripture, not fashion, defines justice — while charities that failed or abused trust are admitted honestly.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Micah 6:8; Matthew 25:36; Isaiah 1:17",
+ "Slug": "master-q128",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A skeptic says, 'Religious experiences are just brain chemistry. Scientists can trigger them with magnets, so yours is explained away.' What is the module's reply?",
+ "OptionA": "Brain involvement is irrelevant and should never be studied.",
+ "OptionB": "Any experience that seems real must be accepted without defeaters of any kind.",
+ "OptionC": "Mechanism is not object: vision also has brain chemistry, and that does not make trees illusions; experiences are rational to trust under the principle of credulity unless specific defeaters apply.",
+ "OptionD": "Triggered experiences prove all religious experience is veridical.",
+ "CorrectAnswer": "C",
+ "Explanation": "The principle of credulity says a seeming presence is rationally believed unless defeaters — fever, deception, contradiction — apply in the particular case. Psychological and neurological explanations must be weighed fairly without overclaiming either way; explaining how an experience is mediated does not by itself settle whether its object is real.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 34:8; Acts 9:3-6; John 20:27-28",
+ "Slug": "master-q113",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

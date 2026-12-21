@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A student says, 'If you'd been born in Saudi Arabia you'd be a Muslim. Belief is geography, not evidence.' Which reply is fairest and most consistent with the module?",
+ "OptionA": "Deny that upbringing influences belief at all.",
+ "OptionB": "Concede that upbringing and the uneven distribution of belief are real weights, note the same influence applies to his unbelief, and distinguish a belief's origin from its truth.",
+ "OptionC": "Argue that because belief tracks birthplace, all religions are equally true.",
+ "OptionD": "Reply that knowing God exists and loving God are the same thing, as James 2:19 shows.",
+ "CorrectAnswer": "B",
+ "Explanation": "Religious disagreement and distribution of belief are faced honestly in this module. Origin and truth are different questions, and the test cuts both ways. James 2:19 actually distinguishes mere assent ('the devils also believe, and tremble') from trusting, loving faith (Hebrews 11:1).",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Hebrews 11:1; James 2:19; Psalm 13:1",
+ "Slug": "master-q106",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

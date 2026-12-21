@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What is the difference between rational certainty and absolute certainty in the lesson?",
+ "OptionA": "Rational certainty is weaker because it ignores evidence; absolute certainty uses evidence",
+ "OptionB": "Rational certainty is confidence strong enough to act on, grounded in evidence, while admitting error is conceivable; absolute certainty leaves no possible room for error",
+ "OptionC": "They are identical, and the lesson uses the terms interchangeably",
+ "OptionD": "Rational certainty applies only to mathematics; absolute certainty applies to everyday life",
+ "CorrectAnswer": "B",
+ "Explanation": "Most of what we know, including by testimony, rests on rational certainty rather than the no-possible-error standard of mathematics or definitions.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "1 Corinthians 13:12",
+ "Slug": "master-q006",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

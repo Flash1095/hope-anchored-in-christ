@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A skeptic says, 'You eat shellfish and wear mixed fabrics. You pick and choose which laws to follow.' What distinction answers him?",
+ "OptionA": "Christians may ignore any law they find inconvenient.",
+ "OptionB": "All Mosaic laws bind all people in exactly the same way today, including dietary and purity rules.",
+ "OptionC": "Covenant-specific commands given to Israel's national and ceremonial life differ from universal moral teaching reflecting God's character; ceremonies were shadows of Christ (Colossians 2:17), as Mark 7 and Acts 10 show.",
+ "OptionD": "The Old Testament has no moral teaching relevant to anyone today.",
+ "CorrectAnswer": "C",
+ "Explanation": "Ritual purity pictured holiness and the need for cleansing; 'what God hath cleansed, that call not thou common' (Acts 10:15). Moral teaching grounded in God's character and the image of God (Genesis 9:6) endures. Reading ancient law with flat literalism, ignoring covenant context, is not how any ancient document is read.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Colossians 2:17; Acts 10:15; Genesis 9:6",
+ "Slug": "master-q110",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

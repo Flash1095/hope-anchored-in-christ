@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "How does the lesson define biblical faith, in contrast to belief against or without evidence?",
+ "OptionA": "Trust in God based on who He has shown Himself to be, working together with reason and evidence",
+ "OptionB": "Believing something precisely because there is no evidence for it",
+ "OptionC": "A feeling of certainty that needs no grounds",
+ "OptionD": "Accepting only what can be repeated in a laboratory",
+ "CorrectAnswer": "A",
+ "Explanation": "Biblical faith is trust grounded in God's demonstrated character; Hebrews 11:1 and Acts 1:3 present faith and evidence together, not as rivals.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Hebrews 11:1",
+ "Slug": "master-q005",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

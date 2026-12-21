@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What are the seven facts every worldview must face, and what is the rule of the test?",
+ "OptionA": "Existence, order, consciousness, morality, evil, death, and meaning; the question is not which worldview has no hard things — every one does — but which deals with all the facts with the fewest leftovers, with contenders stated fairly in terms their holders would recognize.",
+ "OptionB": "Wealth, health, fame, comfort, safety, pleasure, and success; the winner is whichever promises the most.",
+ "OptionC": "Only existence and order; a worldview may ignore consciousness, evil, and death if it explains physics.",
+ "OptionD": "The seven facts are whichever three each worldview prefers, and the test is rigged afterward.",
+ "CorrectAnswer": "A",
+ "Explanation": "No worldview gets to pick its favorite facts and ignore the rest. Atheism, pantheism, deism, and Christianity are introduced fairly before being tested.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Ecclesiastes 3:11",
+ "Slug": "master-q185",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

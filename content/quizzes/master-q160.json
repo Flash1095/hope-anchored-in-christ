@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "'Constantine invented Jesus' divinity at Nicaea and picked the Bible books to keep power.' Which reply fits the timeline Module 80 presents?",
+ "OptionA": "Jesus' divinity was confessed and the writings circulated in the first century — Paul already cites appearances to above five hundred at once — councils settled disputes by appeal to Scripture rather than inventing the faith, and the canon was recognized as apostolic, consistent, and widely used, not arbitrarily chosen",
+ "OptionB": "Nicaea did invent the divinity of Christ, but for good reasons",
+ "OptionC": "No Christian writings existed before the fourth century",
+ "OptionD": "The canon was chosen by lot at a single council",
+ "CorrectAnswer": "A",
+ "Explanation": "Legendary development and pagan-copying charges must compete on the earliness and quality of testimony: 'we have not followed cunningly devised fables' (2 Peter 1:16), and Luke wrote so readers might know certainty (Luke 1:1-4). Recognition over time is not arbitrary invention.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "1 Corinthians 15:6",
+ "Slug": "master-q160",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

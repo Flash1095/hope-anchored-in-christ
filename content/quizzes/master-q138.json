@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A skeptic demands absolute proof of God before believing anything, yet trusts history, other minds, and science without absolute proof. What is the Module 69 response?",
+ "OptionA": "Agree that certainty is required for every belief",
+ "OptionB": "Apply skepticism consistently, including to skepticism itself: most human knowledge lacks complete freedom from doubt, so ask what level of evidence would honestly suffice and whether withholding belief has become avoidance",
+ "OptionC": "Tell him doubt is forbidden for honest people",
+ "OptionD": "Offer a mathematical demonstration of the resurrection",
+ "CorrectAnswer": "B",
+ "Explanation": "Certainty in the absolute sense is not how history or science works. Consistent skepticism tests its own standard, stays corrigible, and distinguishes reasonable suspension of judgment from a standard no claim could meet.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Proverbs 18:17",
+ "Slug": "master-q138",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Why does the swoon theory fail on the lesson's evidence?",
+ "OptionA": "A. A half-dead survivor of scourging, nails, spear, and burial could not plausibly convince followers he had conquered death, and Roman executioners were professionals.",
+ "OptionB": "B. Jesus was never scourged or buried according to the sources.",
+ "OptionC": "C. Substitution theories have strong early evidence.",
+ "OptionD": "D. Pilate and the Sanhedrin had no roles in the death.",
+ "CorrectAnswer": "A",
+ "Explanation": "The theory must also explain the sealed tomb and the transformation of followers. Substitution theories likewise lack early evidence and must explain away every witness.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "John 19:34",
+ "Slug": "master-q056",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

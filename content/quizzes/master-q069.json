@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What distinction does the lesson draw about the church and the New Testament canon?",
+ "OptionA": "The church created the books' authority by voting them in at a council",
+ "OptionB": "Apostolic books were recognized as authoritative because of their apostolic origin and use; councils recognized rather than created that authority",
+ "OptionC": "Any book read in any church automatically became canon",
+ "OptionD": "The canon was fixed by a single decree in the first century",
+ "CorrectAnswer": "B",
+ "Explanation": "Canon means the recognized rule or list. Criteria such as apostolic authority and widespread use preceded later lists like the Muratorian list; recognition is distinguished from creation.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "2 Peter 3:16; Colossians 4:16",
+ "Slug": "master-q069",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

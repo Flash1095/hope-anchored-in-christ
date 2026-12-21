@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which outside witness is matched correctly with what the lesson says he confirms?",
+ "OptionA": "A. Pliny the Younger — Jesus was executed under Pontius Pilate in Tiberius' reign.",
+ "OptionB": "B. Josephus — Christians sang hymns to Christ as to a god about AD 112.",
+ "OptionC": "C. Tacitus — James was the brother of Jesus who was called Christ.",
+ "OptionD": "D. Tacitus — Christus suffered the extreme penalty under Pontius Pilate, and the movement broke out again.",
+ "CorrectAnswer": "D",
+ "Explanation": "Josephus mentions James and Jesus' crucifixion; Pliny reports hymns to Christ as to a god. Tacitus confirms the execution under Pilate. Together they undermine mythicism.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Acts 26:26",
+ "Slug": "master-q048",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

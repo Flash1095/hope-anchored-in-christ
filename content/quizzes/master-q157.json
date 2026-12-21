@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "'If God created everything, who created God — and if He needs no creator, neither does the universe.' Which answer avoids special pleading?",
+ "OptionA": "God created Himself at the beginning of time",
+ "OptionB": "The claim is not that everything needs a creator, but that things which begin and depend need explanation; a necessary being exists by its own nature without beginning, and every worldview stops somewhere — the question is which stopping place explains most",
+ "OptionC": "Questions about origins are forbidden",
+ "OptionD": "Occam's razor proves the universe is necessary",
+ "CorrectAnswer": "B",
+ "Explanation": "'From everlasting to everlasting, thou art God' (Psalm 90:2). Occam's razor cuts entities that do no work, not the explanation that does most; and Christianity is not unfalsifiable or a god-of-the-gaps, since it stakes itself on the resurrection (1 Corinthians 15:14).",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Psalm 90:2",
+ "Slug": "master-q157",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

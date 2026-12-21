@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Why do deism, pantheism, and a finite god fail the test for a rational, moral, personal source?",
+ "OptionA": "They fail because their followers are insincere.",
+ "OptionB": "They succeed equally, since reason and morality are properties of forces like gravity.",
+ "OptionC": "Deism's maker walks away and gives no ongoing ground for obligation or relationship; pantheism's impersonal absolute makes self, good, and evil ultimately illusions; a finite god is too limited for the effect — while reason and morality are properties of persons, so their source must be rational, moral, and personal.",
+ "OptionD": "They fail only on the question of power, not on reason or morality.",
+ "CorrectAnswer": "C",
+ "Explanation": "A blind or amoral source leaves reason an accident of unreason and obligation without authority. Lesser gods cannot account for the facts we started with.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Micah 6:8",
+ "Slug": "master-q184",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A friend says, 'Neuroscience explains prayer, so God is disproved.' Which answer respects methodological limits?",
+ "OptionA": "Brain scans have nothing to do with prayer",
+ "OptionB": "Neuroscience proves God exists because prayer lights up the brain",
+ "OptionC": "A brain scan of prayer no more disproves God than a brain scan of mathematics disproves number; each discipline contributes a strand within its limits, and overclaiming — by either side — weakens a case",
+ "OptionD": "Science and faith can never speak about the same reality",
+ "CorrectAnswer": "C",
+ "Explanation": "Module 78 grants what philosophy, history, archaeology, psychology, neuroscience, medicine, biology, and cosmology genuinely establish, and refuses to assume every observation proves Christianity. That refusal is what keeps each strand of the cumulative case honest.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "1 Corinthians 13:9",
+ "Slug": "master-q155",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A friend says Jesus' divinity was invented at Nicaea in AD 325. Which reply fits the timeline taught in this module?",
+ "OptionA": "Nicaea created the belief, but it had been secretly held by a few leaders before then.",
+ "OptionB": "Divinity appears only in John's Gospel, so it must be a late theological development.",
+ "OptionC": "Paul invented Christianity by replacing Jesus the teacher with a divine Christ.",
+ "OptionD": "Paul's early letters already apply Old Testament texts about Yahweh to Jesus and preserve the Philippians 2 hymn about Him being in the form of God, and Pliny reported Christians singing to Christ 'as to a god' around AD 112; Nicaea argued how to state the belief precisely, not whether to invent it.",
+ "CorrectAnswer": "D",
+ "Explanation": "Belief in Jesus' divinity predates Nicaea by centuries. The council defined it against a teaching that made Christ a lesser, created being; defining a belief under pressure differs from making it up.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Philippians 2:6-7",
+ "Slug": "master-q162",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

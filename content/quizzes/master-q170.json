@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which statement fairly describes the experiential and narrative approaches, including a weakness to guard against?",
+ "OptionA": "Experience settles every question, because other religions never report experiences of their own.",
+ "OptionB": "The experiential approach points to answered prayer, awakened conscience, and changed lives — hard to argue with, but experiences need interpreting and must be tested; the narrative approach tells creation, fall, redemption, and restoration as a story a person can see their own life inside, as Jesus' parables do.",
+ "OptionC": "Narrative apologetics means inventing stories that are not true but sound moving.",
+ "OptionD": "Relational apologetics means avoiding friendship until a person agrees to convert.",
+ "CorrectAnswer": "B",
+ "Explanation": "Heart-and-story approaches must be matched to the person without surrendering content, and each guarded against its characteristic weakness — experience quoted without testing, for example.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Luke 15:11-32",
+ "Slug": "master-q170",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

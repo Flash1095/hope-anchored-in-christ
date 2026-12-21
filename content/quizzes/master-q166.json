@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What do martyrdom and transformed lives in other religions prove, and what is distinctive about the apostles' deaths?",
+ "OptionA": "Martyrdom proves sincerity, not truth, since people die for false beliefs sincerely held; the apostles are distinctive because they claimed to have seen the risen Jesus themselves, so they were in a position to know if it was a lie.",
+ "OptionB": "Anyone who dies for a belief proves that belief is true, which is why all religions are equally valid.",
+ "OptionC": "Transformed lives occur only through Christ, so other religions' changed lives can be dismissed without examination.",
+ "OptionD": "Miracle claims in other religions should be rejected unread, while Christian claims need no testing.",
+ "CorrectAnswer": "A",
+ "Explanation": "Fairness applies the same tests to every claim — earliness, closeness to the event, checkability. Changed lives are supporting evidence, a strand in the rope, never the whole rope.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "2 Peter 1:16",
+ "Slug": "master-q166",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

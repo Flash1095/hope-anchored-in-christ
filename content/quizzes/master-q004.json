@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Why does the lesson call the claim 'There is no absolute truth' self-defeating?",
+ "OptionA": "Because it is unpopular in most cultures",
+ "OptionB": "Because absolute claims are always impolite",
+ "OptionC": "Because it cannot be written down without contradiction in spelling",
+ "OptionD": "Because, stated as a truth for everyone, it claims the very kind of absolute truth it denies",
+ "CorrectAnswer": "D",
+ "Explanation": "A self-defeating claim undermines itself when applied to itself; the denial of absolute truth is itself offered as absolutely true.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "John 17:17",
+ "Slug": "master-q004",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which pairing states deism and pantheism fairly, in terms their adherents would recognize?",
+ "OptionA": "Deism: God is everything; pantheism: God made the world and left it",
+ "OptionB": "Deism: a Creator known by reason and nature who does not reveal Himself or intervene; pantheism: God and the universe are identical, with nothing beyond the whole",
+ "OptionC": "Deism: many gods rule nature; pantheism: one personal God speaks in Scripture",
+ "OptionD": "Deism and pantheism both teach a personal God who answers prayer",
+ "CorrectAnswer": "B",
+ "Explanation": "Deism's clockmaker neither reveals nor intervenes, unlike the God who 'hath in these last days spoken unto us by his Son.' Pantheism identifies God with the whole; panentheism, by contrast, holds all things in God while God is greater than all things.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Hebrews 1:1-2",
+ "Slug": "master-q141",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

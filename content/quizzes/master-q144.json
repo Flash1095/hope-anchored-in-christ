@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A Jewish friend objects that the Trinity breaks the Shema: 'God is one; three persons is three gods.' Which answer is accurate to Christian confession?",
+ "OptionA": "Christians worship three gods who cooperate as one team",
+ "OptionB": "The Shema no longer applies to Christians",
+ "OptionC": "Christians confess one God — one essence, three persons, Father, Son, and Holy Spirit — not three gods; Jesus said He came to fulfil the law, not destroy it",
+ "OptionD": "'Person' and 'essence' mean exactly the same thing, so the objection is correct",
+ "CorrectAnswer": "C",
+ "Explanation": "Torah is God's gift and instruction, not mere burden, and after the temple's destruction Jewish life continued without sacrifice. The Christian claim is unity of essence with plurality of persons, and fulfilment rather than abolition of the law (Matthew 5:17).",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Deuteronomy 6:4",
+ "Slug": "master-q144",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

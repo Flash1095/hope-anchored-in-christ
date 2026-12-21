@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A friend says, 'Your faith is just upbringing and confirmation bias. Psychology explains it completely.' What is the consistent reply?",
+ "OptionA": "Bias affects only religious believers, never unbelievers.",
+ "OptionB": "Upbringing determines belief so completely that evidence never matters for anyone.",
+ "OptionC": "Agree upbringing, plausibility structures, and confirmation bias affect everyone — including his unbelief — and distinguish explaining a belief's origin from settling its truth.",
+ "OptionD": "Reply by diagnosing his motives and refusing to discuss evidence.",
+ "CorrectAnswer": "C",
+ "Explanation": "Confirmation bias and motivated reasoning recruit arguments to protect a desired conclusion, with a high bar for opponents and a low bar for ourselves. The psychology must be applied consistently, starting with oneself: 'Search me, O God, and know my heart' (Psalm 139:23). Proverbs 18:17 warns the first to plead his cause seems just until cross-examined.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Jeremiah 17:9; Psalm 139:23; Proverbs 18:17",
+ "Slug": "master-q117",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What is the RNA world hypothesis, and how does the lesson treat it?",
+ "OptionA": "The claim that RNA came first because it can both store information and catalyze reactions; presented as a leading naturalistic model to be weighed at its strongest, with remaining difficulties",
+ "OptionB": "The claim that RNA is unimportant to life; dismissed without examination",
+ "OptionC": "Proof that the first cell needed no membrane, metabolism, or replication",
+ "OptionD": "A theological doctrine about the order of creation days",
+ "CorrectAnswer": "A",
+ "Explanation": "RNA's dual role makes it a serious candidate for first replicator; the lesson still notes interlocking requirements of membrane, metabolism, and accurate copying.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Genesis 1:11-12",
+ "Slug": "master-q026",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

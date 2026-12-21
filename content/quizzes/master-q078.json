@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which pairing correctly applies the lesson's fulfillment framework?",
+ "OptionA": "Isaiah 53 is a two-fulfillment prophecy with a clear near fulfillment, and Deuteronomy 18:15 is specifically Jesus only with no near referent",
+ "OptionB": "Every prophecy must be forced into two fulfillments",
+ "OptionC": "The Prophet like Moses (Deuteronomy 18:15) has a near horizon (Joshua) and ultimate fulfillment in Jesus, while the Suffering Servant is held as specifically Jesus",
+ "OptionD": "Retrofitting a vague text after the event is the same as specific prediction",
+ "CorrectAnswer": "C",
+ "Explanation": "Lorraine's framework distinguishes two fulfillments (immediate and ultimate) from prophecies specifically of Jesus. Fair criteria require the text beforehand, specificity, and resistance to chance, self-fulfillment, and retrofitting.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Deuteronomy 18:15; Isaiah 53:5",
+ "Slug": "master-q078",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

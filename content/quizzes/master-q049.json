@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Why does the lesson treat the names Mark and Luke as a point in favour of the Gospel attributions?",
+ "OptionA": "A. Mark and Luke were the two most senior apostles.",
+ "OptionB": "B. If authors were invented for authority, non-apostles are unlikely choices; the testimony links Mark to Peter and Luke to Paul's companion.",
+ "OptionC": "C. The Gospels sign their authors' names inside the text.",
+ "OptionD": "D. Scholars have no debates about Gospel authorship or dating.",
+ "CorrectAnswer": "B",
+ "Explanation": "The Gospels are internally unsigned and details are debated, but early testimony is consistent, and choosing non-apostles is an odd move for fabricators seeking authority.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Luke 1:1-4",
+ "Slug": "master-q049",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

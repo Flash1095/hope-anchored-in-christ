@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What is steelmanning, and why does the course insist on it?",
+ "OptionA": "Attacking the weakest version of an opponent's view so the audience sees it collapse.",
+ "OptionB": "Repeating your own position more loudly until the other person yields.",
+ "OptionC": "Stating the opposing position at its strongest, in words its defenders would approve, then answering that — with the gentleness and respect of 1 Peter 3:15, and the same honesty about your own side's evidence.",
+ "OptionD": "Using analogies as proofs, and defending the illustration even where it breaks down.",
+ "CorrectAnswer": "C",
+ "Explanation": "Misrepresenting the other side answers a scarecrow and destroys credibility. Steelmanning shows respect, forces real understanding, and makes the conclusion mean something; illustrations illuminate but must not carry weight they cannot bear.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "1 Peter 3:15",
+ "Slug": "master-q172",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

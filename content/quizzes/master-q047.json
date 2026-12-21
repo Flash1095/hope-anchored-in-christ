@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What is the fair way to handle the Gospels as sources written by believers?",
+ "OptionA": "A. Discard them, because any interested source is worthless.",
+ "OptionB": "B. Assume them true because they are in the Bible.",
+ "OptionC": "C. Weigh them as early historical documents, as historians weigh other interested sources, without begging the question either way.",
+ "OptionD": "D. Treat bias as proof that every detail is invented.",
+ "CorrectAnswer": "C",
+ "Explanation": "Bias is a reason to weigh evidence carefully, not to discard it. Assuming the conclusion would beg the question the course is investigating.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Luke 1:1-4",
+ "Slug": "master-q047",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "In Anselm's classical argument as presented in the lesson, a maximally great being is defined as:",
+ "OptionA": "The largest physical object in the universe",
+ "OptionB": "A very powerful creature who might or might not exist",
+ "OptionC": "A being perfect in power, knowledge, and goodness, than which none greater can be conceived",
+ "OptionD": "Whatever a given culture happens to worship",
+ "CorrectAnswer": "C",
+ "Explanation": "Maximal greatness includes every great-making property to the maximum degree, which the argument links to necessary existence.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Psalm 145:3",
+ "Slug": "master-q015",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

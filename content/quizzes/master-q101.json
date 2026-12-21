@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which statement correctly distinguishes the logical from the evidential problem of evil?",
+ "OptionA": "The logical problem says suffering makes God unlikely; the evidential problem says God and evil cannot both exist.",
+ "OptionB": "The logical problem claims an all-powerful, all-good God and evil contradict each other; the evidential problem claims the amount and kind of suffering make God's existence unlikely, even if not strictly impossible.",
+ "OptionC": "Both forms concern only natural evil such as disease and disaster.",
+ "OptionD": "The evidential problem is the weaker form because it can be answered by free will alone.",
+ "CorrectAnswer": "B",
+ "Explanation": "The logical form alleges strict incompatibility; the evidential form argues from the scale and character of suffering, especially apparently gratuitous suffering. Moral evil (from free choices) and natural evil (disease, disaster) both figure in the discussion, and neither form is dispatched by a single slogan.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Psalm 22:1; Habakkuk 1:2",
+ "Slug": "master-q101",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

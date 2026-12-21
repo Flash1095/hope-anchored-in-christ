@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A critic says, 'Your churches defended slavery, so Christianity is disqualified on human rights.' What does the module require?",
+ "OptionA": "Deny Christians ever defended slavery or segregation.",
+ "OptionB": "Claim abolition owed nothing to Christian conviction.",
+ "OptionC": "Own the complicity fully, then show how abolitionists and civil-rights leaders used the whole counsel of Scripture — Exodus, Philemon 16, the image of God — against the system, and how religious liberty follows from the nature of true belief.",
+ "OptionD": "Argue religious liberty means the state should compel correct worship.",
+ "CorrectAnswer": "C",
+ "Explanation": "Both halves are required: churches did defend slavery and segregation, and abolition and the civil-rights movement were led in large part by Christians acting on biblical conviction, receiving the enslaved as 'a brother beloved' (Philemon 16). God heard the affliction of His people in Egypt (Exodus 3:7); that story fueled the reformers.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Exodus 3:7; Philemon 16; Isaiah 1:18",
+ "Slug": "master-q127",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

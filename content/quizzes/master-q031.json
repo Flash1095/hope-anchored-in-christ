@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What distinguishes methodological naturalism from philosophical naturalism and scientism in the lesson?",
+ "OptionA": "They are three names for exactly the same claim",
+ "OptionB": "Methodological naturalism is science's working rule of seeking testable natural explanations; philosophical naturalism claims nature is all there is, and scientism claims science is the only path to knowledge — neither of the latter being itself a scientific finding",
+ "OptionC": "Methodological naturalism denies that science works",
+ "OptionD": "Scientism is a laboratory technique for measuring knowledge",
+ "CorrectAnswer": "B",
+ "Explanation": "The method's limits do not settle the philosophy; a miracle, on this account, is not a violation of a law describing the ordinary course but an act of the Lawgiver.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Proverbs 9:10",
+ "Slug": "master-q031",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

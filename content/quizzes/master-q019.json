@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What does the lesson mean by the 'applicability of mathematics,' noted by Wigner?",
+ "OptionA": "That mathematics was invented for physics and has no other use",
+ "OptionB": "That abstract mathematics, developed without physical aims, fits physical reality with surprising precision",
+ "OptionC": "That every physical question can be solved by arithmetic alone",
+ "OptionD": "That mathematicians and physicists always agree",
+ "CorrectAnswer": "B",
+ "Explanation": "The surprising fit between abstract mathematics and the physical world is presented as part of the universe's intelligibility needing explanation.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 19:1-2",
+ "Slug": "master-q019",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

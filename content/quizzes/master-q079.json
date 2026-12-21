@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What does the 'narrowing' of messianic promise describe?",
+ "OptionA": "Prophecies becoming vaguer over time so anyone could fulfill them",
+ "OptionB": "The Messiah being expected only as a political king",
+ "OptionC": "The promise expanding to include every nation with no particular line",
+ "OptionD": "A line narrowing from the seed of the woman, through Judah and David's house, to a ruler from Bethlehem",
+ "CorrectAnswer": "D",
+ "Explanation": "Genesis 3:15, Genesis 49:10 (Judah), Deuteronomy 18:15, 2 Samuel 7:16 (David's throne), and Micah 5:2 (Bethlehem) progressively specify the coming one beyond ordinary human staging.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Genesis 3:15; Genesis 49:10; Micah 5:2",
+ "Slug": "master-q079",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

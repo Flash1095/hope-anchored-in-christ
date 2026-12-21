@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A skeptic says, 'Free will might explain murder. It doesn't explain childhood cancer.' What response best fits this module?",
+ "OptionA": "Insist that childhood cancer is always caused by someone's sinful choices.",
+ "OptionB": "Claim to know God's specific reason for this child's cancer.",
+ "OptionC": "Agree that free will mainly addresses moral evil, then lay out the other strands — soul-making, a groaning creation, the cross, and promised restoration — without claiming any one explains a particular case.",
+ "OptionD": "Reply that natural evil is not real suffering and needs no answer.",
+ "CorrectAnswer": "C",
+ "Explanation": "The module insists on conceding what is true in an objection: the free-will defense does not by itself carry natural evil. A defense shows God's goodness and evil are not a contradiction; a theodicy claiming God's reason for a particular tragedy overreaches. The answer is completed by the cross and Revelation 21:4, not by arguments alone.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Genesis 50:20; Romans 8:22; Revelation 21:4",
+ "Slug": "master-q102",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

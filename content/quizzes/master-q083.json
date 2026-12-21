@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Why is Joseph presented as a 'proposed parallel' rather than an explicit type of Christ?",
+ "OptionA": "The parallels are real and instructive, but unlike Adam, Isaac, or the Passover lamb, the New Testament does not itself designate Joseph as a type",
+ "OptionB": "Typology requires no biblical warrant of any kind",
+ "OptionC": "Joseph has no resemblances to Jesus at all",
+ "OptionD": "The New Testament explicitly calls Joseph a type, like Adam in Romans 5:14",
+ "CorrectAnswer": "A",
+ "Explanation": "A type is distinguished from mere resemblance by New Testament designation — Adam the 'figure of him that was to come,' Isaac received 'in a figure,' 'Christ our passover.' Joseph and the kinsman-redeemer are held as proposed parallels.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Romans 5:14; Hebrews 11:19; 1 Corinthians 5:7",
+ "Slug": "master-q083",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

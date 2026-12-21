@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which order avoids arguing in a circle on the way from revelation to Christ?",
+ "OptionA": "The Bible is God's word because it says so, and its claims are true because it is God's word.",
+ "OptionB": "Treat the documents first as ancient records and test them historically; from reliable records reach Jesus' claims; test the resurrection; if He rose, His authority — including His view of Scripture — is vindicated.",
+ "OptionC": "Assume the Trinity, then use it to prove the documents reliable, then cite the documents for the Trinity.",
+ "OptionD": "Start with church tradition, then require the evidence to fit it.",
+ "CorrectAnswer": "B",
+ "Explanation": "Documents, then Jesus, then resurrection, then authority: at no point is the conclusion assumed to prove itself. What emerges is richer than bare theism — one God in three persons, Creator, Judge, and Redeemer.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Romans 1:4",
+ "Slug": "master-q178",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

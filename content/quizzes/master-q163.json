@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "How does the course distinguish Scripture's regulation of slavery from endorsement of it?",
+ "OptionA": "It regulates an existing practice in a fallen culture while pressing toward dignity and release: kidnapping a person to sell them was a capital crime, Hebrew servants were to be released, and Paul tells Philemon to receive Onesimus as a beloved brother — though some texts about foreign slaves remain troubling and must be faced honestly.",
+ "OptionB": "It endorses the later Atlantic slave trade as a permanent, God-ordained institution.",
+ "OptionC": "It never mentions slavery, so the objection rests on a complete misunderstanding.",
+ "OptionD": "It abolished slavery immediately in Israel, so no regulation was ever needed.",
+ "CorrectAnswer": "A",
+ "Explanation": "Regulation in a fallen age is not endorsement for all time, as Jesus' 'hardness of your hearts' saying illustrates. The honest answer also admits the troubling texts rather than pretending they are easy.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Exodus 21:16",
+ "Slug": "master-q163",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

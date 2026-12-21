@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "How should the Gnostic gospels and the deuterocanonical books be evaluated, according to the lesson?",
+ "OptionA": "Jude quoting Enoch proves every pseudepigraphal book belongs in the canon",
+ "OptionB": "All non-canonical writings are identical in date and character",
+ "OptionC": "Popular claims that they were 'lost books' removed from the Bible settle the question",
+ "OptionD": "By date, authorship, and content: Gnostic works are generally later and pseudepigraphal, while deuterocanonical books are a distinct category over which traditions differ",
+ "CorrectAnswer": "D",
+ "Explanation": "Apocrypha/deuterocanonical books, pseudepigrapha, and Gnostic gospels are different categories. Quoting a source, as Jude does Enoch or Paul does Greek poets, does not canonize the whole work.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Jude 14-15; Acts 17:28; Galatians 1:8",
+ "Slug": "master-q070",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A coworker asks, 'What sin did a newborn with a heart defect commit?' According to this module, what is the right first move?",
+ "OptionA": "Explain that the baby's suffering is proportional punishment for inherited guilt.",
+ "OptionB": "Agree her suffering is not a punishment for a specific sin — Jesus rejected that retribution arithmetic in John 9 and Luke 13 — then sort suffering's sources honestly.",
+ "OptionC": "Say suffering never has any connection to human choices at all.",
+ "OptionD": "Promise that enough prayer guarantees the baby's healing.",
+ "CorrectAnswer": "B",
+ "Explanation": "'Neither hath this man sinned, nor his parents' (John 9:3). Scripture refuses to read every suffering as punishment for a specific sin, while still recognizing consequences of choices (Galatians 6:7), others' choices, and natural processes in a groaning creation (Romans 8:22). Innocent suffering must be faced without easy answers.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "John 9:3; Luke 13:1-5; Romans 8:22",
+ "Slug": "master-q103",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

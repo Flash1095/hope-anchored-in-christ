@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which statement avoids the No True Scotsman fallacy when discussing violence done in Christ's name?",
+ "OptionA": "'No real Christian has ever committed violence, so every violent professing Christian was by definition not one'",
+ "OptionB": "'Because some Christians were violent, Jesus must have taught violence'",
+ "OptionC": "'Some who professed Christ committed real violence; we must test whether His teaching motivated it or merely decorated it, and judge it by His words'",
+ "OptionD": "'Religious violence needs no examination because all religions are identical'",
+ "CorrectAnswer": "C",
+ "Explanation": "Redefining the group to exclude embarrassing members makes criticism impossible — that is the fallacy. The motivation test asks whether belief caused the act or served as its banner, applied fairly to Christian and secular violence alike, under Christ's command to love enemies.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Matthew 5:44",
+ "Slug": "master-q132",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which pairing correctly matches a view of mind with a challenge the lesson raises for it?",
+ "OptionA": "A. Physicalism — it must explain subjective experience or explain it away.",
+ "OptionB": "B. Dualism — it denies that mind and body ever interact in this life.",
+ "OptionC": "C. Idealism — it says matter is fundamental and mind is an illusion.",
+ "OptionD": "D. Panpsychism — it has no difficulty explaining how many tiny experiences form one unified self.",
+ "CorrectAnswer": "A",
+ "Explanation": "Physicalism is simple and allied with neuroscience, but faces the hard problem. Dualism faces interaction, idealism the independence of the physical world, and panpsychism the combination problem.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "John 4:24",
+ "Slug": "master-q038",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

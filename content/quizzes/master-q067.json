@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A copyist's eye jumps from one line ending to a similar line ending, accidentally omitting the words between. What is this error called, and what does it show?",
+ "OptionA": "Harmonization; scribes always made parallel passages identical",
+ "OptionB": "Transposition; word order can never vary in Greek or Hebrew",
+ "OptionC": "Homoeoteleuton; many variants arose from unintentional copying slips, not deliberate rewriting",
+ "OptionD": "Interpolation; every variant was a deliberate doctrinal change",
+ "CorrectAnswer": "C",
+ "Explanation": "Homoeoteleuton is an eye-skip between similar endings. Textual criticism classifies such unintentional errors separately from intentional changes when reconstructing the earliest attainable text.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Matthew 24:35; Proverbs 30:5",
+ "Slug": "master-q067",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

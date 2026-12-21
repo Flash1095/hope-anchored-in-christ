@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A coworker says all religions are paths up the same mountain. Which response is both respectful and logically serious?",
+ "OptionA": "Agree that arrogance is ugly, then show one place where two faiths genuinely contradict each other — for example, a personal God who speaks versus an impersonal ultimate — and ask how both can be true in the same sense",
+ "OptionB": "Insist Christians are superior people, which settles the question",
+ "OptionC": "Agree that contradictory claims can all be true because sincerity is what matters",
+ "OptionD": "Refuse to discuss other religions at all",
+ "CorrectAnswer": "A",
+ "Explanation": "Religious pluralism treats faiths as responses to one ultimate reality, but whether ultimate reality is personal changes prayer, morality, and hope. Christians point to Jesus, not to their own superiority, and contradictions cannot both be true in the same sense.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "John 14:6",
+ "Slug": "master-q142",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A critic argues a biblical custom must be an anachronism because no outside source mentions it. What is the fairest response taught in the lesson?",
+ "OptionA": "An argument from silence is weak on its own; customs, institutions, geography, and language should be checked against the claimed period, genre considered, and genuinely debated cases admitted",
+ "OptionB": "Every alleged anachronism has already been fully resolved",
+ "OptionC": "Silence outside the Bible proves the custom was invented late",
+ "OptionD": "Genre never affects how a historical claim should be weighed",
+ "CorrectAnswer": "A",
+ "Explanation": "Anachronism charges must be tested against period evidence, not silence alone. Poetry (mountains singing) and orderly historical narrative (Luke 1:1-4) make different kinds of claims.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Luke 1:1-4; Isaiah 55:12; Acts 22:25",
+ "Slug": "master-q074",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

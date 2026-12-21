@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Nineveh repents after Jonah's warning and the threatened judgment does not fall. Why is this not simply a failed prophecy in the lesson's framework?",
+ "OptionA": "It was exhortative and conditional: Jeremiah 18 states God relents when a nation turns, so the warning achieved its purpose",
+ "OptionB": "Conditional prophecy means any outcome counts as fulfillment",
+ "OptionC": "Prophecy can never be tested by whether it comes to pass",
+ "OptionD": "Jonah never actually delivered the message",
+ "CorrectAnswer": "A",
+ "Explanation": "Predictive prophecy is tested by Deuteronomy 18:22, but conditional warnings aim at repentance. Jeremiah 18:7-8 and Jonah 3:10 show the condition operating, which is different from making a prediction unfalsifiable.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Jeremiah 18:7-8; Jonah 3:10; Deuteronomy 18:22",
+ "Slug": "master-q077",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

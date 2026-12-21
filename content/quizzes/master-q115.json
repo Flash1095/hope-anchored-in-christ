@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A skeptic says, 'Atheists quit drinking and forgive people too. Changed lives prove nothing.' Which reply matches the module?",
+ "OptionA": "Deny that anyone changes outside Christianity.",
+ "OptionB": "Claim a single dramatic testimony settles the question by itself.",
+ "OptionC": "Say temporary religious enthusiasm is the best evidence of conversion.",
+ "OptionD": "Agree change happens elsewhere, then ask about the pattern — cost, durability, freedom from destructive habits, and forgiveness even of enemies — and what best explains the whole body of testimony.",
+ "CorrectAnswer": "D",
+ "Explanation": "Conversion is a turning that remakes a life, not merely opinions (2 Corinthians 5:17). Lasting fruit is distinguished from temporary enthusiasm by Jesus' own test: 'by their fruits ye shall know them' (Matthew 7:16-20). The strand is the pattern across many lives, honestly compared with change elsewhere.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "2 Corinthians 5:17; Matthew 7:16-20; Luke 6:37",
+ "Slug": "master-q115",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

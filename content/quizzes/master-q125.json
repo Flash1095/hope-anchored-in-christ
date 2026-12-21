@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A friend says, 'Every culture cares for its sick; hospitals prove nothing about Christianity.' What was actually distinctive?",
+ "OptionA": "Christians were the only people ever to feel compassion for the sick.",
+ "OptionB": "Agree compassion is widespread, then note the distinctive pattern: free, organized, institutional care for strangers and the poor, driven by Jesus' healing ministry and the Good Samaritan, with nursing later founded as a profession by Florence Nightingale.",
+ "OptionC": "Hospitals were founded mainly to care for wealthy patrons who could pay.",
+ "OptionD": "The incarnation teaches bodies do not matter, so healing is unspiritual.",
+ "CorrectAnswer": "B",
+ "Explanation": "Jesus healed 'all manner of sickness' (Matthew 4:23), counted visiting the sick as visiting Him (Matthew 25:36), and told of costly care for a wounded stranger (Luke 10:34). Because God the Son took a true human body, bodies matter and are worth healing — care extended beyond kin and those who could repay.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Matthew 4:23; Matthew 25:36; Luke 10:34",
+ "Slug": "master-q125",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

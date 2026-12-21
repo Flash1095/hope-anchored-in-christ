@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Someone points to Christians who refused vaccines or anesthesia and concludes faith fights medicine. Which reply fits the module?",
+ "OptionA": "Concede those cases — and darker ones like Christian support for eugenics — then lay out the larger record: medical missions founding hospitals, hospice care for the dying, and medical ethics grounded in the image of God in every patient.",
+ "OptionB": "Deny any Christian ever opposed a medical advance.",
+ "OptionC": "Argue hospice means abandoning the dying because their lives lack value.",
+ "OptionD": "Say medical ethics should be grounded in usefulness to society.",
+ "CorrectAnswer": "A",
+ "Explanation": "'Heal the sick that are therein' (Luke 10:9) sent care to other peoples; hospice gives comfort and dignity when cure is impossible, because each patient is 'fearfully and wonderfully made' (Psalm 139:14). Limitations and failures are stated honestly alongside the record, and Proverbs 31:8 commands opening our mouths for those who cannot speak.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Luke 10:9; Psalm 139:14; Proverbs 31:8",
+ "Slug": "master-q126",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

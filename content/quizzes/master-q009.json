@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "When does absence of evidence become genuine evidence of absence, according to the lesson?",
+ "OptionA": "When we would expect to find the evidence if the claim were true, and a competent search does not find it",
+ "OptionB": "Whenever any record is silent, whatever the circumstances",
+ "OptionC": "Never; silence can never count for or against any claim",
+ "OptionD": "Only when the claim is religious rather than historical",
+ "CorrectAnswer": "A",
+ "Explanation": "The expectation is everything: silence speaks when presence was expected and searched for, and is just silence when the same silence is expected either way.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Luke 1:1-4",
+ "Slug": "master-q009",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

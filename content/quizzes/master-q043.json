@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "What shape do the longings for meaning, justice, and perfect love share in the lesson?",
+ "OptionA": "A. They disappear permanently once a lesser version is satisfied.",
+ "OptionB": "B. They are recent inventions of a few cultures.",
+ "OptionC": "C. They are universal, survive partial satisfaction, and point to what this world gives only in part.",
+ "OptionD": "D. They are ordinary wishes for particular objects, like a child wanting a toy.",
+ "CorrectAnswer": "C",
+ "Explanation": "A meal ends hunger for a while, but no achievement ends the hunger for meaning. That persistence and universality distinguish deep longing from a passing wish.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Ecclesiastes 3:11",
+ "Slug": "master-q043",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}
