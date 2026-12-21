@@ -311,7 +311,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "425";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "426";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2520,7 +2520,25 @@
       " &middot; " + modules.length + " modules &middot; " + lessons.length + " lessons</p>" +
       "<div class='course-progress'><div class='course-progress-bar' style='width:" + pct + "%'></div></div>" +
       "<p class='meta'>" + done.length + " of " + lessons.length + " lessons complete (" + pct + "%)</p>";
-    modules.forEach(function (m, mi) {
+    if (slug === "discipleship-following-jesus") {
+      var found = modules.filter(function (m) { return m.title.indexOf("Foundational Track") === 0; });
+      if (found.length) {
+        html += "<section class='ctx-section'><p class='ctx-eyebrow ctx-eyebrow-dark'>Start Here</p>" +
+          "<h3 class='ctx-heading'>Foundational Track: 16 Lessons for New Disciples</h3>" +
+          "<p class='page-intro'>This interactive Bible study of 16 lessons is designed to give you the essential directions you need to grow and develop as a disciple of Jesus Christ. If you are a new disciple, this is a good place to begin. The word &ldquo;disciple&rdquo; means learner, and you must never stop learning more about God &mdash; so even if you have been traveling down God\u2019s path for a long time, you will find directions here that confirm and affirm your relationship with God. These lessons cover foundational biblical truths.</p>";
+        found.forEach(function (m) {
+          html += "<h4 class='ctx-heading'>" + esc(m.title) + "</h4><ol class='course-lessons'>";
+          m.lessons.forEach(function (item) {
+            var isDone = done.indexOf(item.idx) !== -1;
+            html += "<li><a href='#/courses/" + idx + "/lesson/" + item.idx + "'>" +
+              (isDone ? "&#10003; " : "") + esc(item.lesson.title) + "</a></li>";
+          });
+          html += "</ol>";
+        });
+        html += "</section><h3 class='ctx-heading'>The Full Course</h3>";
+      }
+    }
+    modules.filter(function (m) { return m.title.indexOf("Foundational Track") !== 0; }).forEach(function (m, mi) {
       html += "<h3 class='ctx-heading'>Module " + (mi + 1) + ": " + esc(m.title) + "</h3><ol class='course-lessons'>";
       m.lessons.forEach(function (item) {
         var isDone = done.indexOf(item.idx) !== -1;
