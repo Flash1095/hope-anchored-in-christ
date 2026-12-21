@@ -113,7 +113,7 @@
       filters: [], meta: ["FromPlace", "ToPlace"] },
     { id: "laws", label: "Biblical Laws and Commands", file: "content/laws.json", primary: "Command",
       blurb: "God\u2019s laws and commands, organised by kind — moral laws for all time, civil laws for Israel as a nation, ceremonial laws foreshadowing Christ, and specific commands given to particular people for particular purposes. Use the filters to ask: whom did God command, why, for how long, and does it apply today?",
-      filters: [{ label: "Kind of Command", field: "Category" }, { label: "Subcategory", field: "Subcategory" }, { label: "Applies Today?", field: "AppliesToday" }, { label: "Also Is", field: "AlsoIs" }, { label: "Period", field: "Period" }, { label: "Audience", field: "Audience" }, { label: "How Long It Lasts", field: "Duration" }, { label: "Book", field: "RelatedBooks" }] },
+      filters: [{ label: "Kind of Command", field: "Category" }, { label: "Subcategory", field: "Subcategory" }, { label: "Applies Today?", field: "AppliesToday" }, { label: "Period", field: "Period" }, { label: "Book", field: "RelatedBooks" }] },
     { id: "difficultpassages", label: "Difficult Passages & Supposed Contradictions", file: "content/difficultpassages.json", primary: "Passage",
       blurb: "The hard passages — apparent contradictions, troubling commands, and verses readers stumble on — stated fairly, explained side by side, and assessed honestly.",
       filters: [{ label: "Book", field: "RelatedBooks" }, { label: "Topic", field: "RelatedTopics" }], meta: ["Reference"] },
@@ -275,7 +275,7 @@
     "RelatedStories", "RelatedPlaces", "KeyVerses", "KeyPassages", "KeyScriptures",
     "ScriptureReference", "Scripture", "Reference", "Places", "KeyPeople", "KeyPersons",
     "KeyTopics", "KeyPoints", "Tags", "altNames", "AlternativeNames", "AlsoCalled",
-    "Category", "Duration", "Testament", "testament", "TimelineEra", "Role", "Type",
+    "Category", "Duration", "AlsoIs", "Audience", "AppliesToday", "Testament", "testament", "TimelineEra", "Role", "Type",
     "Status", "Era", "Language", "PartOfSpeech", "StrongsNumber", "Subcategory",
     "EvidenceClass", "FulfillmentStatus", "Form", "Group", "Level", "Origin", "Region",
     "Period", "TimePeriod", "Subject", "Book", "Course", "Quiz", "ReadingTitle",
@@ -311,7 +311,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "434";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "435";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -1943,6 +1943,9 @@
           return '<li><a href="#/quizzes/play/' + encodeURIComponent(q) + '">' + esc(q) + "</a></li>";
         }).join("") + "</ul>";
       }
+    }
+    if ((c.id === "people" && val(row, "Slug") === "moses") || (c.id === "typology" && val(row, "Slug") === "prophet-like-moses")) {
+      html += '<p><a class="btn" href="#/moses-jesus-parallels">Moses and Jesus Christ: 437 Parallels &rarr;</a> The master list showing Jesus as the Prophet like Moses.</p>';
     }
     if (c.id === "people") html += personSectionsHTML(idx);
     html += "</div>";
