@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "Which statement correctly matches a discipline with its way of determining truth and its limit?",
+ "OptionA": "Mathematics proves physical facts about the universe by experiment",
+ "OptionB": "Medicine gives mathematical certainty that a treatment will work for every patient",
+ "OptionC": "Science tests repeatable physical processes, but cannot by its method rule on immaterial or singular past events",
+ "OptionD": "Scientism is itself a scientific finding established by experiment",
+ "CorrectAnswer": "C",
+ "Explanation": "Science's method fits regular physical processes; it reaches its limit at the immaterial and the unrepeatable. Scientism — science as the only way to know — is a philosophical claim no experiment proved.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 19:1",
+ "Slug": "master-q189",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

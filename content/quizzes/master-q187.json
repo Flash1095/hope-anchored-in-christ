@@ -1,0 +1,17 @@
+{
+ "Quiz": "Master Curriculum Quiz",
+ "Course": "The Cumulative Case for Christianity: Master Curriculum",
+ "Question": "A man says, 'There is no absolute truth, and anyone who disagrees is absolutely wrong.' Which test does his claim fail?",
+ "OptionA": "The correspondence test, because his statement matches reality",
+ "OptionB": "It is self-defeating: applied to itself, it destroys itself",
+ "OptionC": "The pragmatic test, because it produces good fruit",
+ "OptionD": "No test; consensus has settled the matter",
+ "CorrectAnswer": "B",
+ "Explanation": "Claiming absolutely that there is no absolute truth contradicts itself. A self-defeating claim refutes itself without needing outside argument.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "John 8:32",
+ "Slug": "master-q187",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}
