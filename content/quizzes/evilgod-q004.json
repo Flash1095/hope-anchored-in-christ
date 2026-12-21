@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why would an absolutely selfish God not create, on Lorraine's argument?",
+ "OptionA": "He would lack the power to make anything outside Himself",
+ "OptionB": "Creation would take too long and He would grow impatient",
+ "OptionC": "Absolute selfishness hoards and keeps; creation requires sharing Himself and giving existence and life to others",
+ "OptionD": "He would fear that creatures might become His equals in every way",
+ "CorrectAnswer": "C",
+ "Explanation": "A selfish God wouldn't create because He wouldn't want to share Himself in the act of creation; hoarding is the opposite of imparting what another did not possess.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Acts 17:25",
+ "Slug": "evilgod-q004",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

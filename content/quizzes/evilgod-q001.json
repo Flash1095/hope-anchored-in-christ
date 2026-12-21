@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why does Lorraine argue that an evil God would undermine His own existence, rather than merely harming creation?",
+ "OptionA": "He would be too weak to create anything in the first place",
+ "OptionB": "Evil by nature corrupts, consumes, diminishes, and destroys whatever it touches, including its own practitioner",
+ "OptionC": "Evil beings always prefer solitude, so He would withdraw from existence",
+ "OptionD": "Creation would eventually grow stronger and overthrow Him",
+ "CorrectAnswer": "B",
+ "Explanation": "Evil is self-destructive: it harms the practitioner, not only the victim, so an evil God would turn that destruction on Himself.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Romans 6:23",
+ "Slug": "evilgod-q001",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

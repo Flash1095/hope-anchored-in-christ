@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why does selfish gain create a problem for a self-sufficient God?",
+ "OptionA": "It proves God has emotions",
+ "OptionB": "If the gain supplies a real deficiency, God lacked something and depended on creation",
+ "OptionC": "Selfish gain is always impossible for any being",
+ "OptionD": "Creation must be eternal",
+ "CorrectAnswer": "B",
+ "Explanation": "Selfish acquisition points to something wanted. If creation supplies a real deficiency, the being was not self-sufficient and depended on creatures.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Acts 17:25",
+ "Slug": "evilgod-q025",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

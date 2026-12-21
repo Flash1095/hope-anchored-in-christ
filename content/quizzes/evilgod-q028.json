@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "In the central chain, what follows if an absolutely selfish God creates for selfish gain?",
+ "OptionA": "He becomes more necessary",
+ "OptionB": "He proves He needs nothing",
+ "OptionC": "Creation becomes uncreated",
+ "OptionD": "He may lack something and depend on creation, undermining self-sufficiency",
+ "CorrectAnswer": "D",
+ "Explanation": "Creation for gain raises the motive and lack questions. If creatures supply what he needs, he depends on them and is not self-sufficient.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Acts 17:25",
+ "Slug": "evilgod-q028",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

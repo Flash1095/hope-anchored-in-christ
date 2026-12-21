@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Which example best shows evil undermining the very conditions it itself needs to operate?",
+ "OptionA": "A lie needing truth to twist, and theft needing something good that another made or kept",
+ "OptionB": "A farmer planting seed in good soil and waiting for rain",
+ "OptionC": "A king building a city and then defending its walls",
+ "OptionD": "A teacher correcting a student who made an honest mistake",
+ "CorrectAnswer": "A",
+ "Explanation": "Evil is parasitic: it lives off truth, life, and goods it did not create, so an evil God would destroy His own means of operation.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "John 10:10",
+ "Slug": "evilgod-q003",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

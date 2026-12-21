@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why is evil described as parasitic rather than self-existent?",
+ "OptionA": "Because evil is always small and harmless",
+ "OptionB": "Because evil depends on an existing good thing to corrupt",
+ "OptionC": "Because evil only exists in human imagination",
+ "OptionD": "Because evil creates the goodness it damages",
+ "CorrectAnswer": "B",
+ "Explanation": "Evil always shows up second, attached to something already there. Like a parasite needing a host, it depends on an existing thing to corrupt, so it cannot stand as an independent foundation.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Genesis 1:31",
+ "Slug": "evilgod-q013",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

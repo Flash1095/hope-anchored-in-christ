@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why can a dependent God not be the ultimate explanation of contingent reality?",
+ "OptionA": "Because contingent reality needs no explanation at all",
+ "OptionB": "Because explanations must always be shorter than the things they explain",
+ "OptionC": "Because whatever he depends on would itself need explanation, so the chain does not terminate in him",
+ "OptionD": "Because dependent beings are always weaker than the beings they explain",
+ "CorrectAnswer": "C",
+ "Explanation": "If God depends on something else, the question simply moves back a step: where did that come from? He is a link in the chain, not its final stopping place.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Romans 11:35-36",
+ "Slug": "evilgod-q008",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

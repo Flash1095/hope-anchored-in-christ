@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why is even selfish exploitation by an evil god self-defeating?",
+ "OptionA": "Because exploiting creation eventually destroys the source of its own benefit",
+ "OptionB": "Because selfish beings never plan ahead",
+ "OptionC": "Because creation would refuse to be exploited",
+ "OptionD": "Because benefit is impossible for any god",
+ "CorrectAnswer": "A",
+ "Explanation": "Like a parasite killing its host or a tyrant starving his farmers, exploitation that consumes what it uses cuts off its own supply. Preserving instead borrows goodness the destructive nature denies.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Acts 17:28",
+ "Slug": "evilgod-q017",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "How should the seventy points in the attribute material be described honestly?",
+ "OptionA": "As seventy independent proofs with no shared assumptions",
+ "OptionB": "As seventy unrelated slogans",
+ "OptionC": "As distinct arguments or premises, many sharing foundations, not seventy independent proofs",
+ "OptionD": "As proof that no objections are possible",
+ "CorrectAnswer": "C",
+ "Explanation": "The points approach the issue from different attributes and premises, but many depend on shared foundations such as necessary being and self-sufficiency.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Deuteronomy 32:4",
+ "Slug": "evilgod-q027",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

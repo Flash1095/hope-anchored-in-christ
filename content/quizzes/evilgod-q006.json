@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "How does God's foreknowledge of rebellion and the cost of redemption bear on whether creation was selfish acquisition?",
+ "OptionA": "It shows He miscalculated and was surprised by what creatures did",
+ "OptionB": "It proves He created only to be flattered by creatures who would never fall",
+ "OptionC": "It is irrelevant, since motives cannot be discussed at all",
+ "OptionD": "Creating while knowing creatures would rebel and redemption would cost Him His Son fits self-giving love, not a selfish God gaining what He lacked",
+ "CorrectAnswer": "D",
+ "Explanation": "A selfish God gains nothing he lacked and would not sign up for that cost; creating knowing the price points to self-giving love rather than selfish taking.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Romans 5:8",
+ "Slug": "evilgod-q006",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

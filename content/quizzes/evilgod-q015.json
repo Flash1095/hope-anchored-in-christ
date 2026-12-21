@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why can parasitic evil not be the necessary foundation of reality?",
+ "OptionA": "Because foundations must be made of physical material",
+ "OptionB": "Because evil is too recent to be necessary",
+ "OptionC": "Because a foundation must be independent, while evil borrows existence, order, and value from goodness",
+ "OptionD": "Because necessary beings cannot be discussed",
+ "CorrectAnswer": "C",
+ "Explanation": "A foundation cannot borrow its materials from something more basic. Evil needs existence to destroy, order to disorder, and value to exploit, so those goods are logically prior to it.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 100:5",
+ "Slug": "evilgod-q015",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

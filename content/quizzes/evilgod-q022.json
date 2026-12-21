@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "An evil god destroys every rival evil being and takes all power for himself. What has actually happened?",
+ "OptionA": "Evil has been permanently defeated",
+ "OptionB": "The oppressed have been truly liberated",
+ "OptionC": "Goodness has triumphed over evil",
+ "OptionD": "One evil has achieved supremacy over the others, while evil itself remains undefeated in him",
+ "CorrectAnswer": "D",
+ "Explanation": "Defeating other evil beings is not the defeat of evil. The prison has only gained a stronger warden; evil remains victorious in the one who rules.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Romans 12:21",
+ "Slug": "evilgod-q022",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

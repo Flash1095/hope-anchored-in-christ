@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "What is the evil-god challenge in its mirror form?",
+ "OptionA": "If a good God is compatible with evil in the world, why is an evil God not compatible with good in the world?",
+ "OptionB": "Why do mirrors reverse left and right?",
+ "OptionC": "Why can evil never be discussed?",
+ "OptionD": "If God is necessary, why does anything exist?",
+ "CorrectAnswer": "A",
+ "Explanation": "The parity challenge mirrors explanations for evil with proposed explanations for good under an evil God, asking why one move is allowed and not the other.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "1 Peter 3:15",
+ "Slug": "evilgod-q029",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "What is the course's central premise about why contingent beings do evil?",
+ "OptionA": "They do evil because evil is stronger than good in this world",
+ "OptionB": "They do evil because of limitations and vulnerabilities that God, as a necessary being, does not have",
+ "OptionC": "They do evil only when they are directly commanded to",
+ "OptionD": "They do evil because they were created with no capacity for good",
+ "CorrectAnswer": "B",
+ "Explanation": "Contingent beings steal, lie, hoard, and grasp because they lack, fear, and can be hurt or overpowered. God's necessary attributes remove those motives one by one.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Psalm 50:10-12",
+ "Slug": "evilgod-q010",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

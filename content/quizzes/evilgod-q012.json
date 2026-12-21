@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Which statement best captures why evil cannot improve or supply anything to God?",
+ "OptionA": "God cannot be added to or diminished, so evil can gain him nothing and creation can supply no deficiency in him",
+ "OptionB": "God is too busy governing creation to benefit from evil",
+ "OptionC": "Evil improves only beings who practice it for a long time",
+ "OptionD": "Creation supplies God's deficiencies, but only slowly",
+ "CorrectAnswer": "A",
+ "Explanation": "There is no higher state for God to reach and no lack for creation to fill. Evil promises gain, security, and satisfaction he already possesses in fullness, and threatens losses that cannot touch him.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Malachi 3:6",
+ "Slug": "evilgod-q012",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

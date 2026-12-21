@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why could an evil god not guarantee perfect justice?",
+ "OptionA": "Because justice requires courts, and he would have none",
+ "OptionB": "Because he would not know what creatures had done",
+ "OptionC": "Because he participates in the wrongdoing he judges, excusing or rewarding evil that serves him",
+ "OptionD": "Because perfect justice is impossible for any being",
+ "CorrectAnswer": "C",
+ "Explanation": "Perfect justice weighs every wrong truly with no self-interest. A judge who practices and profits from wrongdoing offers favoritism backed by force, not justice.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Romans 2:1",
+ "Slug": "evilgod-q020",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

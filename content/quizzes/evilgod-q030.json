@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "What is the honest limit of this argument?",
+ "OptionA": "It proves a malicious powerful being is inconceivable in every sense",
+ "OptionB": "It is strongest against an absolutely selfish, unrestrictedly destructive, dependent deity; perfect divine goodness needs the broader cumulative case",
+ "OptionC": "It should never be presented with Scripture",
+ "OptionD": "It depends on refusing to define terms",
+ "CorrectAnswer": "B",
+ "Explanation": "A malicious being could conceivably restrain himself or create instrumentally, so the argument must not overclaim. It works within a wider cumulative case.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "John 10:10",
+ "Slug": "evilgod-q030",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Which pair best expresses the conflict between evil and creative and sustaining power?",
+ "OptionA": "Creation gives and sustenance preserves, while evil consumes and destroys",
+ "OptionB": "Creation destroys and sustenance corrupts, while evil gives",
+ "OptionC": "Both creation and evil require ignorance",
+ "OptionD": "Sustenance means abandoning creatures",
+ "CorrectAnswer": "A",
+ "Explanation": "Creative power gives existence and sustaining power preserves it. Evil moves in the opposite direction by consuming, corrupting, and destroying.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Colossians 1:17",
+ "Slug": "evilgod-q026",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

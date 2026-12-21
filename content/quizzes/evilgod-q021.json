@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "If the ultimate foundation of reality were evil, what would moral progress mean?",
+ "OptionA": "Movement away from the ultimate foundation, since becoming good would mean becoming unlike the highest being",
+ "OptionB": "Movement toward the ultimate foundation, since goodness reflects it",
+ "OptionC": "Nothing at all, because progress is only about technology",
+ "OptionD": "That evil and goodness are exactly the same thing",
+ "CorrectAnswer": "A",
+ "Explanation": "Moral progress is movement from evil toward good. If the foundation were evil, growing in goodness would be departure from ultimate reality and cruelty would be conformity to it, which reverses every moral judgment.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Micah 6:8",
+ "Slug": "evilgod-q021",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

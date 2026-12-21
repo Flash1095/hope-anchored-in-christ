@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why could an evil god not be the ultimate moral standard?",
+ "OptionA": "Because he would not be powerful enough to enforce his rules",
+ "OptionB": "Because the standard that determines evil cannot itself be corrupt without corrupting the standard",
+ "OptionC": "Because creatures would refuse to listen to him",
+ "OptionD": "Because moral standards only apply to human beings",
+ "CorrectAnswer": "B",
+ "Explanation": "A standard must stand above what it judges. If the standard itself is corrupt, it is no longer a true measure of evil but only power calling its own preferences right.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Deuteronomy 32:4",
+ "Slug": "evilgod-q019",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

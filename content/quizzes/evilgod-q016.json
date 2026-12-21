@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "What problem does an ultimately destructive nature face in sustaining itself?",
+ "OptionA": "It would need worshippers to survive",
+ "OptionB": "It would be too weak to destroy anything",
+ "OptionC": "It would have to create a world first",
+ "OptionD": "Preserving itself requires a constructive capacity that destruction cannot supply",
+ "CorrectAnswer": "D",
+ "Explanation": "A necessary being must exist independently, but destruction does not preserve. If the evil god holds himself together, that preserving capacity is borrowed and unexplained by his destructive nature.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Colossians 1:17",
+ "Slug": "evilgod-q016",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

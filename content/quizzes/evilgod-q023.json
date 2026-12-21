@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why can evil never be overcome by becoming evil?",
+ "OptionA": "Because evil methods are always less effective than good ones in battle",
+ "OptionB": "Because corruption in the supposed conqueror proves evil has conquered him",
+ "OptionC": "Because creatures would notice and stop obeying",
+ "OptionD": "Because evil can only be fought by beings with no power at all",
+ "CorrectAnswer": "B",
+ "Explanation": "Matching cruelty with cruelty multiplies evil rather than defeating it. Scripture commands overcoming evil with good, because goodness is the one weapon evil cannot absorb.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Romans 12:21",
+ "Slug": "evilgod-q023",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

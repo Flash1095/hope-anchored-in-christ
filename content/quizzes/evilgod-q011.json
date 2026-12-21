@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "Why does a necessary being have no motive to deceive or manipulate?",
+ "OptionA": "He is forbidden to do so by a law above him",
+ "OptionB": "He might be caught and punished by a greater power",
+ "OptionC": "He gains no advantage by deception and needs no manipulation for control, being already sovereign and complete",
+ "OptionD": "He has never considered the possibility",
+ "CorrectAnswer": "C",
+ "Explanation": "Deception seeks an advantage one lacks, and manipulation seeks control one does not securely hold. A complete, sovereign, omniscient being lacks neither, so both motives are absent.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 147:5",
+ "Slug": "evilgod-q011",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

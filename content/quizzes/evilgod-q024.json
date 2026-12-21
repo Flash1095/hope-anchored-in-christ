@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "How does Christ's character contrast with that of an evil god, and what does it show?",
+ "OptionA": "Christ gained at others' expense, showing power is what matters most",
+ "OptionB": "Christ avoided suffering entirely, showing evil cannot touch anyone",
+ "OptionC": "Christ bore the cost Himself to save others, while an evil god sacrifices others for himself; only goodness can redeem and permanently defeat evil",
+ "OptionD": "Christ and an evil god differ only in how much power they hold",
+ "CorrectAnswer": "C",
+ "Explanation": "Evil is selfishness that makes others bear the cost. Christ the Good Shepherd gave His life for the sheep, which is why goodness, being ultimate in God, can guarantee evil's permanent end.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "John 10:11; Isaiah 53:5",
+ "Slug": "evilgod-q024",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "If God had created in order to gain something He needed, what would that imply, and why is it a problem?",
+ "OptionA": "It would imply He was generous, which contradicts His power",
+ "OptionB": "It would imply He lacked something before creating, contradicting His self-sufficiency — and finite creation could not fulfill an infinite God anyway",
+ "OptionC": "It would imply creation is eternal, which contradicts Genesis",
+ "OptionD": "It would imply He needed worship to stay alive, which Scripture affirms",
+ "CorrectAnswer": "B",
+ "Explanation": "Creating for selfish gain implies lack; creating to satisfy need contradicts self-sufficiency, and finite creatures cannot complete or increase infinite perfection.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 50:12",
+ "Slug": "evilgod-q005",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

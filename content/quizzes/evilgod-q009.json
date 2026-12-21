@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "A God who needed creation in order to acquire necessary attributes faces which problem?",
+ "OptionA": "He would have to create twice in order to be complete",
+ "OptionB": "Creation would be too small to contain him",
+ "OptionC": "He would owe creation a debt that only worship could repay",
+ "OptionD": "He could not have created in the first place, since creating requires already possessing the necessary capacities",
+ "CorrectAnswer": "D",
+ "Explanation": "Creation cannot supply the Creator with the resources for its own creation. He must possess what is necessary before he creates; dependence runs from the finite to the infinite, not the reverse.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Colossians 1:16-17",
+ "Slug": "evilgod-q009",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

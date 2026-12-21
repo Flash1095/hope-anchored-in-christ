@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "What does continual preservation of reality best fit, and where does an ultimately destructive foundation lead?",
+ "OptionA": "It fits destruction, which leads to sustained existence",
+ "OptionB": "It fits neither, and leads to a balance of both",
+ "OptionC": "It fits goodness that imparts and sustains existence, while destruction leads to nonexistence",
+ "OptionD": "It fits chance, which leads to eternal order",
+ "CorrectAnswer": "C",
+ "Explanation": "Preservation is what goodness does: it gives and upholds being. Destruction followed to its end leaves nothing, which conflicts with an eternal source and sustainer.",
+ "Difficulty": "Hard",
+ "ScriptureReference": "Hebrews 1:3",
+ "Slug": "evilgod-q018",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "What do destruction, death, and falsehood each presuppose?",
+ "OptionA": "Existence, life, and truth",
+ "OptionB": "Nothing at all; each is fully independent",
+ "OptionC": "A stronger evil behind them",
+ "OptionD": "Human permission to occur",
+ "CorrectAnswer": "A",
+ "Explanation": "You cannot destroy what does not exist, only a living thing can die, and a lie only works against a truth it fails to match. Each form of evil presupposes a prior good.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "John 8:44",
+ "Slug": "evilgod-q014",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

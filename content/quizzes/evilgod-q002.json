@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "A necessary, eternal, indestructible God cannot be evil in the unrestricted sense mainly because:",
+ "OptionA": "Necessary beings are required by definition to be worshipped",
+ "OptionB": "Evil is only a human idea and cannot apply to any god",
+ "OptionC": "A being who cannot not exist, decay, or be destroyed cannot have a nature bent on its own destruction and nonexistence",
+ "OptionD": "Eternal beings have no nature at all, good or evil",
+ "CorrectAnswer": "C",
+ "Explanation": "Necessary existence, eternality, and indestructibility rule out a self-destroying nature; if He could bring about His own nonexistence, He was never necessary.",
+ "Difficulty": "Medium",
+ "ScriptureReference": "Psalm 90:2",
+ "Slug": "evilgod-q002",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}

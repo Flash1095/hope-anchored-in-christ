@@ -1,0 +1,17 @@
+{
+ "Quiz": "Evil God Quiz",
+ "Course": "Why an Evil God Is Self-Defeating",
+ "Question": "According to this course, if an evil God is motivated by need, what follows about his independence?",
+ "OptionA": "He remains absolutely independent, since need is only a feeling",
+ "OptionB": "His fulfillment depends on something outside himself, so he is not absolutely independent",
+ "OptionC": "He becomes more independent by taking what he needs",
+ "OptionD": "His independence is unaffected because his power is very great",
+ "CorrectAnswer": "B",
+ "Explanation": "Need means reaching outside oneself for fulfillment. A being who must do that is dependent, not absolutely independent, however powerful he may be.",
+ "Difficulty": "Easy",
+ "ScriptureReference": "Acts 17:24-25",
+ "Slug": "evilgod-q007",
+ "VerificationStatus": "Awaiting Review",
+ "Sources": "",
+ "LastReviewed": ""
+}
