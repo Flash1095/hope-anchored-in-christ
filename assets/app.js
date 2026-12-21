@@ -113,7 +113,7 @@
       filters: [], meta: ["FromPlace", "ToPlace"] },
     { id: "laws", label: "Biblical Laws and Commands", file: "content/laws.json", primary: "Command",
       blurb: "God's laws and commands, from Sinai to the Sermon on the Mount — what each one says, and how Christ fulfills it.",
-      filters: [{ label: "Category", field: "Category" }, { label: "Duration", field: "Duration" }, { label: "Book", field: "RelatedBooks" }, { label: "Topic", field: "RelatedTopics" }] },
+      filters: [{ label: "Kind of Command", field: "Category" }, { label: "How Long It Lasts", field: "Duration" }, { label: "Book", field: "RelatedBooks" }, { label: "Topic", field: "RelatedTopics" }] },
     { id: "difficultpassages", label: "Difficult Passages & Supposed Contradictions", file: "content/difficultpassages.json", primary: "Passage",
       blurb: "The hard passages — apparent contradictions, troubling commands, and verses readers stumble on — stated fairly, explained side by side, and assessed honestly.",
       filters: [{ label: "Book", field: "RelatedBooks" }, { label: "Topic", field: "RelatedTopics" }], meta: ["Reference"] },
@@ -311,7 +311,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "423";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "424";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -669,11 +669,12 @@
     var state = { q: (params.get("q") || ""), filters: {} };
     filterDefs.forEach(function (f) { state.filters[f.field] = params.get("f_" + f.field) || ""; });
 
-    var values = {};
+    var values = {}, valueCounts = {};
     filterDefs.forEach(function (f) {
       var set = {};
-      rows.forEach(function (r) { var v = val(r, f.field); if (!isEmpty(v)) splitList(v).forEach(function (t) { set[t] = true; }); });
+      rows.forEach(function (r) { var v = val(r, f.field); if (!isEmpty(v)) splitList(v).forEach(function (t) { set[t] = (set[t] || 0) + 1; }); });
       values[f.field] = Object.keys(set).sort();
+      valueCounts[f.field] = set;
     });
 
     function currentParams() {
@@ -817,7 +818,7 @@
         html += '<label class="filter-field"><span>' + esc(f.label) + "</span>" +
           '<select data-filter-select="' + esc(f.field) + '"><option value="">All ' + esc(f.label) + "</option>";
         values[f.field].forEach(function (v) {
-          html += '<option value="' + esc(v) + '"' + (state.filters[f.field] === v ? " selected" : "") + ">" + esc(v) + "</option>";
+          html += '<option value="' + esc(v) + '"' + (state.filters[f.field] === v ? " selected" : "") + ">" + esc(v) + " (" + valueCounts[f.field][v] + ")</option>";
         });
         html += "</select></label>";
       });
