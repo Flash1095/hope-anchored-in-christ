@@ -311,7 +311,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "427";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "428";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -2644,7 +2644,7 @@
       "<button type='button' class='post-voice-btn active' data-voice='male'>Male</button>" +
       "<button type='button' class='post-voice-btn' data-voice='female'>Female</button>" +
       "<audio controls preload='none' src='assets/audio/course-" + slug.replace(/-/g, "") +
-      "-lesson-" + (lessonIdx + 1) + ".mp3?v=" + ASSET_V + "'></audio></div>" : "") +
+      "-lesson-" + (l.audio || (lessonIdx + 1)) + ".mp3?v=" + ASSET_V + "'></audio></div>" : "") +
       "<div class='lib-toc'><p class='lib-toc-title'>Learning objectives</p><ul>" +
       l.objectives.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul></div>" +
       "<div class='detail detail-article'>" +
@@ -2690,7 +2690,7 @@
         btn.classList.add("active");
         if (!lessonAudio) return;
         lessonAudio.src = "assets/audio/course-" + slug.replace(/-/g, "") + "-lesson-" +
-          (lessonIdx + 1) + (btn.getAttribute("data-voice") === "female" ? "-female" : "") +
+          (l.audio || (lessonIdx + 1)) + (btn.getAttribute("data-voice") === "female" ? "-female" : "") +
           ".mp3?v=" + ASSET_V;
         lessonAudio.load();
         lessonAudio.play();
