@@ -311,7 +311,7 @@
   var havenbrookData = null; // Havenbrook Chronicles (content/havenbrook.json); app-only fiction, NOT a collection
   var webtoonsData = null; // Havenbrook webtoon scripts (content/webtoons.json); words separate from panel artwork
   var journeyRoadPaths = null; // road-following journey paths (content/journey_road_paths.json); null = fall back to v190 straight segments
-  var ASSET_V = "435";  // bump when site code or content changes, so browsers fetch fresh copies
+  var ASSET_V = "436";  // bump when site code or content changes, so browsers fetch fresh copies
   var linkIndex = {}; // exact value -> {coll, idx}
   var linkIndexByColl = {}; // coll id -> exact value -> {coll, idx}
   // A related field's home collection: a RelatedEvents token that matches a
@@ -811,12 +811,13 @@
     }
     if (filterDefs.length) {
       var fc = activeFilterCount();
-      html += '<div class="filter-menu"><button class="btn" id="filterMenuBtn" type="button" ' +
-        'aria-expanded="false" aria-controls="filterPanel">Filter' + (fc ? " (" + fc + ")" : "") + "</button>" +
+      html += '<div class="filter-menu"><p class="filter-bar"><button class="btn" id="filterMenuBtn" type="button" ' +
+        'aria-expanded="false" aria-controls="filterPanel">Filter' + (fc ? " (" + fc + ")" : "") + ' \u25be</button> ' +
+        '<span class="filter-count" id="filterCountBar"></span></p><p class="filter-chips" id="filterChips"></p>' +
         '<div class="filter-panel" id="filterPanel">';
       filterDefs.forEach(function (f) {
         html += '<label class="filter-field"><span>' + esc(f.label) + "</span>" +
-          '<select data-filter-select="' + esc(f.field) + '"><option value="">All ' + esc(f.label) + "</option>";
+          '<select data-filter-select="' + esc(f.field) + '"><option value="">All</option>';
         values[f.field].forEach(function (v) {
           html += '<option value="' + esc(v) + '"' + (state.filters[f.field] === v ? " selected" : "") + ">" + esc(v) + " (" + valueCounts[f.field][v] + ")</option>";
         });
@@ -834,12 +835,23 @@
        lives outside #gridWrap, so open/closed state and select values
        survive re-renders. */
     function refreshFilterUi() {
+      var matchText = filteredRows().length + " entries match";
       var countEl = document.getElementById("filterCount");
-      if (countEl) countEl.textContent = filteredRows().length + " entries match";
+      if (countEl) countEl.textContent = matchText;
+      var barEl = document.getElementById("filterCountBar");
+      if (barEl) barEl.textContent = matchText;
       var btn = document.getElementById("filterMenuBtn");
       if (btn) {
         var n = activeFilterCount();
-        btn.textContent = "Filter" + (n ? " (" + n + ")" : "");
+        var open = panel && panel.classList.contains("open");
+        btn.textContent = "Filter" + (n ? " (" + n + ")" : "") + (open ? " \u25b4" : " \u25be");
+      }
+      var chips = document.getElementById("filterChips");
+      if (chips) {
+        chips.innerHTML = filterDefs.filter(function (f) { return state.filters[f.field]; }).map(function (f) {
+          return '<button type="button" class="filter-chip" data-clear-filter="' + esc(f.field) + '">' +
+            esc(f.label) + ": " + esc(state.filters[f.field]) + " \u00d7</button>";
+        }).join(" ");
       }
     }
     refreshFilterUi();
@@ -855,6 +867,7 @@
       menuBtn.addEventListener("click", function () {
         var open = panel.classList.toggle("open");
         menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        refreshFilterUi();
       });
       panel.addEventListener("keydown", function (e) {
         if (e.key === "Escape") {
@@ -871,13 +884,41 @@
         refreshFilterUi();
       });
     }
+    function rebuildSubcategory() {
+      var subSel = panel ? panel.querySelector('[data-filter-select="Subcategory"]') : null;
+      if (!subSel || !values.Subcategory) return;
+      var cat = state.filters.Category || "";
+      var allowed = {};
+      rows.forEach(function (r) {
+        if (!cat || val(r, "Category") === cat) splitList(val(r, "Subcategory")).forEach(function (v) { allowed[v] = 1; });
+      });
+      if (state.filters.Subcategory && !allowed[state.filters.Subcategory]) state.filters.Subcategory = "";
+      subSel.innerHTML = '<option value="">All</option>' + values.Subcategory.filter(function (v) { return allowed[v]; }).map(function (v) {
+        return '<option value="' + esc(v) + '"' + (state.filters.Subcategory === v ? " selected" : "") + ">" + esc(v) + " (" + valueCounts.Subcategory[v] + ")</option>";
+      }).join("");
+    }
+    rebuildSubcategory();
     app.querySelectorAll("[data-filter-select]").forEach(function (sel) {
       sel.addEventListener("change", function () {
         state.filters[sel.getAttribute("data-filter-select")] = sel.value;
+        if (sel.getAttribute("data-filter-select") === "Category") rebuildSubcategory();
         syncUrl();
         renderGrid();
         refreshFilterUi();
       });
+    });
+    var chipsEl = document.getElementById("filterChips");
+    if (chipsEl) chipsEl.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-clear-filter]");
+      if (!b) return;
+      var field = b.getAttribute("data-clear-filter");
+      state.filters[field] = "";
+      var sel = panel ? panel.querySelector('[data-filter-select="' + field + '"]') : null;
+      if (sel) sel.value = "";
+      if (field === "Category") rebuildSubcategory();
+      syncUrl();
+      renderGrid();
+      refreshFilterUi();
     });
     window.scrollTo(0, 0);
   }

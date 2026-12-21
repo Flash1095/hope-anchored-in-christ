@@ -1069,3 +1069,13 @@ html[data-theme="dark"] .lib-toc-title { color: #edf0f7; }
 /* Substituted-word highlight in prophecy passages (v408) */
 .sub-highlight { background: rgba(233, 30, 99, 0.18); color: inherit; padding: 0 0.15em; border-radius: 3px; font-weight: 700; }
 html[data-theme="dark"] .sub-highlight { background: #ff2e7e; color: #ffffff; box-shadow: 0 0 0 1px rgba(255, 46, 126, 0.65); }
+
+.filter-bar { display: flex; align-items: center; gap: 0.7rem; margin: 0.4rem 0; }
+.filter-chips { margin: 0.2rem 0; }
+.filter-chips:empty { display: none; }
+.filter-chip { border: 1px solid var(--rose, #d6336c); color: var(--navy); background: #fff; border-radius: 999px; padding: 0.25rem 0.7rem; margin: 0 0.3rem 0.3rem 0; font-size: 0.9rem; cursor: pointer; }
+@media (min-width: 560px) {
+  .filter-panel.open { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem 1rem; max-width: 760px; }
+  .filter-panel .filter-count, .filter-panel p:last-child { grid-column: 1 / -1; }
+}
+html[data-theme="dark"] .filter-chip { background: #132A4C; color: #eef1f7; }
