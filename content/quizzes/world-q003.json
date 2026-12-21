@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Roman public giving usually worked by patronage, meaning generosity expected what in return?",
+  "OptionA": "Nothing at all",
+  "OptionB": "A tax refund",
+  "OptionC": "Honor, loyalty, or service",
+  "OptionD": "Church membership",
+  "CorrectAnswer": "C",
+  "Explanation": "Patronage bought honor and loyalty; giving to those who could not repay was considered foolish.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Luke 14:12-14",
+  "Slug": "world-q003",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

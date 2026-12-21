@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Basil of Caesarea's Basileias (about AD 372) is often called what?",
+  "OptionA": "The first university",
+  "OptionB": "The first monastery",
+  "OptionC": "The first hospital",
+  "OptionD": "The first cathedral",
+  "CorrectAnswer": "C",
+  "Explanation": "It combined lodging, poor relief, and medical care for strangers — the hospital in seed form.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 25:36",
+  "Slug": "world-q019",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

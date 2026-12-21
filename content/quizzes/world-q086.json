@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "How did lifelong marriage chiefly protect a wife in the ancient world?",
+  "OptionA": "It prevented a husband discarding her and secured her support and standing",
+  "OptionB": "It let her divorce at will",
+  "OptionC": "It gave her property equal to the king's",
+  "OptionD": "It exempted her from all law",
+  "CorrectAnswer": "A",
+  "Explanation": "Permanence blocked easy dismissal and gave a wife's claims legal weight, though it could also trap women when misapplied.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Matthew 19:6",
+  "Slug": "world-q086",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

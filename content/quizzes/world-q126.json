@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Britain's Military Service Act of 1916 is remembered in the lesson for what?",
+  "OptionA": "Abolishing the army",
+  "OptionB": "Banning Quakers",
+  "OptionC": "Its conscience clause protecting objectors",
+  "OptionD": "Declaring war on Germany",
+  "CorrectAnswer": "C",
+  "Explanation": "The conscience clause was an early legal recognition that the state may not simply override deep moral conviction.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 5:29",
+  "Slug": "world-q126",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

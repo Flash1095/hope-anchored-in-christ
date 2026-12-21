@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"No real scientist believes in God.\" Shown a believing scientist, the speaker says, \"Then he's not a real scientist.\" This is:",
+  "OptionA": "Appeal to novelty",
+  "OptionB": "False cause",
+  "OptionC": "Begging the question",
+  "OptionD": "No True Scotsman",
+  "CorrectAnswer": "D",
+  "Explanation": "The definition keeps shifting to protect the claim from every counterexample. The same move appears as 'no real Christian would...' and should be rejected on both sides.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "James 1:19",
+  "Slug": "logic-faith-q030",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

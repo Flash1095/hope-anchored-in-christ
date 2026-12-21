@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Someone demands mathematical certainty for God while trusting his mother's love and last year's history without it. The fair response is:",
+  "OptionA": "Admit faith has no evidence",
+  "OptionB": "Demand he prove his mother loves him mathematically first",
+  "OptionC": "Change the subject to feelings",
+  "OptionD": "Point out the double standard: personal and historical questions are settled by weight of evidence, not geometry",
+  "CorrectAnswer": "D",
+  "Explanation": "'Proof' as irresistible demonstration would dissolve most of what we know; evidence strong enough to make belief reasonable is the right standard.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 17:2-3",
+  "Slug": "case-q003",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

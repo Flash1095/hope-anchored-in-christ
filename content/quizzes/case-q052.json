@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Which statement best describes the Bible's coherence?",
+  "OptionA": "Sixty-six books by one author in one generation, so consistency is expected.",
+  "OptionB": "Writings across centuries and genres that tell one story converging on Christ.",
+  "OptionC": "A collection with no storyline, held together only by later editors.",
+  "OptionD": "A book whose Old Testament never points beyond itself.",
+  "CorrectAnswer": "B",
+  "Explanation": "Dozens of authors across roughly fifteen hundred years produced one arc — creation, fall, promise, Israel, Christ, restoration — which calls for explanation.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Luke 24:27",
+  "Slug": "case-q052",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Francke's foundations at Halle combined an orphanage with what?",
+  "OptionA": "A military academy",
+  "OptionB": "Schools teaching poor children, including girls",
+  "OptionC": "A printing monopoly",
+  "OptionD": "A hospital for soldiers only",
+  "CorrectAnswer": "B",
+  "Explanation": "Francke taught poor children reading, trades, and Scripture, assuming girls' minds were worth forming.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 127:3",
+  "Slug": "world-q089",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

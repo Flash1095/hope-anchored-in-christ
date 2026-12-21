@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"You only believe in God because you were raised that way, so your arguments don't count.\" This is:",
+  "OptionA": "A straw man",
+  "OptionB": "An ad hominem",
+  "OptionC": "A red herring",
+  "OptionD": "Modus tollens",
+  "CorrectAnswer": "B",
+  "Explanation": "It attacks the person's background instead of the argument. How someone came to a belief does not settle whether it is true.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "John 1:11",
+  "Slug": "logic-faith-q013",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

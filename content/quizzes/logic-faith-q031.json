@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"Faith means believing what you know isn't true, so Christians admit their beliefs are false.\" The fallacy is:",
+  "OptionA": "Equivocation — 'faith' shifts from its biblical meaning of evidence-based trust to blind belief",
+  "OptionB": "False dilemma",
+  "OptionC": "Appeal to popularity",
+  "OptionD": "Cherry picking",
+  "CorrectAnswer": "A",
+  "Explanation": "In Scripture, faith is trust grounded in God's acts and testimony. Switching definitions mid-argument manufactures the conclusion.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Hebrews 11:1",
+  "Slug": "logic-faith-q031",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

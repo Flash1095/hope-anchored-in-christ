@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Why does this course place the problem of evil inside the cumulative case instead of outside it?",
+  "OptionA": "Because suffering is not real evidence.",
+  "OptionB": "Because evil only affects unbelievers.",
+  "OptionC": "Because mentioning it makes critics stop asking.",
+  "OptionD": "Because a cumulative case weighs all the evidence, including what counts against us, and every worldview must answer for evil.",
+  "CorrectAnswer": "D",
+  "Explanation": "Suffering is data every worldview must explain. Christianity names it as truly evil and promises its defeat, which is itself part of the comparison.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Psalm 13:1",
+  "Slug": "case-q057",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

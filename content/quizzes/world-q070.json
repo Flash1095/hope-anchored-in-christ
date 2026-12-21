@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "A student says of the Inquisition, \"Those weren't real Christians, so it doesn't count.\" What is wrong with that reply?",
+  "OptionA": "Nothing; it settles the matter",
+  "OptionB": "It quotes too much Scripture",
+  "OptionC": "It is the No True Scotsman fallacy — redefining the group to exclude embarrassing members",
+  "OptionD": "It is too harsh on the inquisitors",
+  "CorrectAnswer": "C",
+  "Explanation": "Many who did these things prayed and believed they served God; honesty claims them and confesses.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "1 John 1:9",
+  "Slug": "world-q070",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

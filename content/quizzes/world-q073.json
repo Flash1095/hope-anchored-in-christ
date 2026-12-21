@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Tom Holland's Dominion thesis claims that…",
+  "OptionA": "Christianity had no effect on Western values",
+  "OptionB": "Modern Western instincts about equality, compassion, and victims are deeply shaped by Christianity, even among unbelievers",
+  "OptionC": "Holland is a Christian apologist proving the resurrection",
+  "OptionD": "Ancient Rome already valued the weak above the strong",
+  "CorrectAnswer": "B",
+  "Explanation": "Holland, a skeptic, argues the moral air of the West is a Christian inheritance; the thesis is debated and should be weighed fairly.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Corinthians 1:23",
+  "Slug": "world-q073",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

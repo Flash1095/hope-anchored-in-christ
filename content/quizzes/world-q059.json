@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Who codified double-entry bookkeeping in print, and why does it matter morally?",
+  "OptionA": "A Venetian prince; it hid fraud",
+  "OptionB": "The Medici pope; it raised taxes",
+  "OptionC": "Luca Pacioli, a Franciscan; matching debits and credits makes accounts auditable and fraud harder",
+  "OptionD": "A guild master; it fixed prices",
+  "CorrectAnswer": "C",
+  "Explanation": "Pacioli's 1494 treatise spread a system where honest books could be checked — a just balance in practice.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Proverbs 11:1",
+  "Slug": "world-q059",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

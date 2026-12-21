@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which of these did the ancient world NOT have?",
+  "OptionA": "Roads and aqueducts",
+  "OptionB": "Public hospitals open to sick strangers",
+  "OptionC": "Philosophy",
+  "OptionD": "Law courts",
+  "CorrectAnswer": "B",
+  "Explanation": "Rome and Greece achieved much, but organized care for sick strangers did not exist.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 25:36",
+  "Slug": "world-q002",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

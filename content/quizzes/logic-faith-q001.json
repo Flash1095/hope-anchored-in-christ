@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "A friend says, \"Jesus either rose from the dead or He didn't — it can't be both.\" Which law of thought is she using?",
+  "OptionA": "Law of identity",
+  "OptionB": "Law of charity",
+  "OptionC": "Law of the excluded middle",
+  "OptionD": "Law of non-contradiction",
+  "CorrectAnswer": "D",
+  "Explanation": "Non-contradiction says a statement cannot be both true and false in the same sense at the same time. He rose or He did not; both cannot hold.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "John 20:1-18",
+  "Slug": "logic-faith-q001",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

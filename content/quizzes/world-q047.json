@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Slavery largely withered in medieval Europe partly because…",
+  "OptionA": "The church forbade enslaving fellow Christians and promoted manumission",
+  "OptionB": "Slaves all escaped",
+  "OptionC": "Kings needed soldiers",
+  "OptionD": "The press exposed it",
+  "CorrectAnswer": "A",
+  "Explanation": "Manumission as a good work and real marriage among the unfree undermined human property.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Galatians 3:28",
+  "Slug": "world-q047",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What was the first major book printed with movable type in Europe?",
+  "OptionA": "A book of hours",
+  "OptionB": "Aristotle's Physics",
+  "OptionC": "Luther's New Testament",
+  "OptionD": "The Gutenberg Bible",
+  "CorrectAnswer": "D",
+  "Explanation": "Gutenberg's Bible, finished about 1455, was the press's first great product.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Habakkuk 2:2",
+  "Slug": "world-q029",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

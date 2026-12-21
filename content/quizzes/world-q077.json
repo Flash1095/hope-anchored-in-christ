@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Bible translation work has also, as a side effect…",
+  "OptionA": "given written form to languages that had none, preserving cultures",
+  "OptionB": "erased local cultures",
+  "OptionC": "made Scripture less available",
+  "OptionD": "replaced local churches",
+  "CorrectAnswer": "A",
+  "Explanation": "Translators often create orthographies for unwritten languages, serving both evangelism and cultural preservation.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Hebrews 13:3",
+  "Slug": "world-q077",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

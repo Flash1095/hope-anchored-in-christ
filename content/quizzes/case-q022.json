@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "State the moral argument correctly:",
+  "OptionA": "Christians are moral; atheists are not; therefore God exists",
+  "OptionB": "If God does not exist, objective moral values and duties do not exist; they do exist; therefore God exists",
+  "OptionC": "Morality feels real; therefore feelings are God",
+  "OptionD": "Society needs morals; therefore morals are true",
+  "CorrectAnswer": "B",
+  "Explanation": "The argument is about grounding objective morality, not about who behaves better.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 19:7-9",
+  "Slug": "case-q022",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

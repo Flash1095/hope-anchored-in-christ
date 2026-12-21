@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"Science proves only natural causes exist, because every explanation science accepts is natural.\" The flaw is that it:",
+  "OptionA": "Uses too much mathematics",
+  "OptionB": "Assumes naturalism in its method, then claims to have discovered it",
+  "OptionC": "Relies on eyewitness testimony",
+  "OptionD": "Is an appeal to tradition",
+  "CorrectAnswer": "B",
+  "Explanation": "If the rules exclude the supernatural before the investigation begins, the conclusion was decided by the rules, not discovered by research. That is circular.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Romans 1:20",
+  "Slug": "logic-faith-q026",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

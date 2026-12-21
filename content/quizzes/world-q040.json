@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The Western idea of the 'person' was sharpened by…",
+  "OptionA": "Enlightenment invention from nothing",
+  "OptionB": "Greek democracy",
+  "OptionC": "Roman law alone",
+  "OptionD": "Trinitarian theology joined with the image of God",
+  "CorrectAnswer": "D",
+  "Explanation": "One God in three Persons, plus Genesis 1:27, produced worth independent of status.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Genesis 1:27",
+  "Slug": "world-q040",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

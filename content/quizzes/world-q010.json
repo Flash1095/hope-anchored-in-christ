@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The seven-day week comes primarily from what?",
+  "OptionA": "The moon's phases",
+  "OptionB": "Roman market cycles",
+  "OptionC": "Egyptian astronomy",
+  "OptionD": "The Genesis pattern of six days' work and a seventh of rest",
+  "CorrectAnswer": "D",
+  "Explanation": "The week is theology, not astronomy; the lunar cycle does not divide into seven.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Genesis 2:2-3",
+  "Slug": "world-q010",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

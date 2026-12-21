@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "D",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Difficulty": "Easy",
+  "Explanation": "If it is true for everyone, an absolute truth exists and the claim defeats itself. If only for the speaker, it gives no one else a reason to accept it.",
+  "LastReviewed": "",
+  "OptionA": "\"Can you prove that scientifically?\"",
+  "OptionB": "\"Why do you hate truth?\"",
+  "OptionC": "\"Which religion taught you that?\"",
+  "OptionD": "\"Is that absolutely true, or only true for you?\"",
+  "Question": "Someone says, \"There are no absolute truths.\" What is the best first question?",
+  "Quiz": "Logic and Faith Quiz",
+  "ScriptureReference": "John 18:37-38",
+  "Slug": "logic-faith-q061",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

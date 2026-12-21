@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "Someone declares, \"Christianity is just a crutch,\" and offers no reasons. This is best described as:",
+  "OptionA": "A sound argument",
+  "OptionB": "A valid deduction",
+  "OptionC": "An abduction",
+  "OptionD": "An assertion, not yet an argument",
+  "CorrectAnswer": "D",
+  "Explanation": "An assertion is a claim with no reasons attached. It can start a conversation but carries no argumentative weight by itself.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Proverbs 18:13",
+  "Slug": "logic-faith-q008",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "A jury convicts on motive, timeline, a witness, and a lie the defendant told, though each piece alone has an innocent explanation. This is an example of:",
+  "OptionA": "Mathematical proof",
+  "OptionB": "Begging the question",
+  "OptionC": "Inference to the best explanation from converging evidence",
+  "OptionD": "Appeal to popularity",
+  "CorrectAnswer": "C",
+  "Explanation": "Reasonable people settle historical questions by which explanation best accounts for all the evidence together.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Isaiah 1:18",
+  "Slug": "case-q002",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

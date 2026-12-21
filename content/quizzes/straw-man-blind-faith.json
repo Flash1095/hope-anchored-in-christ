@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "A",
+  "Course": "Christian Apologetics 101",
+  "Difficulty": "Medium",
+  "Explanation": "That is a straw man: knocking down a weaker version of the position instead of the real one. We should be the first to repent of fallacies, including our own.",
+  "LastReviewed": "",
+  "OptionA": "A straw man — it attacks a weaker version of Christian faith than the one actually held",
+  "OptionB": "A false dilemma — it offers only two options when more exist",
+  "OptionC": "An ad hominem — it attacks the person instead of the argument",
+  "OptionD": "No fallacy — the description is accurate",
+  "Question": "A critic says, 'Christians believe blindly with no evidence, so their faith can be dismissed.' Which fallacy is this, and why?",
+  "Quiz": "Apologetics Quiz",
+  "ScriptureReference": "Proverbs 18:17",
+  "Slug": "straw-man-blind-faith",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The Elizabethan Poor Law of 1601 organized relief through which existing structure?",
+  "OptionA": "Roman provinces",
+  "OptionB": "Local parishes",
+  "OptionC": "Trade guilds",
+  "OptionD": "Military districts",
+  "CorrectAnswer": "B",
+  "Explanation": "The state took the church's parish-by-parish map and gave it legal force, making each parish responsible for its own poor.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "James 1:27",
+  "Slug": "world-q121",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

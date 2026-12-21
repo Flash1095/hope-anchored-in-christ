@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Under Christian influence, marriage law gradually came to require what from the woman?",
+  "OptionA": "A dowry",
+  "OptionB": "Her consent",
+  "OptionC": "Her father's permission only",
+  "OptionD": "Silence in court",
+  "CorrectAnswer": "B",
+  "Explanation": "Canon law developed the requirement of the woman's consent rather than treating her as transferred property.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Galatians 3:28",
+  "Slug": "world-q015",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

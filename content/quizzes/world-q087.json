@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which statement about Ephesians 5 is correct in context?",
+  "OptionA": "It commands husbands to rule by fear",
+  "OptionB": "It says nothing to husbands",
+  "OptionC": "It commands husbands to love sacrificially, as Christ loved the church",
+  "OptionD": "It permits polygamy",
+  "CorrectAnswer": "C",
+  "Explanation": "Ephesians 5:25 commands a husband's self-giving love; quoting it for domination ignores his own command.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Ephesians 5:25",
+  "Slug": "world-q087",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

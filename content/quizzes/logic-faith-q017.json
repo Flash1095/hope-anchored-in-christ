@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "You present evidence for the resurrection and the reply is, \"But what about the Crusades?\" The reply is:",
+  "OptionA": "A red herring",
+  "OptionB": "A straw man",
+  "OptionC": "Modus ponens",
+  "OptionD": "Steelmanning",
+  "CorrectAnswer": "A",
+  "Explanation": "The Crusades may be worth discussing someday, but they are irrelevant to whether Jesus rose; dragging them in diverts from the argument on the table.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Corinthians 15:14",
+  "Slug": "logic-faith-q017",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

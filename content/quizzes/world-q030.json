@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Robert Raikes's Sunday schools originally aimed to…",
+  "OptionA": "Train clergy",
+  "OptionB": "Teach Latin to merchants",
+  "OptionC": "Teach factory children to read on their day off",
+  "OptionD": "Replace public schools",
+  "CorrectAnswer": "C",
+  "Explanation": "Begun in the 1780s, Sunday schools taught working-class children to read using the Bible as textbook.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "2 Timothy 3:16",
+  "Slug": "world-q030",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

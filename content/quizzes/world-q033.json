@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "How should the Whitehead/Stark thesis be stated honestly?",
+  "OptionA": "As settled fact no historian disputes",
+  "OptionB": "As a claim about Christian intelligence",
+  "OptionC": "As a debated claim that belief in a rational Creator supplied assumptions science needed",
+  "OptionD": "As proof only Christians can do science",
+  "CorrectAnswer": "C",
+  "Explanation": "Historians debate its weight; economics, printing, and curiosity also played parts, and other cultures advanced science too.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Proverbs 25:2",
+  "Slug": "world-q033",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

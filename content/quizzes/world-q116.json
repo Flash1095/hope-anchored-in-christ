@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Basketball and volleyball were both invented where?",
+  "OptionA": "At Oxford University",
+  "OptionB": "In the Roman army",
+  "OptionC": "At the first modern Olympics",
+  "OptionD": "At the YMCA",
+  "CorrectAnswer": "D",
+  "Explanation": "Naismith invented basketball (1891) and Morgan volleyball (1895) as YMCA instructors.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "1 Corinthians 9:24",
+  "Slug": "world-q116",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

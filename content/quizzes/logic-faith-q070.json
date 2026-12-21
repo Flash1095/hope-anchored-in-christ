@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "B",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Difficulty": "Medium",
+  "Explanation": "Attacking a claim's origin instead of its content is the genetic fallacy. Sorting mixed claims is the first move.",
+  "LastReviewed": "",
+  "OptionA": "Straw man; the real question is who wrote it",
+  "OptionB": "Genetic fallacy; the real question is whether what it says is true",
+  "OptionC": "False dilemma; the real question is its age",
+  "OptionD": "Appeal to popularity; the real question is how many read it",
+  "Question": "In the capstone conversation, Mark says the Bible was \"written by Bronze Age men to control people.\" Which fallacy is that, and what is the real question?",
+  "Quiz": "Logic and Faith Quiz",
+  "ScriptureReference": "Proverbs 18:13",
+  "Slug": "logic-faith-q070",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

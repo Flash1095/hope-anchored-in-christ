@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "The cosmological constant is fine-tuned to roughly what precision?",
+  "OptionA": "One part in ten",
+  "OptionB": "One part in a thousand",
+  "OptionC": "One part in 10^120",
+  "OptionD": "It is not fine-tuned at all",
+  "CorrectAnswer": "C",
+  "Explanation": "A difference of one part in 10^120 would make life impossible — the worst fine-tuning problem in physics.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 19:1",
+  "Slug": "case-q013",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

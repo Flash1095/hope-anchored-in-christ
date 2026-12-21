@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Evolution may explain how we recognize right and wrong. Why does that not settle the moral argument?",
+  "OptionA": "Evolution is false",
+  "OptionB": "Moral knowledge is not moral grounding; eyes detect light but do not create or explain it",
+  "OptionC": "Conscience does not exist",
+  "OptionD": "Recognition is impossible",
+  "CorrectAnswer": "B",
+  "Explanation": "The argument asks what makes right right, not how we came to notice it.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Romans 2:14-15",
+  "Slug": "case-q020",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

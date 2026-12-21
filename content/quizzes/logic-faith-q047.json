@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "C",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Difficulty": "Medium",
+  "Explanation": "Occam's razor warns against multiplying assumptions beyond necessity when explanations otherwise tie. Reality is not obliged to be simple, so a simpler story that fits the facts worse still loses.",
+  "LastReviewed": "",
+  "OptionA": "Correct — simplicity guarantees truth",
+  "OptionB": "Wrong — simplicity never matters in testing explanations",
+  "OptionC": "Partly right — the razor rightly prefers the explanation inventing less, but it is a tie-breaker, not a proof of truth",
+  "OptionD": "Wrong — the more complex explanation is always more likely",
+  "Question": "Two explanations fit all the known facts equally well. One needs three extra unsupported assumptions; the other needs none. A student says, 'Occam's razor proves the simpler one is true.' What is the correct assessment?",
+  "Quiz": "Logic and Faith Quiz",
+  "ScriptureReference": "Luke 1:1-4",
+  "Slug": "logic-faith-q047",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

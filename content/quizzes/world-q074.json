@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Why did a crucified God change how a culture sees victims?",
+  "OptionA": "God Himself suffered as a victim, so the weak could no longer be dismissed as worthless",
+  "OptionB": "Crucifixion was honored in Rome",
+  "OptionC": "It made the empire stronger",
+  "OptionD": "Victims gained political office immediately",
+  "CorrectAnswer": "A",
+  "Explanation": "The center of the universe being an executed man turned the moral world upside down.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Philippians 2:7-8",
+  "Slug": "world-q074",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

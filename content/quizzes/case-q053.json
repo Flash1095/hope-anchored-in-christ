@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "What makes a typological reading of the Old Testament trustworthy rather than forced?",
+  "OptionA": "Finding a hidden picture of Jesus in every detail, however small.",
+  "OptionB": "The type and the fulfillment share the same number of letters.",
+  "OptionC": "It makes a sermon more interesting.",
+  "OptionD": "The New Testament itself draws the connection, as with the Passover lamb or Jonah's three days.",
+  "CorrectAnswer": "D",
+  "Explanation": "Strong types are named by Jesus and the apostles. Forcing parallels Scripture does not draw weakens the genuine ones.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "John 5:39",
+  "Slug": "case-q053",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

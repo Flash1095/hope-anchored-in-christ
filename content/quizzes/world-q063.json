@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What is the Pentecost logic behind vernacular translation?",
+  "OptionA": "Everyone must learn one sacred language",
+  "OptionB": "Translation is unnecessary",
+  "OptionC": "Each person heard in his own tongue; God speaks the language of the people",
+  "OptionD": "Only scholars should read Scripture",
+  "CorrectAnswer": "C",
+  "Explanation": "The miracle was hearing in one's own language, not uniformity — the instinct behind Wycliffe, Luther, and modern translation.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Acts 2:8",
+  "Slug": "world-q063",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

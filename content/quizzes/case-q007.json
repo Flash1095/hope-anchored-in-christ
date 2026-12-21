@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "State the kalam argument correctly:",
+  "OptionA": "Everything has a cause; God is a thing; therefore God has a cause",
+  "OptionB": "The universe is eternal; therefore it needs no cause",
+  "OptionC": "Whatever begins to exist has a cause; the universe began to exist; therefore the universe has a cause",
+  "OptionD": "Causes need causes forever, so nothing can be explained",
+  "CorrectAnswer": "C",
+  "Explanation": "The argument concerns things that begin, not everything whatsoever — which is why 'who made God?' misfires.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Genesis 1:1",
+  "Slug": "case-q007",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

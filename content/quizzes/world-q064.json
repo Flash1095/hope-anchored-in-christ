@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "How did Christianity first take root in Korea?",
+  "OptionA": "By military conquest",
+  "OptionB": "It never took root",
+  "OptionC": "Through Roman colonization",
+  "OptionD": "Through Korean scholars reading Christian books from China, before foreign missionaries were permitted",
+  "CorrectAnswer": "D",
+  "Explanation": "Koreans evangelized Koreans first; the church later became a center of resistance, education, and missionary sending.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 1:8",
+  "Slug": "world-q064",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

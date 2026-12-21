@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "'Who made God?' fails as a refutation mainly because:",
+  "OptionA": "The argument says whatever begins has a cause, and God, being eternal, did not begin",
+  "OptionB": "God made Himself",
+  "OptionC": "Causes do not exist",
+  "OptionD": "The question is rude",
+  "CorrectAnswer": "A",
+  "Explanation": "Every explanation stops somewhere; the evidence says the universe began, so the stopping place is an eternal Mind rather than a brute unexplained universe.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Colossians 1:17",
+  "Slug": "case-q012",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

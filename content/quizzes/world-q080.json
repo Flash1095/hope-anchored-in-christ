@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Jesus' fruit test means we should weigh a teaching by…",
+  "OptionA": "what grows when its central teaching is actually obeyed, over time",
+  "OptionB": "its best followers only",
+  "OptionC": "its worst followers only",
+  "OptionD": "its popularity in one generation",
+  "CorrectAnswer": "A",
+  "Explanation": "Fruit is judged at the center obeyed, with the same scale applied to every worldview.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Galatians 5:22-23",
+  "Slug": "world-q080",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

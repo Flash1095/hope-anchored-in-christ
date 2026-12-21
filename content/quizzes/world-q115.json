@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What happens when a culture keeps a parable's phrase but loses its point, as with 'prodigal' for a young athlete?",
+  "OptionA": "Nothing changes",
+  "OptionB": "The phrase becomes illegal",
+  "OptionC": "The edges that made it cut are sanded off",
+  "OptionD": "The story is strengthened",
+  "CorrectAnswer": "C",
+  "Explanation": "Retelling can remove the sting — prodigal now often means talented, nearly the opposite.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Luke 15:11-32",
+  "Slug": "world-q115",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

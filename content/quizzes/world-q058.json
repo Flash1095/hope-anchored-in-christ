@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "In medieval teaching, usury originally meant what?",
+  "OptionA": "Any form of trade",
+  "OptionB": "Charging interest on a loan, especially exploiting a poor borrower",
+  "OptionC": "Paying taxes to the king",
+  "OptionD": "Lending tools to a neighbor",
+  "CorrectAnswer": "B",
+  "Explanation": "Theologians feared profiting from another's need; the term later narrowed to excessive interest.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Luke 6:35",
+  "Slug": "world-q058",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

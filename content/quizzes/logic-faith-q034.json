@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"I knew a pastor who stole money, so all Christians are frauds and Christianity is false.\" This commits:",
+  "OptionA": "A legitimate statistical argument",
+  "OptionB": "Begging the question",
+  "OptionC": "An appeal to nature",
+  "OptionD": "A hasty generalization from one example",
+  "CorrectAnswer": "D",
+  "Explanation": "One man's sin cannot carry a conclusion about millions of people, still less about whether Christ rose. Anecdotes are vivid, which is why they mislead.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Romans 3:23",
+  "Slug": "logic-faith-q034",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

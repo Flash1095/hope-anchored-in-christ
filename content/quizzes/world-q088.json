@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What is the fairest summary of the Ariès thesis debate?",
+  "OptionA": "Medieval parents never loved children",
+  "OptionB": "Nothing about childhood ever changed",
+  "OptionC": "Children were invented in 1960",
+  "OptionD": "Ariès overstated it, but childhood, schooling, and protection did expand over time",
+  "CorrectAnswer": "D",
+  "Explanation": "Evidence shows medieval parental love, yet lengthened childhood and public protection genuinely developed.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Matthew 19:14",
+  "Slug": "world-q088",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

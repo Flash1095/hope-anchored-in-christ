@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Translation software from Wycliffe/SIL chiefly changed Bible access by…",
+  "OptionA": "Letting small teams analyze unwritten languages and draft Scripture with local checking",
+  "OptionB": "Replacing local speakers",
+  "OptionC": "Making translation unnecessary",
+  "OptionD": "Restricting Scripture to scholars",
+  "CorrectAnswer": "A",
+  "Explanation": "Tools cut translation time from a lifetime to years, enabling mother-tongue Scripture and audio apps.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Acts 2:8",
+  "Slug": "world-q096",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

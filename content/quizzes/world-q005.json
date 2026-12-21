@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Paul's statement that in Christ there is neither Jew nor Greek, bond nor free, challenged what ancient assumption?",
+  "OptionA": "That Rome should rule",
+  "OptionB": "That people rank in worth by birth and status",
+  "OptionC": "That philosophy matters",
+  "OptionD": "That families should care for their own",
+  "CorrectAnswer": "B",
+  "Explanation": "The ancient world ranked human worth; the gospel announced a new way of seeing every person.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Galatians 3:28",
+  "Slug": "world-q005",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

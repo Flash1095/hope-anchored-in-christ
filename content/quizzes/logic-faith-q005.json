@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "According to 1 Peter 3:15, a proper defense of the faith requires:",
+  "OptionA": "A reason only",
+  "OptionB": "Meekness only",
+  "OptionC": "A real reason given with meekness and fear",
+  "OptionD": "Winning the argument at any cost",
+  "CorrectAnswer": "C",
+  "Explanation": "Peter welds the answer and the manner together: an actual reason, delivered gently. Either half alone fails his standard.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "1 Peter 3:15",
+  "Slug": "logic-faith-q005",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

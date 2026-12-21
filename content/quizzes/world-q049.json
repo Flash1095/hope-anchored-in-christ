@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Why did medieval churches fill their windows with Bible scenes in stained glass?",
+  "OptionA": "To teach Scripture to worshipers who could not read",
+  "OptionB": "To display the bishop's wealth only",
+  "OptionC": "To keep sunlight out of the building",
+  "OptionD": "To copy Roman temple design",
+  "CorrectAnswer": "A",
+  "Explanation": "Gregory the Great's principle: pictures are to the illiterate what writing is to readers. The windows were lessons in colored glass.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 27:4",
+  "Slug": "world-q049",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "'Torturing a child for fun is wrong even if every culture approved it.' This expresses:",
+  "OptionA": "Subjective morality",
+  "OptionB": "Relative morality",
+  "OptionC": "Objective morality",
+  "OptionD": "Moral opinion",
+  "CorrectAnswer": "C",
+  "Explanation": "Objective moral truths hold independent of anyone's opinion or culture.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Isaiah 5:20",
+  "Slug": "case-q019",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

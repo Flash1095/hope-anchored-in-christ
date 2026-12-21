@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Dionysius's dating placed Jesus' birth a few years too late, which means Jesus was actually born…",
+  "OptionA": "A few years 'before Christ,' around 6-4 BC",
+  "OptionB": "In AD 10",
+  "OptionC": "In the year zero",
+  "OptionD": "During Diocletian's reign",
+  "CorrectAnswer": "A",
+  "Explanation": "Herod died in 4 BC, so Jesus was born before Dionysius's year one; the calendar is a human tool.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Matthew 2:1",
+  "Slug": "world-q008",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

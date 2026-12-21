@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Which is a biblical test of a claimed spiritual experience?",
+  "OptionA": "Whether it makes the person feel important.",
+  "OptionB": "Whether it happened during an emotional song.",
+  "OptionC": "Whether it agrees with Scripture and produces the fruit of the Spirit over time.",
+  "OptionD": "Whether it is kept secret from the church.",
+  "CorrectAnswer": "C",
+  "Explanation": "John commands trying the spirits; Scripture, fruit, community scrutiny, and pointing to Christ are the tests.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "1 John 4:1",
+  "Slug": "case-q062",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The abolition movement was led largely by…",
+  "OptionA": "Secular philosophers alone",
+  "OptionB": "Slave traders themselves",
+  "OptionC": "Christians arguing from Scripture and the image of God, including Wilberforce, Newton, and Douglass",
+  "OptionD": "Foreign governments",
+  "CorrectAnswer": "C",
+  "Explanation": "Abolitionists knew their moral resources came from within the faith, even as slaveholding Christians resisted them.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Galatians 3:26-28",
+  "Slug": "world-q048",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

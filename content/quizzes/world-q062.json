@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Why did missionary translation so often produce grammars and dictionaries?",
+  "OptionA": "Translators wanted academic fame",
+  "OptionB": "Translating accurately required first hearing and analyzing unwritten languages with their speakers",
+  "OptionC": "Colonial offices ordered dictionaries",
+  "OptionD": "Languages already had grammars in every case",
+  "CorrectAnswer": "B",
+  "Explanation": "Years of listening to sounds and grammar preceded translation, leaving linguistic records scholars still use.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Corinthians 14:10-11",
+  "Slug": "world-q062",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

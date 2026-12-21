@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The 'two books' idea taught that God reveals Himself in…",
+  "OptionA": "The church and the state",
+  "OptionB": "Scripture and creation",
+  "OptionC": "The Old and New Testaments only",
+  "OptionD": "Nature and philosophy",
+  "CorrectAnswer": "B",
+  "Explanation": "Medieval scholars held that both Scripture and creation deserved careful reading.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 19:1",
+  "Slug": "world-q032",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

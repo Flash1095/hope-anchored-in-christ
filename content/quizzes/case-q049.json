@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "A friend says the Bible is like a game of telephone because it was copied by hand for centuries. Which response best fits this lesson?",
+  "OptionA": "Hand copying was perfect, so no errors ever occurred.",
+  "OptionB": "The huge number of early manuscripts lets scholars compare copies and recover the original wording with confidence.",
+  "OptionC": "The original handwritten pages still exist in a vault, so copies do not matter.",
+  "OptionD": "Translation is the same thing as copying, so nothing could change.",
+  "CorrectAnswer": "B",
+  "Explanation": "Unlike a telephone game with one chain, thousands of manuscripts from different places can be compared, which is how the original text is recovered and copyist slips are spotted.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Luke 1:1-4",
+  "Slug": "case-q049",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

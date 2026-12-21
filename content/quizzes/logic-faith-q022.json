@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"You only believe in God because you were raised in a Christian home.\" The main problem with this argument is that it:",
+  "OptionA": "Judges the belief by its origin instead of its evidence",
+  "OptionB": "Appeals to popularity",
+  "OptionC": "Equivocates on the word 'believe'",
+  "OptionD": "Uses a false dilemma",
+  "CorrectAnswer": "A",
+  "Explanation": "This is the genetic fallacy. Upbringing may explain how someone first heard a belief; it cannot show whether the belief is true.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Acts 17:11",
+  "Slug": "logic-faith-q022",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

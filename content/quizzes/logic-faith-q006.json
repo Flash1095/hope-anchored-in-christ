@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "A preacher uses a manipulative, fallacious argument and someone comes to church because of it. Lesson 2's judgment is:",
+  "OptionA": "The method does not matter if it works",
+  "OptionB": "The person should not have come",
+  "OptionC": "Fallacies are fine for Christians",
+  "OptionD": "Bad logic still damages the witness, even for a true conclusion",
+  "CorrectAnswer": "D",
+  "Explanation": "A bad argument for a true conclusion teaches listeners that the truth itself is weak, and it breaks love of neighbor in the act of defending the faith.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Ephesians 4:14",
+  "Slug": "logic-faith-q006",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

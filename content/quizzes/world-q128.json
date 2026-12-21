@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "How did Martin Luther King Jr. distinguish civil disobedience from lawlessness?",
+  "OptionA": "He broke laws secretly and fled",
+  "OptionB": "He broke unjust laws openly, nonviolently, and accepted the penalty",
+  "OptionC": "He claimed laws never bind Christians",
+  "OptionD": "He used violence to force change",
+  "CorrectAnswer": "B",
+  "Explanation": "In the Letter from Birmingham Jail, King argued accepting the penalty shows the highest respect for law.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 5:29",
+  "Slug": "world-q128",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

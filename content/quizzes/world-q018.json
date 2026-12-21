@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Christian charity differed from Roman patronage because its motive was…",
+  "OptionA": "Buying honor",
+  "OptionB": "Political loyalty",
+  "OptionC": "Tax advantages",
+  "OptionD": "Christ's identification with the least and the image of God in every person",
+  "CorrectAnswer": "D",
+  "Explanation": "Giving to those who cannot repay broke the patronage pattern and puzzled the ancient world.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "James 1:27",
+  "Slug": "world-q018",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Who proposed counting years from the birth of Christ (anno Domini)?",
+  "OptionA": "Constantine",
+  "OptionB": "Bede",
+  "OptionC": "Augustine",
+  "OptionD": "Dionysius Exiguus",
+  "CorrectAnswer": "D",
+  "Explanation": "Dionysius, working on Easter tables in AD 525, replaced counting from Diocletian with counting from Christ.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Galatians 4:4",
+  "Slug": "world-q007",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

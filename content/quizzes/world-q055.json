@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "How did the biblical view of work differ from Greco-Roman elite culture?",
+  "OptionA": "It agreed manual labor was beneath free men",
+  "OptionB": "It forbade all farming",
+  "OptionC": "It treated work as part of God's design before the fall, dignifying the laborer",
+  "OptionD": "It reserved work for priests only",
+  "CorrectAnswer": "C",
+  "Explanation": "Adam was placed in the garden to work it before sin; Jesus Himself worked as a carpenter. Labor bears dignity, not shame.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Genesis 2:15",
+  "Slug": "world-q055",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

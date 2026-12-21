@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What does the Latin word universitas originally mean?",
+  "OptionA": "A place of universal knowledge",
+  "OptionB": "A guild or corporation",
+  "OptionC": "A royal academy",
+  "OptionD": "A church school",
+  "CorrectAnswer": "B",
+  "Explanation": "The first universities were guilds of masters and students who negotiated legal protection.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Isaiah 1:18",
+  "Slug": "world-q025",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

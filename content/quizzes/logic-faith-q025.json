@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"The Bible is God's word because it says so, and we know its claims are reliable because it is God's word.\" This argument:",
+  "OptionA": "Is a strong cumulative case",
+  "OptionB": "Begs the question by assuming its conclusion",
+  "OptionC": "Is a false dilemma",
+  "OptionD": "Appeals to popularity",
+  "CorrectAnswer": "B",
+  "Explanation": "The conclusion is smuggled into the premises, so the argument travels in a circle. The real case for Scripture rests on independent evidence examined without assuming its authority first.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Isaiah 1:18",
+  "Slug": "logic-faith-q025",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

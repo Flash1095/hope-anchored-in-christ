@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "A physicist says the universe came from 'nothing,' meaning a quantum vacuum seething with energy and laws. The problem with using this against the kalam argument is:",
+  "OptionA": "Physicists never use the word nothing",
+  "OptionB": "It slides between two meanings of nothing; a quantum vacuum is a physical something",
+  "OptionC": "Quantum physics is false",
+  "OptionD": "Vacuums cannot exist",
+  "CorrectAnswer": "B",
+  "Explanation": "'Nothing' in physics and 'nothing' in plain speech differ; describing a something and calling it nothing is a word game.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Hebrews 11:3",
+  "Slug": "case-q009",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

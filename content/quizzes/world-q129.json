@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Psalm 24:1, \"The earth is the LORD's,\" teaches that humans are what in relation to creation?",
+  "OptionA": "Owners who may do as they please",
+  "OptionB": "Stewards who will give an account",
+  "OptionC": "Strangers with no responsibility",
+  "OptionD": "Rulers exempt from judgment",
+  "CorrectAnswer": "B",
+  "Explanation": "Ownership belongs to God; humans manage His property as stewards.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 24:1",
+  "Slug": "world-q129",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

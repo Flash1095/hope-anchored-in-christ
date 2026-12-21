@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "D",
+  "Course": "The Cumulative Case for Christianity",
+  "Difficulty": "Medium",
+  "Explanation": "Most scholars see Christian expansion in the Testimonium. Josephus and Tacitus confirm existence and execution; neither proves doctrine.",
+  "LastReviewed": "",
+  "OptionA": "Josephus never mentioned Jesus or his family at all",
+  "OptionB": "Josephus was secretly a Christian bishop",
+  "OptionC": "Tacitus wrote the passage, not Josephus",
+  "OptionD": "The passage as it stands was likely expanded by Christian scribes; its core and the James mention support Jesus' existence, not Christian doctrine",
+  "Question": "In a debate, someone quotes the Josephus passage calling Jesus 'the Christ' and says a Jewish historian proved Christian doctrine. What correction should you make?",
+  "Quiz": "Cumulative Case Quiz",
+  "ScriptureReference": "Luke 1:1-4",
+  "Slug": "case-q032",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

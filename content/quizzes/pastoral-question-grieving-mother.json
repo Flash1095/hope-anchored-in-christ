@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "C",
+  "Course": "Christian Apologetics 101",
+  "Difficulty": "Easy",
+  "Explanation": "The philosophical problem asks whether God and evil can coexist; the pastoral problem asks where God is in my pain. A philosophical answer given to a grieving mother is cruelty dressed as logic.",
+  "LastReviewed": "",
+  "OptionA": "A philosophical question; it needs a careful syllogism",
+  "OptionB": "A trick question; it needs to be corrected before answering",
+  "OptionC": "A pastoral question; it needs presence and compassion before any explanation",
+  "OptionD": "A question about doctrine; it needs a Bible study outline",
+  "Question": "A mother who just lost her child asks you, \"Where was God?\" According to this lesson, what kind of question is she asking, and what does it need?",
+  "Quiz": "Apologetics Quiz",
+  "ScriptureReference": "Romans 12:15",
+  "Slug": "pastoral-question-grieving-mother",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

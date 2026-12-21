@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "C",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Difficulty": "Medium",
+  "Explanation": "'I cannot picture how this works' is not the same as 'this asserts A and not-A in the same respect.' Honest mystery admits limits; contradiction simply fails.",
+  "LastReviewed": "",
+  "OptionA": "A mystery is a contradiction we are allowed to believe",
+  "OptionB": "A contradiction is a mystery that has been proved false",
+  "OptionC": "A contradiction asserts A and not-A in the same respect and cannot be true; a mystery can be stated without contradiction but not fully comprehended",
+  "OptionD": "There is no difference; both words mean we do not understand",
+  "Question": "Which statement correctly distinguishes mystery from contradiction as the lesson defines them?",
+  "Quiz": "Logic and Faith Quiz",
+  "ScriptureReference": "John 1:1",
+  "Slug": "logic-faith-q051",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

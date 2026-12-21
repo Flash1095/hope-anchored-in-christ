@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Why must the cause of the universe be timeless and spaceless?",
+  "OptionA": "Because ancient people thought so",
+  "OptionB": "Because it caused space and time themselves, so it cannot be bound by them",
+  "OptionC": "Because everything is timeless",
+  "OptionD": "Because time does not exist",
+  "CorrectAnswer": "B",
+  "Explanation": "A cause of the whole package — space, time, matter, energy — cannot be one more item inside the package.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Psalm 90:2",
+  "Slug": "case-q010",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

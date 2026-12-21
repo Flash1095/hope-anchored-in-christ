@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Someone objects: 'Most of the universe would kill you, so it is not fine-tuned for life.' The best reply is:",
+  "OptionA": "Agree and drop the argument",
+  "OptionB": "The claim is about the dials permitting chemistry and observers at all, not about every place being comfortable",
+  "OptionC": "Space is actually comfortable",
+  "OptionD": "Life does not need chemistry",
+  "CorrectAnswer": "B",
+  "Explanation": "Fine-tuning concerns the constants, not the weather; the windows permit stars, carbon, and observers.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Isaiah 40:26",
+  "Slug": "case-q014",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

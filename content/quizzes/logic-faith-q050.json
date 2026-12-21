@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "B",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Difficulty": "Medium",
+  "Explanation": "Water/ice/steam suggests one person appearing in three modes at different times. At Jesus' baptism, Son, Spirit, and the Father's voice are present together, so the persons are distinct simultaneously.",
+  "LastReviewed": "",
+  "OptionA": "Partialism, because each form is only part of the water",
+  "OptionB": "Modalism, because it makes Father, Son, and Spirit successive modes of one person rather than distinct at the same time",
+  "OptionC": "No error — it is the church's official illustration",
+  "OptionD": "Equivocation on 'essence,' because water has no essence",
+  "Question": "A teacher illustrates the Trinity by saying God is like water: sometimes ice, sometimes liquid, sometimes steam. What error does this analogy teach, and why?",
+  "Quiz": "Logic and Faith Quiz",
+  "ScriptureReference": "Matthew 3:16-17",
+  "Slug": "logic-faith-q050",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

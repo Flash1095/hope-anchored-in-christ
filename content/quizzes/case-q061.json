@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "How can religious experience count as evidence without being treated as unquestionable proof?",
+  "OptionA": "By counting only experiences that happen in church buildings.",
+  "OptionB": "By demanding skeptics accept it without question.",
+  "OptionC": "By ignoring it entirely because feelings are never evidence.",
+  "OptionD": "By the principle of credulity: an experience gives some reason to believe unless there is cause to doubt it, while still being tested.",
+  "CorrectAnswer": "D",
+  "Explanation": "Experience is testimony-like evidence: real weight for the person and corroborating weight in the case, but subject to biblical testing.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Thessalonians 5:21",
+  "Slug": "case-q061",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

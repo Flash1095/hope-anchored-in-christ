@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The honest summary of the early church and slavery is…",
+  "OptionA": "It accommodated slavery while teaching truths — brotherhood, image of God — that undermined it",
+  "OptionB": "It did nothing at all",
+  "OptionC": "It invented slavery",
+  "OptionD": "It abolished slavery immediately",
+  "CorrectAnswer": "A",
+  "Explanation": "Paul sent Onesimus back as a beloved brother; Christians freed slaves yet many owned them.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Philemon 16",
+  "Slug": "world-q046",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

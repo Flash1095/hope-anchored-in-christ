@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "William and Catherine Booth founded the Salvation Army in 1865 to reach whom?",
+  "OptionA": "University students",
+  "OptionB": "Wealthy merchants",
+  "OptionC": "The destitute of London's streets",
+  "OptionD": "Foreign missionaries only",
+  "CorrectAnswer": "C",
+  "Explanation": "The Booths preached in the streets and fed, sheltered, and rescued people nobody else wanted.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 25:40",
+  "Slug": "world-q122",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

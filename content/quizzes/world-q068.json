@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Bartolomé de las Casas opposed Spanish cruelty in the Americas mainly by arguing that…",
+  "OptionA": "the natives were militarily stronger",
+  "OptionB": "Spain had no legal claim to sail there",
+  "OptionC": "conversion should wait until they asked",
+  "OptionD": "the native peoples bore God's image and had rights no king could override",
+  "CorrectAnswer": "D",
+  "Explanation": "Las Casas argued from Christian premises against Christian cruelty — the faith supplying the standard that judges its own people.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 17:26",
+  "Slug": "world-q068",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

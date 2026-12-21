@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "D",
+  "Course": "Christian Apologetics 101",
+  "Difficulty": "Medium",
+  "Explanation": "A chain of dependent causes, however long, still needs something that does not depend. Without an engine, you have described the train but never explained why it moves.",
+  "LastReviewed": "",
+  "OptionA": "Trains are too modern an example for an ancient question",
+  "OptionB": "An infinite chain would take too long to count",
+  "OptionC": "Each car in the chain is too heavy to pull the next",
+  "OptionD": "Describing each car pulled by the one ahead, forever, with no engine, describes the motion without ever explaining it",
+  "Question": "Why does an infinite regress of causes fail to explain the universe, in the lesson's train illustration?",
+  "Quiz": "Apologetics Quiz",
+  "ScriptureReference": "Hebrews 3:4",
+  "Slug": "infinite-regress-train",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

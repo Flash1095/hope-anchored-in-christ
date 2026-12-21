@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "A doubter asks, 'How do you know God exists at all?' and you answer by quoting Leviticus. What went wrong?",
+  "OptionA": "You answered a stage-one question with a stage-four answer",
+  "OptionB": "Leviticus is not in the Bible",
+  "OptionC": "Nothing; that is always the right move",
+  "OptionD": "You used too many verses",
+  "CorrectAnswer": "A",
+  "Explanation": "Locate the question first: existence of God is stage one; the Bible's trustworthiness is a later conclusion, not the starting premise.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Romans 1:20",
+  "Slug": "case-q004",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

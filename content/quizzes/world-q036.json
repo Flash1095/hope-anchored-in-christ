@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What is the honest verdict on the Galileo affair and the conflict thesis?",
+  "OptionA": "The church wrongly silenced Galileo, but the simple always-at-war conflict thesis is rejected by historians",
+  "OptionB": "Science and religion have always been at war",
+  "OptionC": "The church did nothing wrong",
+  "OptionD": "Galileo was never tried",
+  "CorrectAnswer": "A",
+  "Explanation": "Complications explain the trial without excusing it; the wider record shows patronage and partnership alongside real conflicts.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "1 Thessalonians 5:21",
+  "Slug": "world-q036",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

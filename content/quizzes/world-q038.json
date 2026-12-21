@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Aquinas distinguished between…",
+  "OptionA": "What reason can know and what is known only by revelation",
+  "OptionB": "Church and state",
+  "OptionC": "Logic and rhetoric",
+  "OptionD": "Faith and works",
+  "CorrectAnswer": "A",
+  "Explanation": "Reason can know God exists and nature's order; the Trinity is known by revelation — the two fit without contradiction.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Romans 2:14-15",
+  "Slug": "world-q038",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

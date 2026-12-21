@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which scientist was an Augustinian friar whose garden experiments founded genetics?",
+  "OptionA": "James Clerk Maxwell",
+  "OptionB": "Michael Faraday",
+  "OptionC": "Georges Lemaître",
+  "OptionD": "Gregor Mendel",
+  "CorrectAnswer": "D",
+  "Explanation": "Mendel did his pea experiments in a monastery garden.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 111:2",
+  "Slug": "world-q034",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

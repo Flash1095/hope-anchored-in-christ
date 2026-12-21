@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What is the honest scholarly verdict on Weber's Protestant ethic thesis?",
+  "OptionA": "It is universally accepted without debate",
+  "OptionB": "It showed Protestants were always poorer",
+  "OptionC": "It proved Calvin invented commerce",
+  "OptionD": "It captured a real connection but overstated it; Catholic commercial cities flourished long before the Reformation",
+  "CorrectAnswer": "D",
+  "Explanation": "Flanders and northern Italy were commercial dynamos centuries earlier, so Weber's claim needs the qualification the lesson gives.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Proverbs 10:4",
+  "Slug": "world-q060",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "When modern critics condemn the church for failing the poor and siding with power, what standard are they often using?",
+  "OptionA": "A standard with no history",
+  "OptionB": "Roman law alone",
+  "OptionC": "Whatever is fashionable that year",
+  "OptionD": "Jesus' own standard, turned back on His followers",
+  "CorrectAnswer": "D",
+  "Explanation": "Even anger at Christian failure often borrows Christ's own measure.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Micah 6:8",
+  "Slug": "world-q075",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

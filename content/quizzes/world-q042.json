@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "John Locke grounded natural rights in…",
+  "OptionA": "The social contract alone",
+  "OptionB": "Our status as God's workmanship",
+  "OptionC": "Majority vote",
+  "OptionD": "Royal grant",
+  "CorrectAnswer": "B",
+  "Explanation": "Locke argued from natural law and creation; the ideas flowed into the American founding.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Genesis 1:27",
+  "Slug": "world-q042",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

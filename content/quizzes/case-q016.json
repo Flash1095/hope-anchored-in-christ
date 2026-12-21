@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "The three candidate explanations for fine-tuning are:",
+  "OptionA": "Chance, necessity, or design",
+  "OptionB": "Magic, myth, or science",
+  "OptionC": "Evolution, geology, or astronomy",
+  "OptionD": "Luck, fate, or karma",
+  "CorrectAnswer": "A",
+  "Explanation": "Every response to fine-tuning is one of these three: the settings happened, had to be, or were set.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Romans 1:20",
+  "Slug": "case-q016",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "Before answering an opponent, you restate their position until they say, \"Yes, that's what I mean.\" You are practicing:",
+  "OptionA": "Tu quoque",
+  "OptionB": "The principle of charity",
+  "OptionC": "Begging the question",
+  "OptionD": "Affirming the consequent",
+  "CorrectAnswer": "B",
+  "Explanation": "Charity means reconstructing the other person's argument in its strongest fair form before answering — answering before hearing is folly.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Proverbs 18:13",
+  "Slug": "logic-faith-q009",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

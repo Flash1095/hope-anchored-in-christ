@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "How did Augustine's Confessions influence later literature?",
+  "OptionA": "It pioneered examination of the inner self, soil the novel later worked",
+  "OptionB": "It invented the printing press",
+  "OptionC": "It was the first book written in English",
+  "OptionD": "It banned autobiography for centuries",
+  "CorrectAnswer": "A",
+  "Explanation": "Augustine's scrutiny of his own motives and memory modeled the interior life that the novel would later explore.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Psalm 139:23-24",
+  "Slug": "world-q053",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

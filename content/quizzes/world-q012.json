@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Attempts by revolutionary France and the Soviet Union to replace the seven-day week…",
+  "OptionA": "Succeeded permanently",
+  "OptionB": "Failed; the rhythm was too deeply rooted",
+  "OptionC": "Were never tried",
+  "OptionD": "Spread worldwide",
+  "CorrectAnswer": "B",
+  "Explanation": "Both experiments collapsed, showing how deeply the biblical rhythm had shaped human life.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 20:7",
+  "Slug": "world-q012",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

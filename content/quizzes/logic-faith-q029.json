@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"When did you stop believing in fairy tales?\" is best described as:",
+  "OptionA": "A fair question",
+  "OptionB": "A loaded question with a hidden assumption",
+  "OptionC": "A slippery slope",
+  "OptionD": "An appeal to authority",
+  "CorrectAnswer": "B",
+  "Explanation": "Any direct answer accepts the assumption that the person believed fairy tales. The honest move is to name the assumption and answer the real question underneath.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Proverbs 18:13",
+  "Slug": "logic-faith-q029",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

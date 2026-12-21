@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Which pairing of person and fruit is accurate?",
+  "OptionA": "Wilberforce — defended the slave trade in Parliament.",
+  "OptionB": "Basil of Caesarea — built a hospital complex for the sick and poor.",
+  "OptionC": "John Newton — remained a slave-ship captain all his life.",
+  "OptionD": "Florence Nightingale — opposed nursing as unchristian.",
+  "CorrectAnswer": "B",
+  "Explanation": "Basil's fourth-century hospital complex is an early example of organized Christian care for strangers, a pattern repeated in hospitals and nursing since.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "James 1:27",
+  "Slug": "case-q064",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

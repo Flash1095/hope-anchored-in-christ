@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "What distinguishes the evidential problem of evil from the logical one?",
+  "OptionA": "It is only about feelings and makes no claim at all.",
+  "OptionB": "It claims the amount and kind of suffering make a loving God improbable, rather than strictly impossible.",
+  "OptionC": "It denies that suffering exists.",
+  "OptionD": "It applies only to animal suffering.",
+  "CorrectAnswer": "B",
+  "Explanation": "The evidential form argues from apparently pointless suffering to improbability, which is why it is often considered the stronger challenge.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Romans 8:22",
+  "Slug": "case-q056",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

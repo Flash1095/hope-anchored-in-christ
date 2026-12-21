@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Constantine's law of AD 321 gave the empire what?",
+  "OptionA": "Sunday as a legal day of rest",
+  "OptionB": "A ten-day week",
+  "OptionC": "The BC/AD system",
+  "OptionD": "Public hospitals",
+  "CorrectAnswer": "A",
+  "Explanation": "For the first time ordinary laborers had a recurring day when work stopped.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Exodus 20:8-10",
+  "Slug": "world-q011",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

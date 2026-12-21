@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "A prisoner survives fifty expert marksmen all missing, and says, 'Of course they missed — otherwise I would not be here to notice.' This illustrates why:",
+  "OptionA": "Firing squads are unreliable",
+  "OptionB": "The anthropic principle explains our observation but not the fine-tuning itself",
+  "OptionC": "Survival proves design mathematically",
+  "OptionD": "Selection effects explain everything",
+  "CorrectAnswer": "B",
+  "Explanation": "Selection effects tell you why you observe what you observe; they do not explain why the life-permitting universe exists.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Psalm 104:24",
+  "Slug": "case-q017",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

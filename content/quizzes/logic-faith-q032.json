@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "Demanding mathematical proof of the resurrection, then declaring it unproven when history cannot supply that kind, equivocates on which word?",
+  "OptionA": "Faith",
+  "OptionB": "Proof",
+  "OptionC": "Theory",
+  "OptionD": "Love",
+  "CorrectAnswer": "B",
+  "Explanation": "Mathematical proof is absolute; historical proof is evidence beyond reasonable doubt. History supplies the second kind for every ancient event, including Caesar's existence.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 1:3",
+  "Slug": "logic-faith-q032",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

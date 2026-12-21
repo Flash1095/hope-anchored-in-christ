@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Peter's answer, \"We ought to obey God rather than men,\" planted which idea in public life?",
+  "OptionA": "That the state is God",
+  "OptionB": "That there is a court higher than the state",
+  "OptionC": "That laws never matter",
+  "OptionD": "That conscience is always right",
+  "CorrectAnswer": "B",
+  "Explanation": "Acts 5:29 grounds the appeal to a higher authority when government commands what God forbids.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Acts 5:29",
+  "Slug": "world-q125",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

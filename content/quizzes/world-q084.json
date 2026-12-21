@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What question does the course finally leave each person?",
+  "OptionA": "Who is Jesus, and what will you do with Him?",
+  "OptionB": "Was Jesus important?",
+  "OptionC": "Which century was best?",
+  "OptionD": "How large was the early church?",
+  "CorrectAnswer": "A",
+  "Explanation": "History has answered the importance question; Jesus asks people to follow Him, not merely admire His influence.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "John 14:6",
+  "Slug": "world-q084",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

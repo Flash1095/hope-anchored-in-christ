@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What does Benedict's ora et labora mean, and why did it matter?",
+  "OptionA": "\"Give and receive\" — monasteries ran banks",
+  "OptionB": "\"Silence and fasting\" — monks withdrew from all labor",
+  "OptionC": "\"Read and rule\" — monks governed cities",
+  "OptionD": "\"Pray and work\" — monasteries joined worship with farming, copying, and craft",
+  "CorrectAnswer": "D",
+  "Explanation": "The Rule treated kitchen and field work as holy, making monasteries engines of agriculture, literacy, and craftsmanship.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Colossians 3:23",
+  "Slug": "world-q056",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

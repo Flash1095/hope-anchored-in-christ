@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What did Luther's doctrine of vocation change?",
+  "OptionA": "It dignified ordinary callings — baker, mother, shoemaker — as service to God",
+  "OptionB": "It made monks the only true Christians",
+  "OptionC": "It abolished all church offices",
+  "OptionD": "It taught work has no spiritual meaning",
+  "CorrectAnswer": "A",
+  "Explanation": "Vocation recovered the idea that God is served through ordinary stations, not only in cloister or pulpit.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Corinthians 7:20",
+  "Slug": "world-q057",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

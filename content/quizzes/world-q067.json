@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "A hospital chaplain says every patient, including one in a coma who can do nothing for anyone, has full dignity. Which teaching grounds that claim?",
+  "OptionA": "Every person bears the image of God",
+  "OptionB": "Dignity is earned by usefulness",
+  "OptionC": "Dignity depends on citizenship",
+  "OptionD": "The strong deserve more honor",
+  "CorrectAnswer": "A",
+  "Explanation": "Genesis 1:27 gives dignity to humanity as such, not to ability or status, so it cannot be forfeited.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Genesis 1:27",
+  "Slug": "world-q067",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

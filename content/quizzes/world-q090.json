@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Lord Shaftesbury is chiefly remembered in this lesson for…",
+  "OptionA": "Founding a university",
+  "OptionB": "Inventing the clock",
+  "OptionC": "Leading parliamentary reform against child labor",
+  "OptionD": "Translating the Bible",
+  "CorrectAnswer": "C",
+  "Explanation": "The evangelical Shaftesbury championed the Mines Act of 1842 and factory reforms limiting child labor.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 18:6",
+  "Slug": "world-q090",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

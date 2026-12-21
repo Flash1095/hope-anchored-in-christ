@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Why can Christianity not despise the body?",
+  "OptionA": "Because Rome honored it",
+  "OptionB": "Because bodies never die",
+  "OptionC": "Because God took a body and promises resurrection",
+  "OptionD": "Because exercise saves",
+  "CorrectAnswer": "C",
+  "Explanation": "Incarnation and resurrection make the body God's creation and temple.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "1 Corinthians 6:19-20",
+  "Slug": "world-q119",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

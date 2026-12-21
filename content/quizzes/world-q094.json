@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The 1921 KDKA broadcast from Calvary Episcopal Church was significant as…",
+  "OptionA": "The first television sermon",
+  "OptionB": "One of the first religious radio broadcasts",
+  "OptionC": "The first Bible app",
+  "OptionD": "A missionary letter network",
+  "CorrectAnswer": "B",
+  "Explanation": "Christians adopted radio immediately; a Pittsburgh church service aired over KDKA in 1921.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Romans 10:15",
+  "Slug": "world-q094",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

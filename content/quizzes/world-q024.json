@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Missionary medicine is best described as…",
+  "OptionA": "Clinics and hospitals that often provided a region's first modern medical care",
+  "OptionB": "A bribe for conversion",
+  "OptionC": "Only for colonial officials",
+  "OptionD": "Separate from any Christian conviction",
+  "CorrectAnswer": "A",
+  "Explanation": "Missions built hospitals and trained local staff; many institutions outlasted the empires.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Proverbs 31:20",
+  "Slug": "world-q024",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

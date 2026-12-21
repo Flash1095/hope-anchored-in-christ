@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which response to Christian failures is both honest and fair?",
+  "OptionA": "Hide them so the faith looks strong",
+  "OptionB": "Claim they are the whole story of Christianity",
+  "OptionC": "Blame only other religions",
+  "OptionD": "Confess them plainly, note every worldview with power has produced atrocities, and ask what the faith itself teaches",
+  "CorrectAnswer": "D",
+  "Explanation": "Confession without excuse, the same scale for everyone, and attention to the center of the teaching.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "John 18:36",
+  "Slug": "world-q072",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

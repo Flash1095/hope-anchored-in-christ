@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Why did the modern welfare state arise, according to the lesson's honest account?",
+  "OptionA": "Only because Christians were generous",
+  "OptionB": "Only because government hated the church",
+  "OptionC": "Because parish charity was perfect and needed no help",
+  "OptionD": "Partly because private charity could not cover a whole nation, and sometimes failed those it served",
+  "CorrectAnswer": "D",
+  "Explanation": "The lesson concedes charity's limits and failures while tracing the parish roots of public relief.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Matthew 25:40",
+  "Slug": "world-q124",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

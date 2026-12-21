@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "'My atheist neighbor is kinder than most Christians.' The right response in the moral argument is:",
+  "OptionA": "Agree completely, then distinguish behaving morally from what grounds objective goodness",
+  "OptionB": "Change the subject",
+  "OptionC": "Say kindness does not matter",
+  "OptionD": "Deny it; atheists cannot be moral",
+  "CorrectAnswer": "A",
+  "Explanation": "The argument was never about whether atheists can be moral, but about what grounds the right and wrong they know.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 John 4:8",
+  "Slug": "case-q024",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

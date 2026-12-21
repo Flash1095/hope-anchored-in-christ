@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "What did the Dead Sea Scrolls most importantly show about the Old Testament text?",
+  "OptionA": "That the medieval Hebrew text had been completely rewritten.",
+  "OptionB": "That Isaiah was written after Jesus.",
+  "OptionC": "That a copy of Isaiah about a thousand years older than medieval manuscripts agreed remarkably with the later text.",
+  "OptionD": "That the Old Testament originally had only five books.",
+  "CorrectAnswer": "C",
+  "Explanation": "The Great Isaiah Scroll, from about 125 BC, showed the text had been transmitted faithfully across roughly a thousand years, with mostly small differences.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Isaiah 40:8",
+  "Slug": "case-q050",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

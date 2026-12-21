@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which pairing is correct?",
+  "OptionA": "Milton — wrote Pilgrim's Progress; Bunyan — wrote Paradise Lost",
+  "OptionB": "Bach — signed works to God's glory; Handel — Messiah drawn from Scripture",
+  "OptionC": "Dante — wrote Narnia; Lewis — wrote the Divine Comedy",
+  "OptionD": "Tolkien — composed Gregorian chant",
+  "CorrectAnswer": "B",
+  "Explanation": "Bach's \"Soli Deo Gloria\" and Handel's Scripture-text Messiah exemplify music offered as worship.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 96:1",
+  "Slug": "world-q054",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

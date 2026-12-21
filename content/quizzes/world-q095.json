@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What honest lesson does 1980s televangelism teach?",
+  "OptionA": "Media always corrupts",
+  "OptionB": "Television cannot carry sermons",
+  "OptionC": "Scandals never happened",
+  "OptionD": "Tools amplify character and need financial and doctrinal accountability",
+  "CorrectAnswer": "D",
+  "Explanation": "Bakker and Swaggart showed money outrunning accountability; Graham's audited model showed the alternative.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Colossians 4:5",
+  "Slug": "world-q095",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

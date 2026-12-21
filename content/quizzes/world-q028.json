@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Most of what survives of Latin literature survives mainly because…",
+  "OptionA": "Roman emperors archived it",
+  "OptionB": "Greek scholars memorized it",
+  "OptionC": "It was printed early",
+  "OptionD": "Monks copied it in monastery scriptoria",
+  "CorrectAnswer": "D",
+  "Explanation": "Monks copied pagan as well as Christian authors, believing truth and beauty belonged to God.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 119:105",
+  "Slug": "world-q028",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

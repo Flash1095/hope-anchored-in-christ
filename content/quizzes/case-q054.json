@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Faced with an alleged contradiction, which method does this lesson recommend?",
+  "OptionA": "Dismiss it immediately because the Bible cannot be questioned.",
+  "OptionB": "Accept it immediately because lists online are always accurate.",
+  "OptionC": "Read the context, respect the genre, allow for perspective, and admit honestly if a detail remains difficult.",
+  "OptionD": "Quote a louder verse over it.",
+  "CorrectAnswer": "C",
+  "Explanation": "Most alleged contradictions dissolve under context and genre; a few difficulties remain, and a difficulty is not the same as a contradiction.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "2 Timothy 3:16",
+  "Slug": "case-q054",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

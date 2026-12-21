@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Why does the cumulative case treat the Bible's trustworthiness near the end rather than at the start?",
+  "OptionA": "Because the Bible is unimportant",
+  "OptionB": "Because the case must not assume what it is trying to prove",
+  "OptionC": "Because nobody reads it",
+  "OptionD": "Because history cannot be investigated",
+  "CorrectAnswer": "B",
+  "Explanation": "God is argued from creation and morality, Jesus from history; the Bible's credibility is a conclusion reached, not a premise begged.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "John 20:31",
+  "Slug": "case-q005",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

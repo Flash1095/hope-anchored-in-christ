@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Henri Dunant founded the Red Cross after witnessing what?",
+  "OptionA": "A plague in Alexandria",
+  "OptionB": "A famine in Caesarea",
+  "OptionC": "Abandoned wounded soldiers at the Battle of Solferino",
+  "OptionD": "The Crimean War hospitals",
+  "CorrectAnswer": "C",
+  "Explanation": "Dunant organized care for the wounded at Solferino in 1859, leading to the Red Cross in 1863.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Luke 10:35",
+  "Slug": "world-q022",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

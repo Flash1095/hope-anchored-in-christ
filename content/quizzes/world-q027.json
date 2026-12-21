@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "In a scholastic disputation, what must a scholar do before answering?",
+  "OptionA": "Silence all objections",
+  "OptionB": "Appeal to the king",
+  "OptionC": "State the strongest objections fairly and reply to each",
+  "OptionD": "Cite only his own side",
+  "CorrectAnswer": "C",
+  "Explanation": "The method required listing objections at full strength, then answering them in order — as Aquinas does throughout the Summa.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Acts 17:11",
+  "Slug": "world-q027",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

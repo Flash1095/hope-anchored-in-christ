@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which statement about human rights is most honest?",
+  "OptionA": "Christians always defended them consistently",
+  "OptionB": "Other streams contributed, and Christians often lagged, yet reformers repeatedly appealed to the Christian standard",
+  "OptionC": "The line from imago Dei to universal rights was straight and quick",
+  "OptionD": "Rights were invented in 1948 with no earlier roots",
+  "CorrectAnswer": "B",
+  "Explanation": "The course confesses the gaps while noting reformers broke evils by appealing to Scripture against Christian practice.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Galatians 3:28",
+  "Slug": "world-q069",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

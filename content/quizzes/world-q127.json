@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which of these is a condition of just war teaching?",
+  "OptionA": "War for glory is permitted",
+  "OptionB": "Civilians may be targeted freely",
+  "OptionC": "The king's appetite is cause enough",
+  "OptionD": "Last resort, proportionate means, and protection of noncombatants",
+  "CorrectAnswer": "D",
+  "Explanation": "Augustine and Aquinas bound war with strict moral conditions that echo in modern international law.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Micah 6:8",
+  "Slug": "world-q127",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

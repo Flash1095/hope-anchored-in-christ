@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Georges Lemaître, who first proposed the expanding universe, was…",
+  "OptionA": "A Jewish rabbi",
+  "OptionB": "A Catholic priest and physicist",
+  "OptionC": "An atheist philosopher",
+  "OptionD": "A Protestant pastor",
+  "CorrectAnswer": "B",
+  "Explanation": "Lemaître was a priest who carefully kept his physics and theology in their proper lanes.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Colossians 1:16-17",
+  "Slug": "world-q035",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

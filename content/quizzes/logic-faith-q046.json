@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "B",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Difficulty": "Easy",
+  "Explanation": "A claim nothing could count against fits every possible world and therefore cannot tell us which world we are in. Paul modelled the opposite honesty in 1 Corinthians 15: if Christ is not risen, faith is vain.",
+  "LastReviewed": "",
+  "OptionA": "It is too simple, so Occam's razor rules it out",
+  "OptionB": "It is unfalsifiable — compatible with every outcome, so it explains nothing",
+  "OptionC": "It has too much explanatory scope",
+  "OptionD": "It commits the arithmetic objection",
+  "Question": "A salesman explains every result the same way: high sales prove his product is loved, low sales prove customers are intimidated by its quality, and returns prove people cannot handle excellence. When asked what outcome would count against his theory, he says nothing could. What is the main flaw in his explanation?",
+  "Quiz": "Logic and Faith Quiz",
+  "ScriptureReference": "1 Corinthians 15:14-19",
+  "Slug": "logic-faith-q046",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

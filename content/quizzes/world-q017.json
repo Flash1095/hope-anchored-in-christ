@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "In Acts 6, deacons were appointed to solve what problem?",
+  "OptionA": "Widows being overlooked in the daily food distribution",
+  "OptionB": "A dispute over doctrine",
+  "OptionC": "A shortage of preachers",
+  "OptionD": "Roman persecution",
+  "CorrectAnswer": "A",
+  "Explanation": "The first church dispute was about mercy, and the solution was organized care so nobody was missed.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Acts 6:1-6",
+  "Slug": "world-q017",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

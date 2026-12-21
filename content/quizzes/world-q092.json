@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Cistercian abbeys are noted for engineering in which area?",
+  "OptionA": "Ocean navigation",
+  "OptionB": "Gunpowder weapons",
+  "OptionC": "Railways",
+  "OptionD": "Water power, mills, and agriculture",
+  "CorrectAnswer": "D",
+  "Explanation": "Self-sufficiency drove dams, leats, and waterwheels for milling, cloth, timber, and iron.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Genesis 2:15",
+  "Slug": "world-q092",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

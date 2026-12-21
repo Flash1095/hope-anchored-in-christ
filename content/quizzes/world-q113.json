@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Good Samaritan laws are named after what?",
+  "OptionA": "A parable of Jesus",
+  "OptionB": "A hospital order",
+  "OptionC": "A Roman statute",
+  "OptionD": "A medieval guild",
+  "CorrectAnswer": "A",
+  "Explanation": "Laws protecting those who stop to help carry the name of Jesus' parable in Luke 10.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Luke 10:36-37",
+  "Slug": "world-q113",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

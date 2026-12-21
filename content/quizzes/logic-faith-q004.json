@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "A Christian answers, \"I know the Bible is God's Word because the Bible says it is,\" and offers nothing else. What is the problem?",
+  "OptionA": "It begs the question",
+  "OptionB": "It is an ad hominem",
+  "OptionC": "It is a red herring",
+  "OptionD": "Nothing — it is a complete proof",
+  "CorrectAnswer": "A",
+  "Explanation": "As a standalone answer it assumes the very thing under discussion. Scripture's self-testimony matters, but it needs supporting strands — manuscripts, prophecy, the resurrection — to reason rather than circle.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "2 Timothy 3:16",
+  "Slug": "logic-faith-q004",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

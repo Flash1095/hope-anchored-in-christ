@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The image of God in Genesis 1:27 gives human worth on what basis?",
+  "OptionA": "Intelligence and ability",
+  "OptionB": "Wealth and status",
+  "OptionC": "Usefulness to society",
+  "OptionD": "Simply being human, made in God's image",
+  "CorrectAnswer": "D",
+  "Explanation": "Worth is inherent, not earned — which is why the helpless and the enemy still bear it.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Genesis 1:27",
+  "Slug": "world-q004",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "Which statement best describes biblical faith as taught in Lesson 1?",
+  "OptionA": "Believing things without evidence",
+  "OptionB": "Believing things against the evidence",
+  "OptionC": "Trust in God based on who He has shown Himself to be",
+  "OptionD": "Refusing to ask questions",
+  "CorrectAnswer": "C",
+  "Explanation": "Biblical faith is trust grounded in God's character and track record — Abraham believed because God had spoken and proven faithful, and Thomas was offered evidence, not shamed for asking.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Hebrews 11:1",
+  "Slug": "logic-faith-q002",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

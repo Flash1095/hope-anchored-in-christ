@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What warning does global church growth give comfortable Western Christians?",
+  "OptionA": "Prosperity always strengthens faith",
+  "OptionB": "The deceitfulness of riches can choke the word; faith often grows under pressure",
+  "OptionC": "Suffering should be sought for its own sake",
+  "OptionD": "Western churches should close",
+  "CorrectAnswer": "B",
+  "Explanation": "Jesus warned that riches choke the word (Mark 4:19); the suffering church often has much to teach the comfortable one.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Mark 4:19",
+  "Slug": "world-q078",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The doctrine of contingency encouraged experiment because…",
+  "OptionA": "Aristotle forbade observation",
+  "OptionB": "Logic is unreliable",
+  "OptionC": "God might change the laws daily",
+  "OptionD": "A freely created world might have been otherwise, so it must be observed",
+  "CorrectAnswer": "D",
+  "Explanation": "If God created freely, nature cannot be deduced from the armchair; you have to go and look.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Psalm 19:1",
+  "Slug": "world-q031",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

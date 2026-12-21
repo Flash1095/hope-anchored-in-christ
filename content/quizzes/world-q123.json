@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Jane Addams's Hull House in Chicago is an example of what?",
+  "OptionA": "A settlement house",
+  "OptionB": "A monastery",
+  "OptionC": "A workhouse",
+  "OptionD": "A cathedral school",
+  "CorrectAnswer": "A",
+  "Explanation": "Settlement house workers lived among immigrant neighbors and ran kindergartens, clinics, and classes.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 5:14",
+  "Slug": "world-q123",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

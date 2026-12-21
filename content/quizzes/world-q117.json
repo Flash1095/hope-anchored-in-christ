@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What conviction lay behind the YMCA's gymnasiums?",
+  "OptionA": "Body, mind, and spirit belong together",
+  "OptionB": "Sport replaces worship",
+  "OptionC": "Only the strong matter",
+  "OptionD": "The body is a prison to escape",
+  "CorrectAnswer": "A",
+  "Explanation": "The YMCA triangle joined body, mind, and spirit in one ministry.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Timothy 4:8",
+  "Slug": "world-q117",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

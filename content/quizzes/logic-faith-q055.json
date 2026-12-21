@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "B",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Difficulty": "Medium",
+  "Explanation": "The argument only works if goodness always means preventing every painful thing. A good parent permitting surgery shows that is false; goodness can permit pain for a greater good.",
+  "LastReviewed": "",
+  "OptionA": "That evil is real rather than an illusion",
+  "OptionB": "That a good God would prevent every evil at any cost, including the cost of other goods",
+  "OptionC": "That God exists",
+  "OptionD": "That suffering is unpleasant",
+  "Question": "A skeptic argues: \"God is all-powerful and all-good, yet evil exists, so Christianity contradicts itself.\" What hidden premise does this argument need?",
+  "Quiz": "Logic and Faith Quiz",
+  "ScriptureReference": "Genesis 50:20",
+  "Slug": "logic-faith-q055",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

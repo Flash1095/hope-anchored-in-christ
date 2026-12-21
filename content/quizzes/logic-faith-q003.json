@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"Grace means grace, and it must mean the same thing at the end of your argument as at the start.\" This appeals to which law?",
+  "OptionA": "Law of identity",
+  "OptionB": "Law of non-contradiction",
+  "OptionC": "Law of the excluded middle",
+  "OptionD": "Modus tollens",
+  "CorrectAnswer": "A",
+  "Explanation": "The law of identity says a thing is what it is; words must keep the same meaning through an argument or the reasoning falls apart.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Isaiah 1:18",
+  "Slug": "logic-faith-q003",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

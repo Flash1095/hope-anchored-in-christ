@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Luther's stand at Worms in 1521 is significant for conscience because…",
+  "OptionA": "He abolished conscience",
+  "OptionB": "He founded a university",
+  "OptionC": "He obeyed the emperor",
+  "OptionD": "He placed conscience captive to God's Word above church and empire",
+  "CorrectAnswer": "D",
+  "Explanation": "One man's conscience against combined authority seeded the idea of an inner court no power may simply override.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Romans 14:23",
+  "Slug": "world-q041",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

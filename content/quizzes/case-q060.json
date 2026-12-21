@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "A skeptic says free will does not explain childhood cancer. What is the honest response taught here?",
+  "OptionA": "Insist that it does and change the subject.",
+  "OptionB": "Agree that free will covers moral evil best, then bring in soul-making, the cross, and restoration while admitting remaining mystery.",
+  "OptionC": "Blame the child's parents.",
+  "OptionD": "Claim cancer is not really evil.",
+  "CorrectAnswer": "B",
+  "Explanation": "No single strand carries the whole load. Conceding the limit and weaving the strands together is stronger than overstating one answer.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Revelation 21:4",
+  "Slug": "case-q060",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

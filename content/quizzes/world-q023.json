@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Florence Nightingale transformed nursing by insisting on what?",
+  "OptionA": "Prayer instead of medicine",
+  "OptionB": "Cleanliness, ventilation, nutrition, records, and professional training",
+  "OptionC": "Closing hospitals",
+  "OptionD": "Untrained volunteers only",
+  "CorrectAnswer": "B",
+  "Explanation": "Her reforms cut mortality and her school founded modern professional nursing.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Colossians 3:23",
+  "Slug": "world-q023",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

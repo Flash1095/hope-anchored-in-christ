@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "Defining 'faith' as 'believing without evidence' and then concluding Christians are irrational is an example of:",
+  "OptionA": "Post hoc reasoning",
+  "OptionB": "Cherry picking",
+  "OptionC": "Hasty generalization",
+  "OptionD": "A conclusion buried in a definition",
+  "CorrectAnswer": "D",
+  "Explanation": "When the definition assumes the verdict, the argument that follows is theater. Check definitions first; often the conclusion was hidden there at the start.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Hebrews 11:1",
+  "Slug": "logic-faith-q027",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

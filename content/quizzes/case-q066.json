@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "What role does historical fruit play in the cumulative case?",
+  "OptionA": "It is the sole foundation that proves Christianity by itself.",
+  "OptionB": "It is irrelevant because consequences never reflect truth.",
+  "OptionC": "It is corroborating evidence: a faith obeyed consistently produces mercy, freedom, and learning, adding lived weight to the other strands.",
+  "OptionD": "It only counts when comparing Christianity's best with others' worst.",
+  "CorrectAnswer": "C",
+  "Explanation": "Fruit alone cannot prove a worldview, but whole-record comparison — including confessed failures — corroborates the case built on the other strands.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Galatians 5:22-23",
+  "Slug": "case-q066",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

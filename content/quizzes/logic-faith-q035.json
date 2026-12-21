@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"Church attendance fell and crime rose in the same decade, so losing faith caused the crime.\" The main flaw is:",
+  "OptionA": "Loaded question",
+  "OptionB": "Equivocation",
+  "OptionC": "Treating correlation and sequence as proof of causation",
+  "OptionD": "Appeal to tradition",
+  "CorrectAnswer": "C",
+  "Explanation": "That is post hoc reasoning. Correlation is a clue that invites investigation, not a conclusion; many other factors changed in the same years.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Ecclesiastes 7:10",
+  "Slug": "logic-faith-q035",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "When Christians have violated human dignity, the strongest argument against them has come from where?",
+  "OptionA": "Roman law",
+  "OptionB": "Greek philosophy",
+  "OptionC": "Their own faith's standard",
+  "OptionD": "Modern politics",
+  "CorrectAnswer": "C",
+  "Explanation": "The abolitionist needed the old idea taken seriously; the image of God judges Christians first.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "James 3:9",
+  "Slug": "world-q006",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

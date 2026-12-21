@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "When is questioning a person's credibility legitimate rather than fallacious?",
+  "OptionA": "Never",
+  "OptionB": "When their testimony itself is the evidence being offered",
+  "OptionC": "When you are losing the argument",
+  "OptionD": "When they disagree with you",
+  "CorrectAnswer": "B",
+  "Explanation": "If we are asked to trust someone's testimony, their track record matters. The fallacy is using who someone is to avoid ever dealing with what they said.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Proverbs 14:5",
+  "Slug": "logic-faith-q015",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

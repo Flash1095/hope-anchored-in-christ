@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which was an excess of muscular Christianity?",
+  "OptionA": "Building gymnasiums",
+  "OptionB": "Baptizing nationalism and idolizing winning",
+  "OptionC": "Teaching fair play",
+  "OptionD": "Welcoming young men",
+  "CorrectAnswer": "B",
+  "Explanation": "The movement sometimes made an idol of victory and was slow to include women.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "1 Corinthians 9:25",
+  "Slug": "world-q118",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

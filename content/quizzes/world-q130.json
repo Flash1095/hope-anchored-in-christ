@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Genesis 2:15 gives Adam which job in the garden?",
+  "OptionA": "To strip it for profit",
+  "OptionB": "To abandon it",
+  "OptionC": "To dress it and to keep it",
+  "OptionD": "To fence others out",
+  "CorrectAnswer": "C",
+  "Explanation": "Adam was placed in the garden to work it and guard it — the steward's job description.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Genesis 2:15",
+  "Slug": "world-q130",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

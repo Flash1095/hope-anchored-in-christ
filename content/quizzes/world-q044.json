@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Magna Carta (1215) is best described honestly as…",
+  "OptionA": "A universal bill of rights for all in 1215",
+  "OptionB": "A barons' charter, helped by Archbishop Langton, whose principle later widened to everyone",
+  "OptionC": "A church decree abolishing kingship",
+  "OptionD": "A document with no legal effect",
+  "CorrectAnswer": "B",
+  "Explanation": "Its promises covered free men only, but the principle that the king stands under law escaped its original limits.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Deuteronomy 16:19",
+  "Slug": "world-q044",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

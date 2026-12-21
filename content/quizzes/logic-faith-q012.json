@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "A historian weighs the empty tomb, the appearances, and the disciples' transformation, and asks which explanation fits all the data best. She is using:",
+  "OptionA": "Abduction",
+  "OptionB": "Induction",
+  "OptionC": "Deduction",
+  "OptionD": "Assertion",
+  "CorrectAnswer": "A",
+  "Explanation": "Abduction is inference to the best explanation — the honest tool for historical claims like the resurrection, inviting a better explanation rather than demanding deductive certainty.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 1:3",
+  "Slug": "logic-faith-q012",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

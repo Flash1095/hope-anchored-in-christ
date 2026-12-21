@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Does Christianity's historical influence by itself prove it is true?",
+  "OptionA": "Yes, influence equals truth",
+  "OptionB": "Yes, if the influence is large enough",
+  "OptionC": "No, and therefore it is not evidence of any kind",
+  "OptionD": "No — a false idea can change the world; influence proves power, not truth",
+  "CorrectAnswer": "D",
+  "Explanation": "Influence is not proof, but fruit is still evidence in a cumulative case.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 7:16",
+  "Slug": "world-q079",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

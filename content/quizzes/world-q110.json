@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which word did William Tyndale shape to mean being made one with God?",
+  "OptionA": "Charity",
+  "OptionB": "Atonement",
+  "OptionC": "Conscience",
+  "OptionD": "Scapegoat",
+  "CorrectAnswer": "B",
+  "Explanation": "Tyndale's 'at-one-ment' named reconciliation with God in plain English.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Romans 5:11",
+  "Slug": "world-q110",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

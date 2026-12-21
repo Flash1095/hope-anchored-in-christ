@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"Tolerance means approving of everything, so your disagreement with me is intolerance.\" What has happened here?",
+  "OptionA": "A hasty generalization",
+  "OptionB": "Tolerance has been redefined, then the new definition used to condemn disagreement",
+  "OptionC": "A legitimate appeal to authority",
+  "OptionD": "A slippery slope with evidence",
+  "CorrectAnswer": "B",
+  "Explanation": "Tolerance originally meant treating people with respect despite disagreement. Redefining the word and then condemning anyone who fails the new definition is equivocation.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Colossians 4:6",
+  "Slug": "logic-faith-q033",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

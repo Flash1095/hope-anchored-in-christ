@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "A skeptic says, \"Atheism is just rebellion against strict parents, so it's false.\" A Christian who spots fallacies should respond:",
+  "OptionA": "Point out this is the same genetic fallacy used against believers, and motives do not settle truth",
+  "OptionB": "Say atheists have no parents",
+  "OptionC": "Change the subject to evolution",
+  "OptionD": "Agree, since it helps our side",
+  "CorrectAnswer": "A",
+  "Explanation": "The genetic fallacy cuts both ways. Explaining why someone holds a view, even correctly, does not show the view is false — whichever side does it.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Thessalonians 5:21",
+  "Slug": "logic-faith-q024",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

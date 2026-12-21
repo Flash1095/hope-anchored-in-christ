@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"You have to choose: science or faith. You can't have both.\" What fallacy is this?",
+  "OptionA": "False dilemma",
+  "OptionB": "Genetic fallacy",
+  "OptionC": "Appeal to emotion",
+  "OptionD": "Equivocation",
+  "CorrectAnswer": "A",
+  "Explanation": "Science is a method for studying the physical world; faith is trust based on evidence. They are not opposites, and many scientists are Christians. The two boxes are not the only options.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 19:1",
+  "Slug": "logic-faith-q028",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

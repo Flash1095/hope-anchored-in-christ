@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "What does the free-will defense accomplish, and what is its limit?",
+  "OptionA": "It explains all suffering completely, including earthquakes.",
+  "OptionB": "It proves God cannot intervene in the world.",
+  "OptionC": "It shows no strict contradiction between a good God and evil, but explains human cruelty better than natural evil.",
+  "OptionD": "It shows human choices do not matter.",
+  "CorrectAnswer": "C",
+  "Explanation": "Free creatures can choose evil, which defeats the logical form; disease and disaster need the other strands and honest acknowledgment of mystery.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Genesis 50:20",
+  "Slug": "case-q058",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

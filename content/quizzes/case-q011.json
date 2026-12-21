@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Why does the argument conclude the cause is personal rather than an impersonal force?",
+  "OptionA": "Persons are easier to picture",
+  "OptionB": "The Bible says so, which settles stage one",
+  "OptionC": "Forces are unpopular",
+  "OptionD": "A timeless impersonal cause would produce an eternal effect; only a choosing mind explains an effect that begins",
+  "CorrectAnswer": "D",
+  "Explanation": "Conditions cannot choose; a person can. A beginning effect from a timeless cause points to a Mind.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Isaiah 40:28",
+  "Slug": "case-q011",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

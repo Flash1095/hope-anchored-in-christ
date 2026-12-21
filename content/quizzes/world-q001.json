@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "In the Roman world Jesus entered, what could a father legally do with an unwanted newborn?",
+  "OptionA": "Expose the baby outside to die or be taken",
+  "OptionB": "Nothing; children were protected by law",
+  "OptionC": "Give the baby to a public hospital",
+  "OptionD": "Register the baby for state support",
+  "CorrectAnswer": "A",
+  "Explanation": "Exposure was legal and ordinary; a famous letter of the era says to keep a boy and throw out a girl.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 139:13-14",
+  "Slug": "world-q001",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

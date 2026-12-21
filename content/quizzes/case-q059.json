@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "How does the cross change the shape of the problem of evil?",
+  "OptionA": "It shows God entered suffering Himself rather than watching from a distance, and the resurrection pledges evil's defeat.",
+  "OptionB": "It shows God exempted Himself from pain.",
+  "OptionC": "It proves suffering is an illusion.",
+  "OptionD": "It explains the reason for every individual tragedy.",
+  "CorrectAnswer": "A",
+  "Explanation": "Christianity cannot be charged with a distant God: in Christ He suffered, and final restoration answers the fear that pain is meaningless and permanent.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Hebrews 4:15",
+  "Slug": "case-q059",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

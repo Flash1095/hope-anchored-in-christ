@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Early Christian writings forbade abortion and newborn killing mainly because…",
+  "OptionA": "It deprived a husband of an heir",
+  "OptionB": "It was dangerous to the mother",
+  "OptionC": "Rome required it",
+  "OptionD": "The child bears God's image and has worth",
+  "CorrectAnswer": "D",
+  "Explanation": "Pagan objections usually concerned the husband's rights; Christians grounded protection in the child's worth.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Psalm 139:13-14",
+  "Slug": "world-q013",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

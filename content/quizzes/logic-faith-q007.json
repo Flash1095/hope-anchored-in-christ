@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "In the argument \"Everything that begins to exist has a cause; the universe began to exist; therefore the universe has a cause,\" the first two statements are:",
+  "OptionA": "Conclusions",
+  "OptionB": "Assertions",
+  "OptionC": "Premises",
+  "OptionD": "Fallacies",
+  "CorrectAnswer": "C",
+  "Explanation": "Premises are the reasons offered in support; the conclusion is the claim they support, here introduced by 'therefore.'",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Genesis 1:1",
+  "Slug": "logic-faith-q007",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

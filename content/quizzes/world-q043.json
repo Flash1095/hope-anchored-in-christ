@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Canon law's lasting contribution to Western law included…",
+  "OptionA": "Secret trials",
+  "OptionB": "Trial by ordeal",
+  "OptionC": "Courts, evidence rules, and rights of appeal as a system",
+  "OptionD": "Hereditary judges",
+  "CorrectAnswer": "C",
+  "Explanation": "From Gratian's Decretum (c. 1140), church courts modeled systematic law and due process.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Micah 6:8",
+  "Slug": "world-q043",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

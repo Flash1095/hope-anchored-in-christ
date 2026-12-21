@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Eunice Kennedy Shriver founded the Special Olympics from what conviction?",
+  "OptionA": "That sport is entertainment",
+  "OptionB": "That only winners matter",
+  "OptionC": "That charity means donations only",
+  "OptionD": "That children with intellectual disabilities bear God's worth and can do far more than allowed",
+  "CorrectAnswer": "D",
+  "Explanation": "Her backyard camp of 1962 became the Special Olympics in 1968.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Psalm 139:14",
+  "Slug": "world-q120",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

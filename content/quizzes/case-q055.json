@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "A philosopher argues: 'If God were all-powerful and all-good, evil would not exist. Evil exists, so God does not.' Which form of the problem is this?",
+  "OptionA": "The logical form",
+  "OptionB": "The emotional form",
+  "OptionC": "The evidential form",
+  "OptionD": "The historical form",
+  "CorrectAnswer": "A",
+  "Explanation": "The logical form claims a strict contradiction between God's power and goodness and the existence of evil.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Job 38:1-4",
+  "Slug": "case-q055",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

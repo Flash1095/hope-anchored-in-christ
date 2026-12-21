@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "How does this lesson handle the Crusades, Inquisition, and church abuse scandals?",
+  "OptionA": "Denies they happened.",
+  "OptionB": "Claims the people involved were automatically not Christians, ending the discussion.",
+  "OptionC": "Blames them entirely on other religions.",
+  "OptionD": "Confesses them honestly, notes they stand condemned by Jesus' own teaching, and weighs the whole record fairly.",
+  "CorrectAnswer": "D",
+  "Explanation": "Whitewashing and the No True Scotsman dodge both fail. The same Scriptures that condemn these acts produced abolition, hospitals, and reform.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Matthew 7:16",
+  "Slug": "case-q065",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What made congregational singing historically significant?",
+  "OptionA": "Only trained professionals were allowed to sing",
+  "OptionB": "It replaced Scripture reading entirely",
+  "OptionC": "Singing was banned in early churches",
+  "OptionD": "The whole congregation, slave and master together, sang — driving learnable melodies, notation, and harmony",
+  "CorrectAnswer": "D",
+  "Explanation": "Paul's instruction that believers teach one another in psalms and hymns put music in everyone's mouth and trained musicians for a millennium.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Colossians 3:16",
+  "Slug": "world-q052",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

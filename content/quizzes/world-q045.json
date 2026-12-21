@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The jury's origins are best stated as…",
+  "OptionA": "Tangled roots, with the 1215 ban on ordeal helping force a rational alternative",
+  "OptionB": "Invented by Magna Carta",
+  "OptionC": "A Roman survival unchanged",
+  "OptionD": "Purely a church invention",
+  "CorrectAnswer": "A",
+  "Explanation": "Historians debate the strands; the ordeal ban pushed English courts toward evidence-based decision.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Micah 6:8",
+  "Slug": "world-q045",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Anselm's phrase 'faith seeking understanding' means…",
+  "OptionA": "Faith is the starting point from which reason explores",
+  "OptionB": "Philosophy is forbidden",
+  "OptionC": "Faith replaces thinking",
+  "OptionD": "Understanding must come before any faith",
+  "CorrectAnswer": "A",
+  "Explanation": "Fides quaerens intellectum: believe in order to understand, and understand to believe more deeply.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 36:9",
+  "Slug": "world-q037",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

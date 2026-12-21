@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Philadelphia's name means what, and who chose it?",
+  "OptionA": "New Jerusalem, chosen by settlers",
+  "OptionB": "God's providence, chosen by Roger Williams",
+  "OptionC": "Brotherly love, chosen by its Quaker founder",
+  "OptionD": "City of peace, chosen by Rome",
+  "CorrectAnswer": "C",
+  "Explanation": "William Penn, a Quaker, named Philadelphia for brotherly love.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Hebrews 13:1",
+  "Slug": "world-q111",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

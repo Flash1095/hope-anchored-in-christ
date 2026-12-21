@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What did Cyril and Methodius do for Slavic peoples?",
+  "OptionA": "Created an alphabet for their language and translated Scripture into it",
+  "OptionB": "Forced them to worship in Latin",
+  "OptionC": "Banned their language from church",
+  "OptionD": "Built the first cathedral in Rome",
+  "CorrectAnswer": "A",
+  "Explanation": "Their work stands behind the Cyrillic script and the principle that God is praised in every tongue.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Acts 2:8",
+  "Slug": "world-q061",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

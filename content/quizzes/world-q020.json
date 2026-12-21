@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "During ancient plagues, Christians became known for what?",
+  "OptionA": "Fleeing the cities first",
+  "OptionB": "Staying to nurse the sick and bury the dead",
+  "OptionC": "Closing their churches",
+  "OptionD": "Blaming the victims",
+  "CorrectAnswer": "B",
+  "Explanation": "Dionysius of Alexandria recorded Christians nursing the sick while neighbors fled; basic care saved lives.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Luke 10:33-34",
+  "Slug": "world-q020",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

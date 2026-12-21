@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"Two billion Christians can't all be wrong, so Christianity must be true.\" Why does this argument fail?",
+  "OptionA": "Christianity has fewer followers than claimed",
+  "OptionB": "It is a loaded question",
+  "OptionC": "It uses the wrong translation",
+  "OptionD": "Numbers do not settle truth; majorities have been wrong before",
+  "CorrectAnswer": "D",
+  "Explanation": "That is the appeal to popularity. The number of people holding a view tells us about sociology, not reality. What matters is the evidence underneath.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Exodus 23:2",
+  "Slug": "logic-faith-q020",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

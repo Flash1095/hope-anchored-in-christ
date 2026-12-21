@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The word 'hospital' and institutions like it grew out of which church practice?",
+  "OptionA": "Patronage feasts",
+  "OptionB": "Temple sacrifices",
+  "OptionC": "Military infirmaries",
+  "OptionD": "Guest-houses (xenodochia) for strangers, the poor, and the sick",
+  "CorrectAnswer": "D",
+  "Explanation": "Xenodochia took in strangers and the ill because Christ identified with the suffering.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Isaiah 58:6-7",
+  "Slug": "world-q021",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

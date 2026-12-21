@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "In medieval canon law, what made a marriage valid at its core?",
+  "OptionA": "A payment from the groom's family",
+  "OptionB": "The free consent of bride and groom",
+  "OptionC": "The father's permission alone",
+  "OptionD": "A feast witnessed by the village",
+  "CorrectAnswer": "B",
+  "Explanation": "By the twelfth century the church taught marriage is made by the spouses' own free consent; forced unions could be challenged.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Genesis 2:24",
+  "Slug": "world-q085",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

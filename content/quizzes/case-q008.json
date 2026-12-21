@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Which discovery in 1965 confirmed the universe had a hot, dense beginning?",
+  "OptionA": "The cosmic microwave background",
+  "OptionB": "The Higgs boson",
+  "OptionC": "Dark matter",
+  "OptionD": "Exoplanets",
+  "CorrectAnswer": "A",
+  "Explanation": "Penzias and Wilson found the afterglow radiation the big bang model predicted.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "John 1:3",
+  "Slug": "case-q008",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

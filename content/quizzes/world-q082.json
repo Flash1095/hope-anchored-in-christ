@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The calendar dividing history at Christ's birth shows, by itself…",
+  "OptionA": "that the resurrection happened",
+  "OptionB": "that Jesus is history's hinge and most consequential figure, though not proof of His claims alone",
+  "OptionC": "that everyone accepts Christianity",
+  "OptionD": "nothing at all",
+  "CorrectAnswer": "B",
+  "Explanation": "It symbolizes unmatched influence; His claims stand on their own evidence and invite investigation.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "John 1:46",
+  "Slug": "world-q082",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

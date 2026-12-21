@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What was the icon controversy mainly about?",
+  "OptionA": "Whether churches could have bells",
+  "OptionB": "Whether images of Christ and the saints could be honored or were idolatrous",
+  "OptionC": "Whether Latin or Greek should be used",
+  "OptionD": "Whether monks could own land",
+  "CorrectAnswer": "B",
+  "Explanation": "Iconoclasts saw images as violating the second commandment; defenders argued the incarnation made depicting Christ legitimate. The Seventh Ecumenical Council (787) sided with the images.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Colossians 1:15",
+  "Slug": "world-q050",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

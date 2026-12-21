@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Where is the typical Christian in the world today most likely to live?",
+  "OptionA": "Europe",
+  "OptionB": "North America",
+  "OptionC": "The global South — Africa, Latin America, or Asia",
+  "OptionD": "Nowhere; the church is nearly extinct",
+  "CorrectAnswer": "C",
+  "Explanation": "The center of Christianity has moved; growth is fastest in the global South while many Western churches shrink.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 16:18",
+  "Slug": "world-q076",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

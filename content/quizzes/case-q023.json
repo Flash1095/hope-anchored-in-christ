@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "The Euthyphro dilemma is answered by saying:",
+  "OptionA": "God could command cruelty and it would be good",
+  "OptionB": "Goodness is a law above God",
+  "OptionC": "Goodness flows from God's nature; He is Himself the standard",
+  "OptionD": "The question is forbidden",
+  "CorrectAnswer": "C",
+  "Explanation": "Neither arbitrary command nor external standard: God's commands flow from His just, loving character.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "James 1:17",
+  "Slug": "case-q023",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

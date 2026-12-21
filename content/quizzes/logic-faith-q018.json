@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "Steelmanning means:",
+  "OptionA": "Making your own argument sound tougher",
+  "OptionB": "Stating the opposing view in its strongest fair form before answering",
+  "OptionC": "Refusing to answer questions",
+  "OptionD": "Attacking the strongest opponent personally",
+  "CorrectAnswer": "B",
+  "Explanation": "Steelmanning gives the other side its best case, then answers that — the only honest test of your own view and the surest way to be heard.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Acts 17:28",
+  "Slug": "logic-faith-q018",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

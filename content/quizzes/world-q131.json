@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "How does the lesson handle Lynn White Jr.'s thesis blaming Christianity for the ecological crisis?",
+  "OptionA": "It dismisses it entirely",
+  "OptionB": "It accepts it without question",
+  "OptionC": "It calls it overstated but not baseless, confessing misuse of dominion language",
+  "OptionD": "It blames other religions instead",
+  "CorrectAnswer": "C",
+  "Explanation": "The lesson concedes real misuse while showing the stewardship answer within Scripture itself.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Genesis 1:28",
+  "Slug": "world-q131",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

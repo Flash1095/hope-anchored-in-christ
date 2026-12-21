@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Why is Christian fruit stronger evidence than a mere coincidence would be?",
+  "OptionA": "Because Christians claim it loudly",
+  "OptionB": "Because no one else ever does good",
+  "OptionC": "Because the faith predicts it: image of God, a servant Savior, and love of enemy necessarily produce dignity and mercy",
+  "OptionD": "Because it happened quickly",
+  "CorrectAnswer": "C",
+  "Explanation": "Evidence is strongest when predicted by the claim itself, not merely observed afterward.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "1 Thessalonians 5:21",
+  "Slug": "world-q081",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

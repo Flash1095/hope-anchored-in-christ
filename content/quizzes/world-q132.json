@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The capstone concludes that Christianity's world-changing influence is best described as what?",
+  "OptionA": "Proof that needs no faith",
+  "OptionB": "Evidence — fruit worth weighing, though not proof by itself",
+  "OptionC": "Irrelevant to truth",
+  "OptionD": "A reason to ignore the church's failures",
+  "CorrectAnswer": "B",
+  "Explanation": "Influence is not proof, but Jesus' fruit test makes the pattern evidence worth weighing.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Matthew 7:16",
+  "Slug": "world-q132",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

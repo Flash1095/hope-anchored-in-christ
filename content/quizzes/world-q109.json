@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The phrase 'by the skin of your teeth' comes from which book?",
+  "OptionA": "Job",
+  "OptionB": "Isaiah",
+  "OptionC": "Psalms",
+  "OptionD": "Daniel",
+  "CorrectAnswer": "A",
+  "Explanation": "Job 19:20 gave English the phrase for a narrow escape.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Job 19:20",
+  "Slug": "world-q109",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

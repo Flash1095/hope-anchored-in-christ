@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "How does this course handle the colonial entanglement of missions?",
+  "OptionA": "It denies it happened",
+  "OptionB": "It confesses it specifically while also presenting indigenous agency and post-independence growth",
+  "OptionC": "It celebrates conquest as evangelism",
+  "OptionD": "It blames only non-Christians",
+  "CorrectAnswer": "B",
+  "Explanation": "Honest history holds both: complicity in empire and a faith local believers made their own and carried further.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Isaiah 49:6",
+  "Slug": "world-q066",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

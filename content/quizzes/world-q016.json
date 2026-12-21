@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Emperor Julian complained that Christians supported whom?",
+  "OptionA": "Only their own poor",
+  "OptionB": "Only the wealthy",
+  "OptionC": "Not only their own poor but pagan poor as well",
+  "OptionD": "No one; they hoarded wealth",
+  "CorrectAnswer": "C",
+  "Explanation": "Julian ordered pagan priests to imitate Christian charity because it was winning people over.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 25:35-40",
+  "Slug": "world-q016",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

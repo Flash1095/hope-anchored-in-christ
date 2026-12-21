@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Eyeglasses, appearing in Italy around 1286, mattered most because they…",
+  "OptionA": "Were fashionable",
+  "OptionB": "Replaced books",
+  "OptionC": "Extended readers' and scholars' working lives",
+  "OptionD": "Cured blindness",
+  "CorrectAnswer": "C",
+  "Explanation": "Aging copyists and teachers could keep reading; Giordano da Pisa praised the new art in 1306.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Ephesians 5:16",
+  "Slug": "world-q093",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

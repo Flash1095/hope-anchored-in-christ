@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Aquinas's natural law teaching holds that…",
+  "OptionA": "Nature has no moral order",
+  "OptionB": "God's moral order is woven into creation and partly knowable by reason",
+  "OptionC": "Only Christians can know right from wrong",
+  "OptionD": "Morality is whatever rulers decree",
+  "CorrectAnswer": "B",
+  "Explanation": "Natural law gave believer and unbeliever a shared moral vocabulary.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Romans 2:14-15",
+  "Slug": "world-q039",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

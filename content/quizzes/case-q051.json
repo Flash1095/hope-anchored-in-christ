@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Someone cites 'hundreds of thousands of variants' as proof we cannot know what the Bible said. What is the fairest reply?",
+  "OptionA": "Most variants are spelling or word-order differences; only a small fraction are meaningful, and no central doctrine rests on a disputed reading.",
+  "OptionB": "Variants do not exist and the number is invented.",
+  "OptionC": "Every variant changes a doctrine, but Christians ignore them.",
+  "OptionD": "Variants only occur in translations, never in manuscripts.",
+  "CorrectAnswer": "A",
+  "Explanation": "Counting every spelling difference in every manuscript inflates the number. The meaningful, plausibly original variants are few, openly footnoted, and touch no central doctrine.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "2 Peter 1:16",
+  "Slug": "case-q051",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"You Christians believe in a sky fairy and think science is evil.\" This is an example of:",
+  "OptionA": "A red herring",
+  "OptionB": "Tu quoque",
+  "OptionC": "A straw man",
+  "OptionD": "Begging the question",
+  "CorrectAnswer": "C",
+  "Explanation": "It distorts the Christian position into a puppet nobody holds, knocks the puppet down, and claims victory over the real faith.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Exodus 20:16",
+  "Slug": "logic-faith-q016",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

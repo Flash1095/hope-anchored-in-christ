@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "The labels BCE and CE changed what about the calendar?",
+  "OptionA": "The numbers",
+  "OptionB": "The starting point",
+  "OptionC": "Only the names; the count from Jesus stayed",
+  "OptionD": "The length of the year",
+  "CorrectAnswer": "C",
+  "Explanation": "Renaming the hinge does not move it; the common era still begins with Jesus.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Luke 2:11",
+  "Slug": "world-q009",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

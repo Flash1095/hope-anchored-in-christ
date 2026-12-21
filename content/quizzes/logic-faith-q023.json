@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"We have always done it this way in our church, so it must be the right way.\" This is an appeal to:",
+  "OptionA": "Novelty",
+  "OptionB": "Nature",
+  "OptionC": "Tradition",
+  "OptionD": "Emotion",
+  "CorrectAnswer": "C",
+  "Explanation": "Age alone does not make a practice right. Some old things are wise and some are merely old; each must be examined on its merits.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Mark 7:13",
+  "Slug": "logic-faith-q023",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

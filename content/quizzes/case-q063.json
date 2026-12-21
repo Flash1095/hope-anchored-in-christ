@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "How should the parity objection — other religions report experiences too — be handled?",
+  "OptionA": "Concede it: experience alone cannot settle which faith is true, so it serves as one strand weighed with the rest of the case.",
+  "OptionB": "Deny that other religions have experiences.",
+  "OptionC": "Claim Christian experiences are always more emotional.",
+  "OptionD": "Abandon experience as evidence altogether.",
+  "CorrectAnswer": "A",
+  "Explanation": "The objection limits what experience proves by itself; it does not erase it as a datum, and its Christian shape is weighed alongside prophecy and resurrection.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "John 9:25",
+  "Slug": "case-q063",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

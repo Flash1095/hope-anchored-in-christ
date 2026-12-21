@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Paul writes that if Christ is not risen, our faith is vain. In the shape of the case, this makes the resurrection:",
+  "OptionA": "An optional extra",
+  "OptionB": "A stage-one question",
+  "OptionC": "The hinge claim everything turns on",
+  "OptionD": "A matter of private feeling",
+  "CorrectAnswer": "C",
+  "Explanation": "Christianity rests on a historical claim about Jesus; Paul himself stakes the faith on it.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "1 Corinthians 15:14",
+  "Slug": "case-q006",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which gathering of strands best sums up the course?",
+  "OptionA": "Only the calendar changed",
+  "OptionB": "Christians invented every good idea alone",
+  "OptionC": "Influence matters but failures must be hidden",
+  "OptionD": "Time, philosophy, science, medicine, universities, and rights were all reshaped, alongside confessed failures",
+  "CorrectAnswer": "D",
+  "Explanation": "The whole picture includes both the fruit and the failures, honestly weighed.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Matthew 11:28",
+  "Slug": "world-q083",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

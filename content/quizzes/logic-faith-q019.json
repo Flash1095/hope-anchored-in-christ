@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"If you really cared about your kids, you'd stop taking them to church and filling their heads with myths.\" What fallacy is this?",
+  "OptionA": "Appeal to emotion",
+  "OptionB": "Appeal to authority",
+  "OptionC": "Begging the question",
+  "OptionD": "False dilemma",
+  "CorrectAnswer": "A",
+  "Explanation": "The speaker pressures through parental guilt and love instead of giving evidence about whether the beliefs are true. Feelings are stirred; nothing is proved.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Proverbs 18:17",
+  "Slug": "logic-faith-q019",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

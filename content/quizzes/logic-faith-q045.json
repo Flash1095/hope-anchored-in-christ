@@ -1,0 +1,17 @@
+{
+  "CorrectAnswer": "A",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Difficulty": "Medium",
+  "Explanation": "Treating 'not proven false' as true, or 'not proven true' as false, is the appeal to ignorance — and both sides of the God question commit it. Ignorance is not evidence for either conclusion.",
+  "LastReviewed": "",
+  "OptionA": "'You can't prove God doesn't exist, so He does' and 'You can't prove He does, so He doesn't'",
+  "OptionB": "'The Gospels were written within living memory of the events' and 'Eyewitness testimony can be mistaken'",
+  "OptionC": "'Prove all things' and 'Search the Scriptures daily'",
+  "OptionD": "'Extraordinary claims need strong evidence' and 'Bring forth your strong reasons'",
+  "Question": "Which pair of statements both commit the appeal to ignorance?",
+  "Quiz": "Logic and Faith Quiz",
+  "ScriptureReference": "Acts 17:11",
+  "Slug": "logic-faith-q045",
+  "Sources": "",
+  "VerificationStatus": "Awaiting Review"
+}

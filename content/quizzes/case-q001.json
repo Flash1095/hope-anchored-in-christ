@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "A skeptic knocks down one argument for God's existence and declares the whole case dead. In the rope picture, what has he actually done?",
+  "OptionA": "Refuted Christianity",
+  "OptionB": "Frayed one strand of a rope that holds by many strands",
+  "OptionC": "Proven atheism",
+  "OptionD": "Shown that evidence does not matter",
+  "CorrectAnswer": "B",
+  "Explanation": "A cumulative case is a rope, not a chain: no single strand carries the whole weight, so weakening one does not break the case.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Ecclesiastes 4:12",
+  "Slug": "case-q001",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

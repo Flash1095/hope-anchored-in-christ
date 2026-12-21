@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which argument did defenders of icons make from the incarnation?",
+  "OptionA": "The second commandment was abolished entirely",
+  "OptionB": "Images have magical power of their own",
+  "OptionC": "God became visible flesh, so Christ can be depicted",
+  "OptionD": "Only emperors may commission art",
+  "CorrectAnswer": "C",
+  "Explanation": "Because the Word became flesh, depicting Christ affirms — not denies — the incarnation, and honor passes to the person represented.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "John 1:14",
+  "Slug": "world-q051",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

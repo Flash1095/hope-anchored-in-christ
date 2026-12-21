@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "Charged that Christians are hypocrites, a believer replies, \"Well, atheists have done terrible things too!\" This reply is:",
+  "OptionA": "A sound refutation",
+  "OptionB": "Steelmanning",
+  "OptionC": "The principle of charity",
+  "OptionD": "Tu quoque",
+  "CorrectAnswer": "D",
+  "Explanation": "Tu quoque — 'you too' — changes the subject instead of answering the charge. The honest answer admits our failures and points to the Savior we preach.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Matthew 7:3",
+  "Slug": "logic-faith-q014",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

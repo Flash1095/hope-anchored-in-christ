@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which pairing of early university and specialty is correct?",
+  "OptionA": "Paris — law; Bologna — theology",
+  "OptionB": "Oxford — theology only; Cambridge — law only",
+  "OptionC": "Bologna — law; Paris — theology",
+  "OptionD": "Bologna — medicine; Paris — law",
+  "CorrectAnswer": "C",
+  "Explanation": "Bologna (1088) was famous for law, Paris (c. 1150) for theology; Oxford taught by 1096.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Proverbs 18:17",
+  "Slug": "world-q026",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

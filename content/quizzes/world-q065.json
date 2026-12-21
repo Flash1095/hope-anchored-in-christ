@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What evidence shows African church growth was not merely colonial?",
+  "OptionA": "Growth accelerated after independence, driven largely by African evangelists and independent churches",
+  "OptionB": "Growth stopped at independence",
+  "OptionC": "Europeans formed the majority of African Christians",
+  "OptionD": "Churches existed only in colonial capitals",
+  "CorrectAnswer": "A",
+  "Explanation": "A merely colonial religion dies when colonizers leave; African Christianity surged, pointing to indigenous conviction and agency.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Matthew 28:19",
+  "Slug": "world-q065",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

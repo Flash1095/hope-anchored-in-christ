@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "By what standard are the Crusades and Inquisition most deeply condemned?",
+  "OptionA": "Jesus' own teaching to love enemies and advance His kingdom without the sword",
+  "OptionB": "The opinion of their own century, which approved them",
+  "OptionC": "Modern fashion",
+  "OptionD": "The success of their enemies",
+  "CorrectAnswer": "A",
+  "Explanation": "Christianity carries within itself the standard that judges its own worst chapters.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Matthew 5:44",
+  "Slug": "world-q071",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

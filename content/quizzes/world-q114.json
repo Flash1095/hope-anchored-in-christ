@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "In the King James Bible, 'charity' originally meant what?",
+  "OptionA": "Giving money to a cause",
+  "OptionB": "Self-giving love (agape)",
+  "OptionC": "A tax for the poor",
+  "OptionD": "A church building fund",
+  "CorrectAnswer": "B",
+  "Explanation": "Charity translated agape; it later narrowed to mean donations.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Corinthians 13:13",
+  "Slug": "world-q114",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Which woman did Paul commend as a deacon of the church?",
+  "OptionA": "Phoebe",
+  "OptionB": "Lydia",
+  "OptionC": "Mary of Bethany",
+  "OptionD": "Priscilla",
+  "CorrectAnswer": "A",
+  "Explanation": "Romans 16 commends Phoebe; Lydia was a patron and Priscilla helped teach Apollos.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Romans 16:1-2",
+  "Slug": "world-q014",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

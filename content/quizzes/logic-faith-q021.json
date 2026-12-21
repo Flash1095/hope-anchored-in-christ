@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "Which of these is a legitimate use of authority rather than a fallacy?",
+  "OptionA": "\"A famous actor endorses this vitamin, so it works\"",
+  "OptionB": "\"My pastor has a degree, so everything he says is right\"",
+  "OptionC": "\"Paul names eyewitnesses of the risen Jesus, many still living, who could be asked\"",
+  "OptionD": "\"A celebrity physicist doubts God, so God does not exist\"",
+  "CorrectAnswer": "C",
+  "Explanation": "Eyewitness testimony is real evidence, especially when the witnesses are named and checkable. Fame and titles outside a person's competence prove nothing.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "1 Corinthians 15:6",
+  "Slug": "logic-faith-q021",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

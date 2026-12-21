@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "Why did monasteries need mechanical timekeeping?",
+  "OptionA": "To keep fixed prayer hours when sundials failed",
+  "OptionB": "To run factories",
+  "OptionC": "To time sporting events",
+  "OptionD": "To charge rent by the hour",
+  "CorrectAnswer": "A",
+  "Explanation": "Canonical hours required measured time in all weather; clocks began as prayer tools before factory tools.",
+  "Difficulty": "Easy",
+  "ScriptureReference": "Psalm 90:12",
+  "Slug": "world-q091",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

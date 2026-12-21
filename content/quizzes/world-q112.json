@@ -1,0 +1,17 @@
+{
+  "Quiz": "Changed the World Quiz",
+  "Course": "How Christianity Changed the World",
+  "Question": "What did Johnson and Webster, the great English dictionary makers, have in common?",
+  "OptionA": "Both were atheists",
+  "OptionB": "Both opposed Bible translation",
+  "OptionC": "Both worked for the same king",
+  "OptionD": "Both were believers who saw words as a trust from God",
+  "CorrectAnswer": "D",
+  "Explanation": "Johnson was a devout Anglican; Webster a Congregationalist who used Bible verses in definitions.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Psalm 119:105",
+  "Slug": "world-q112",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "When is a slippery slope argument legitimate rather than fallacious?",
+  "OptionA": "Never; slopes are always fallacies",
+  "OptionB": "When it is stated emotionally",
+  "OptionC": "When each step in the chain is supported by evidence",
+  "OptionD": "When a famous person makes it",
+  "CorrectAnswer": "C",
+  "Explanation": "A slope with evidence for each link is a warning; a slope without it is anxiety in argument form. Ask whether each step has been shown or merely feared.",
+  "Difficulty": "Hard",
+  "ScriptureReference": "Luke 14:28-30",
+  "Slug": "logic-faith-q036",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

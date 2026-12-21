@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Why does fine-tuning stand even if evolution explains every species?",
+  "OptionA": "Fine-tuning is upstream: it concerns the physics that makes any chemistry possible before life exists",
+  "OptionB": "Species do not evolve",
+  "OptionC": "Constants change with species",
+  "OptionD": "Evolution is about physics",
+  "CorrectAnswer": "A",
+  "Explanation": "Evolution operates inside a universe whose dials were already set; it does not explain the settings.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Job 38:4-6",
+  "Slug": "case-q015",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

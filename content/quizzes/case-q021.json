@@ -1,0 +1,17 @@
+{
+  "Quiz": "Cumulative Case Quiz",
+  "Course": "The Cumulative Case for Christianity",
+  "Question": "Cultures disagree about morality. Why does that not prove there is no moral truth?",
+  "OptionA": "Cultures never disagree",
+  "OptionB": "Morality is whatever the majority says",
+  "OptionC": "Disagreement proves everything",
+  "OptionD": "Disagreement about medicine does not prove there is no health; and beneath variations sits wide agreement on a moral core",
+  "CorrectAnswer": "D",
+  "Explanation": "Disagreement shows our knowledge is imperfect, not that the standard does not exist.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Micah 6:8",
+  "Slug": "case-q021",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}

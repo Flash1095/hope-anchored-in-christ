@@ -1,0 +1,17 @@
+{
+  "Quiz": "Logic and Faith Quiz",
+  "Course": "Thinking Clearly: Logical Fallacies and the Logic of Faith",
+  "Question": "\"All Christians are perfect. Lorraine is a Christian. Therefore Lorraine is perfect.\" This argument is:",
+  "OptionA": "Valid but unsound",
+  "OptionB": "Invalid and unsound",
+  "OptionC": "Sound",
+  "OptionD": "An induction",
+  "CorrectAnswer": "A",
+  "Explanation": "The conclusion follows from the premises, so it is valid; but the first premise is false, so it is not sound. Validity is the plumbing, soundness needs true premises too.",
+  "Difficulty": "Medium",
+  "ScriptureReference": "Romans 3:23",
+  "Slug": "logic-faith-q010",
+  "VerificationStatus": "Awaiting Review",
+  "Sources": "",
+  "LastReviewed": ""
+}
